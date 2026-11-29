@@ -1,0 +1,16 @@
+{
+  "reviewer": "Codex independent read-only composition_stagea_review",
+  "date": "2026-11-29",
+  "conditional_numerical_implementation": "PASS",
+  "entropy_consistency_gate": "NOT_PASSED",
+  "physical_homogeneity_equilibrium": "UNVERIFIED",
+  "stored_rows": 266375,
+  "native_planet_fits": 4,
+  "additional_native_or_provider_runs_by_reviewer": 0,
+  "limitations": [
+    "No general phase-changing-water TP scope certificate; tested constant AQUA/mixed selectors, fitting mass inside Fe.",
+    "Actual scientific runs used full canonical AQUA file; every stored stencil is in exact common270-node prefix. Unused malformed highT cells not certified. Use commonaxis backend for future runs.",
+    "No exhaustive instrumented replay of all trial queries in clean backend.",
+    "Native-gradient/cp closure differs substantially from entropy-derived mixture gradient; do not call entropy-consistent adiabat."
+  ]
+}

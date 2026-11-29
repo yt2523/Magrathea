@@ -1,3 +1,13 @@
+# 当前开发任务：水／HHe混合端元（2026-11-29）
+
+**条件数值对照通过；严格熵一致性未通过；均匀相平衡未验证。** 相同M、铁／水／HHe预算和规定TP下，分层R=2.524987590、混合R=2.283826352 R⊕，差9.55%。已在4次单例后停止，无新网格。DeepSeek编码、Codex独立验收。
+
+[原理、局限及手动运行命令](research/water-hhe-mixing/README.md) · [结果图](research/water-hhe-mixing/layering-effect.png) · [熵一致性失败诊断](research/water-hhe-mixing/thermal-identity-check.png)
+
+分支research/water-hhe-mixing，基线8d13e51；开发归档目标yt2523，CID手动库/master/run未改。进度仍只记[唯一Zotero交接](https://www.zotero.org/groups/6595176/items/VDGBVMRW)。下方为此前历史说明。
+
+---
+
 > 项目协作先读唯一Zotero交接：[TOI-732 c 输入与 TP 交付核查](https://www.zotero.org/groups/6595176/items/VDGBVMRW)，再读[统一规则](docs/workflow/YEAR4_PROJECT_RULES.md)。以后进度按日期追加该条，目录按任务复用；DeepSeek仅每日共享100次，无项目累计总cap。以下为已完成科研交付的概览，不能自动重开实验。
 
 # TOI-732 c：有水与两种无水粗组成约束

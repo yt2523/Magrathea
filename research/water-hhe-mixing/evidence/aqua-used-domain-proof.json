@@ -1,0 +1,14 @@
+{
+  "root_shape": [
+    793,
+    286
+  ],
+  "root_union_T": 301,
+  "common_shape": [
+    793,
+    270
+  ],
+  "common_max_T": 48978.0,
+  "all_common_rows_numeric_identical": true,
+  "all_common_T_axes_identical": true
+}

@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "path": "D:\\Codex\\downloads\\toi732c-mixture-endmembers-20261129\\literature\\DirEOS2021.tar.gz",
+      "bytes": 16367726,
+      "sha256": "45f316790ce20d5d1ce0abee4db308521b5bfdc5526d0997141a2784834feeff"
+    },
+    {
+      "path": "D:\\Codex\\downloads\\toi732c-mixture-endmembers-20261129\\literature\\TABLEEOS_2021_TP_Y0275_v1",
+      "bytes": 8060321,
+      "sha256": "c4995d114affedddf421b57b847ad4872699e9526f32b4b335013ffcbfb0b938"
+    },
+    {
+      "path": "D:\\Codex\\downloads\\toi732c-composition-constraints-20261112\\literature\\aqua_eos_pt_v1_0.dat",
+      "bytes": 52641006,
+      "sha256": "28025ace286148a3917fc2f1e0646919b3a9b69a2069956ea25ad1349387c8b0"
+    },
+    {
+      "path": "D:\\Codex\\downloads\\subneptune-research-workflow\\tabulated\\ChabrierHHe0275.txt",
+      "bytes": 4024852,
+      "sha256": "6ccb48b3070fd0045a4dffd410d96bdf228df356d13a12537ad38f1613ee6fcb"
+    },
+    {
+      "path": "D:\\Codex\\downloads\\subneptune-research-workflow\\tabulated\\AQUA.txt",
+      "bytes": 7556057,
+      "sha256": "b205a5e8fe6ad1dcda3f3810d9ae0129f51624e42fd040820a470d55b33dd625"
+    }
+  ],
+  "hhe_cp_nonpositive_nodes": 9490,
+  "hhe_nodes": 53361,
+  "water_phases": [
+    -10,
+    -7,
+    -6,
+    -5,
+    -3,
+    -2,
+    -1,
+    3,
+    4,
+    5
+  ]
+}

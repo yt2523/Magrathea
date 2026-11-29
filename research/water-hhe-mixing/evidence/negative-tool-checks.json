@@ -1,0 +1,52 @@
+[
+  {
+    "name": "bad_number",
+    "exit": 1,
+    "reason": "invalid numeric argument"
+  },
+  {
+    "name": "bad_step",
+    "exit": 1,
+    "reason": "max_dlnP out of range"
+  },
+  {
+    "name": "below_join",
+    "exit": 1,
+    "reason": "target pressure not greater than input maximum"
+  },
+  {
+    "name": "outside_domain",
+    "exit": 1,
+    "reason": "FAIL P,T outside EOS table domain"
+  },
+  {
+    "name": "missing_thermo",
+    "exit": 1,
+    "reason": "FAIL ThermoGrid: cannot open file"
+  },
+  {
+    "name": "phase_stencil",
+    "exit": 1,
+    "reason": "FAIL ThermoGrid: phase-straddling cell"
+  },
+  {
+    "name": "existing_result",
+    "exit": 1,
+    "reason": "FAIL output_path already exists"
+  },
+  {
+    "name": "existing_sidecar",
+    "exit": 1,
+    "reason": "FAIL thermo.csv output already exists"
+  },
+  {
+    "name": "pure_endpoint_0",
+    "exit": 0,
+    "reason": "unused thermo paths not read; exact prefix preserved"
+  },
+  {
+    "name": "pure_endpoint_1",
+    "exit": 0,
+    "reason": "unused thermo paths not read; exact prefix preserved"
+  }
+]

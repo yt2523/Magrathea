@@ -1,0 +1,90 @@
+{
+  "layered-normal": {
+    "status": "PASS_CONDITIONAL_NUMERICAL",
+    "radius_Earth": 2.5249876429293203,
+    "rows": 49658,
+    "material_counts": {
+      "core": 563,
+      "hhe": 12819,
+      "water": 36276
+    },
+    "max_independent_volatile_density_rel": 6.661338147750939e-16,
+    "max_TP_rel": 6.661338147750939e-16,
+    "raw_fit_residuals": {
+      "R": 9.877392677668872e-08,
+      "P": 2.042237633621104e-06,
+      "T": 8.99452537909904e-07
+    },
+    "rejected_table_queries": 0.0,
+    "volatile_base_bar": 6325183.993658449,
+    "pure_HHe_gas_base_bar": 7736.414595525545,
+    "radius_in_observed_box": false,
+    "physical_equilibrium_certified": false
+  },
+  "layered-tight": {
+    "status": "PASS_CONDITIONAL_NUMERICAL",
+    "radius_Earth": 2.5249875895770626,
+    "rows": 83631,
+    "material_counts": {
+      "core": 863,
+      "hhe": 12854,
+      "water": 69914
+    },
+    "max_independent_volatile_density_rel": 6.661338147750939e-16,
+    "max_TP_rel": 8.881784197001252e-16,
+    "raw_fit_residuals": {
+      "R": 6.525689480556459e-10,
+      "P": 8.069573510433456e-09,
+      "T": 1.449334212524259e-09
+    },
+    "rejected_table_queries": 0.0,
+    "volatile_base_bar": 6325185.7757803425,
+    "pure_HHe_gas_base_bar": 7736.4154451376635,
+    "radius_in_observed_box": false,
+    "physical_equilibrium_certified": false,
+    "refinement_radius_relative": 2.1129710869871587e-08
+  },
+  "mixed-normal": {
+    "status": "PASS_CONDITIONAL_NUMERICAL",
+    "radius_Earth": 2.283827384633894,
+    "rows": 49597,
+    "material_counts": {
+      "core": 563,
+      "mixture": 49034
+    },
+    "max_independent_volatile_density_rel": 8.881784197001252e-16,
+    "max_TP_rel": 6.661338147750939e-16,
+    "raw_fit_residuals": {
+      "R": 2.4069107895435112e-06,
+      "P": 4.99535663311476e-06,
+      "T": 1.6667928257927036e-06
+    },
+    "rejected_table_queries": 0.0,
+    "volatile_base_bar": 6243097.8923634915,
+    "pure_HHe_gas_base_bar": null,
+    "radius_in_observed_box": true,
+    "physical_equilibrium_certified": false
+  },
+  "mixed-tight": {
+    "status": "PASS_CONDITIONAL_NUMERICAL",
+    "radius_Earth": 2.283826352038826,
+    "rows": 83489,
+    "material_counts": {
+      "core": 863,
+      "mixture": 82626
+    },
+    "max_independent_volatile_density_rel": 8.881784197001252e-16,
+    "max_TP_rel": 8.881784197001252e-16,
+    "raw_fit_residuals": {
+      "R": 8.902199024847276e-09,
+      "P": 2.4002191939777847e-08,
+      "T": 7.244362311344162e-09
+    },
+    "rejected_table_queries": 0.0,
+    "volatile_base_bar": 6243136.205874735,
+    "pure_HHe_gas_base_bar": null,
+    "radius_in_observed_box": true,
+    "physical_equilibrium_certified": false,
+    "refinement_radius_relative": 4.52133791739584e-07
+  }
+}

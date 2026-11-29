@@ -369,7 +369,7 @@ hydro::hydro(double Rp, vector<PhaseDgm> &Comp_in, vector<double> Mass_Comp, vec
   double y[3] = {rb[0], P[0], T[0]};
   if (tp) {
     double Tproj = y[2];
-    if (!project_tp_state(tp, (i == 3), y[1], Tproj, tp_diagnostics_, false)) {
+    if (!project_tp_state(tp, (tp && tp->applies_to_component(i)), y[1], Tproj, tp_diagnostics_, false)) {
       rb.clear(); P.clear(); M.clear(); T.clear(); rho.clear(); Phaselist.clear();
       gsl_odeiv2_evolve_free(e); gsl_odeiv2_control_free(c); gsl_odeiv2_step_free(s);
       return;
@@ -383,7 +383,7 @@ hydro::hydro(double Rp, vector<PhaseDgm> &Comp_in, vector<double> Mass_Comp, vec
   {    
     Phase = Comp[i].find_phase(P[0], T[0]);
     params.Phase = Phase;
-    params.tp_gas = (tp != nullptr && i == 3);
+    params.tp_gas = (tp && tp->applies_to_component(i));
     params.tp = tp;
     params.tp_diagnostics = &tp_diagnostics_;
     thermal = isothermal ? 0 : Phase->getthermal();
@@ -479,7 +479,7 @@ hydro::hydro(double Rp, vector<PhaseDgm> &Comp_in, vector<double> Mass_Comp, vec
         return;
       }
 
-      if (tp && i == 3) {
+      if (tp && tp->applies_to_component(i)) {
         bool accepted = project_tp_state(tp, true, y[1], y[2], tp_diagnostics_, true);
         if (!accepted) {
           std::string raw_y2_mismatch = tp_diagnostics_.error;
@@ -514,7 +514,7 @@ hydro::hydro(double Rp, vector<PhaseDgm> &Comp_in, vector<double> Mass_Comp, vec
         return;
       }
 
-      if (tp && i == 3) {
+      if (tp && tp->applies_to_component(i)) {
         rhot = new_Phase -> density(y[1], y[2], rhot);
       } else {
         rhot = new_Phase -> density(P[0], y[2], rhot);
@@ -590,7 +590,7 @@ hydro::hydro(double Rp, vector<PhaseDgm> &Comp_in, vector<double> Mass_Comp, vec
         params.x[1] = (double)thermal;
       }
         
-      if (tp && i == 3) {
+      if (tp && tp->applies_to_component(i)) {
         double Tproj = y[2];
         if (!project_tp_state(tp, true, y[1], Tproj, tp_diagnostics_, true)) {
           rb.clear(); P.clear(); M.clear(); T.clear(); rho.clear(); Phaselist.clear();
@@ -612,7 +612,7 @@ hydro::hydro(double Rp, vector<PhaseDgm> &Comp_in, vector<double> Mass_Comp, vec
       //cout<<rb.size()<<' '<<y[0]/RE<<"RE "<<m/ME<<"ME "<<(mmax-m)/ME<<"ME "<<y[1]/1E10<<"GPa "<<params.x[0]<<"g/cm^3 "<<y[2]<<"K "<<h/ME<<"ME "<<Phaselist[0]->getEOS()<<" thermal_type "<<Phaselist[0]->getthermal()<<" params thermal "<<params.x[1]<<endl;
     }
 
-    if (i == 3 && tp) {
+    if (tp && tp->applies_to_component(i)) {
       tp_diagnostics_.gas_base_pressure = y[1];
       tp_diagnostics_.gas_base_temperature = y[2];
       tp_diagnostics_.gas_base_mass = (Mtot - m); // grams
@@ -622,7 +622,7 @@ hydro::hydro(double Rp, vector<PhaseDgm> &Comp_in, vector<double> Mass_Comp, vec
     if (i)
     {
       R_Comp[i-1] = y[0];		// Get the size of each composition layer
-      if (!(tp && i == 3))
+      if (!(tp && tp->applies_to_component(i)))
         y[2] += Tgap[i-1];
     }
 
@@ -982,7 +982,7 @@ hydro::hydro(double Pc, double MCin, double MMin, double MWin, double P0, double
   {
     Phase = Comp[i].find_phase(y[1], y[2]);
     params.Phase = Phase;
-    params.tp_gas = (tp != nullptr && i == 3);
+    params.tp_gas = (tp && tp->applies_to_component(i));
     thermal = isothermal ? 0 : Phase->getthermal();
     thermal = Phase->getthermal()==4 ? 4 : thermal; //for type 4, the isentrope temperature profile is enforced to the phase with this option even the isothermal option is chosen for the planet solver.
 
@@ -1323,7 +1323,7 @@ hydro::hydro(double Pc, double MCin, double MMin, double MWin, double P0, double
   {
     Phase = Comp[i].find_phase(y[1], y[2]);
     params.tp = tp;
-    params.tp_gas = tp && (i == 3);
+    params.tp_gas = tp && tp->applies_to_component(i);
     params.tp_diagnostics = &tp_diagnostics_;
     params.Phase = Phase;
     thermal = isothermal ? 0 : Phase->getthermal();
@@ -1545,7 +1545,7 @@ hydro::hydro(double Pc, double MCin, double MMin, double MWin, double P0, double
     if (m > (1-1E-15) * (Mtot - Mfit) || y[1] >= 1E15)	// reaches the fit point
       break;
     
-    if (tp && i == 3)
+    if (tp && tp->applies_to_component(i))
     {
       tp_diagnostics_.gas_base_pressure = y[1];
       tp_diagnostics_.gas_base_temperature = y[2];

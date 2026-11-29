@@ -1,0 +1,17 @@
+{
+  "TEST_CONDITIONAL": true,
+  "state": "FINISHED",
+  "command": [
+    "/mnt/d/Codex/downloads/toi732c-mixture-endmembers-20261129/source/build/test_pair",
+    "layered",
+    "/mnt/d/Codex/downloads/toi732c-mixture-endmembers-20261129/common-tp.csv",
+    "/mnt/d/Codex/downloads/toi732c-mixture-endmembers-20261129/cases/layered-normal/model.csv",
+    "/mnt/d/Codex/downloads/toi732c-mixture-endmembers-20261129/literature/TABLEEOS_2021_TP_Y0275_v1",
+    "/mnt/d/Codex/downloads/toi732c-composition-constraints-20261112/literature/aqua_eos_pt_v1_0.dat",
+    "normal"
+  ],
+  "binary_sha256": "5503f62441a436c1cc2495e3eac3624e373a34d20569d25bbc7b290644a85c58",
+  "profile_sha256": "bef19a3f63f1c5d2b4cfd0749491a86f099857288bb6a8cbc3b537510ac2541d",
+  "exit": 0,
+  "seconds": 46.612782673
+}

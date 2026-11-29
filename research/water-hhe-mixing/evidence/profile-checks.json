@@ -1,0 +1,23 @@
+{
+  "TEST_CONDITIONAL": true,
+  "not_entropy_consistent": true,
+  "Z": 0.9957197888429162,
+  "prefix_exact_coarse": true,
+  "prefix_exact_fine": true,
+  "rows": [
+    1091,
+    1782
+  ],
+  "last_temperature_K": [
+    5314.296222971024,
+    5314.2973596369175
+  ],
+  "max_T_relative_union": 2.711353258799676e-06,
+  "HHe_entropy_gradient_sign_disagreements_accepted_nodes": 45,
+  "HHe_nabla_max_absolute_mismatch": 0.15138384844931188,
+  "water_nabla_max_absolute_mismatch": 0.695048165967975,
+  "mixture_native_vs_entropy_nabla_max_absolute": 0.6808555457445601,
+  "min_cp_g_JkgK": 8440.366494944285,
+  "min_cp_w_JkgK": 3360.9328012615674,
+  "source_RCB_inferred": false
+}
