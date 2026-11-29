@@ -1,0 +1,45 @@
+{
+  "group": 6595176,
+  "git_sha": "6f6d0dc6cafd5eab7cc73996a7c12d1345f1180a",
+  "collections": {
+    "input": "G6BFG2UQ",
+    "data": "HGKSUTSR",
+    "graphs": "929WQEVP"
+  },
+  "items": {
+    "input_index": "ZZPVDI4C",
+    "result_note": "Q8NS8FE9"
+  },
+  "attachments": {
+    "input_tp": {
+      "key": "SBHQ7MRM",
+      "md5": "dfc7a8a941ec40cd7fefd022edb9f890"
+    },
+    "data_summary": {
+      "key": "RGSCN9UF",
+      "md5": "34ab8e9df6b65c51f08a5ef707f35f0d"
+    },
+    "data_checks": {
+      "key": "B8XU9ZE8",
+      "md5": "85e16ff68c789ec7006d96b52cf339dd"
+    },
+    "graph_main": {
+      "key": "U8T6EH69",
+      "md5": "9bab5ea0f47ee38f98a21b78539b0a64"
+    },
+    "graph_density": {
+      "key": "WHDHWKM5",
+      "md5": "f95ba9798aedd7bf6f6557b58b2968ab"
+    },
+    "graph_thermo": {
+      "key": "TV8W8WCZ",
+      "md5": "5f767f35280d756cd4084a4a6186d4b6"
+    }
+  },
+  "handoff": {
+    "key": "VDGBVMRW",
+    "version": 3075,
+    "marker": "20261129-water-hhe-mixing-6f6d0dc",
+    "original_note_preserved": true
+  }
+}

@@ -119,3 +119,11 @@ AQUA_RAW=/mnt/d/Codex/downloads/toi732c-composition-constraints-20261112/literat
 English: Conditional matched-budget numerics pass; the entropy-consistency gate fails substantially. One imposed T(P) is shared by both structures. Homogeneous AVL density is not miscibility certification. No composition/thermal scan was performed; the manual release repository was untouched.
 
 原始计算源码字节快照另存 `evidence/scientific-source.tar.gz`，避免Git换行转换造成来源SHA歧义；task目录用`.gitattributes`保留归档字节。该快照不含大表、凭据或AI工具。
+
+## Zotero归档回执
+
+已写入[唯一交接](https://www.zotero.org/groups/6595176/items/VDGBVMRW)，2026-11-29署名Codex，保留原文。输入、输出、图均按同名科研任务分类，无按运行次数建目录。
+
+- [输入与来源索引](https://www.zotero.org/groups/6595176/items/ZZPVDI4C)
+- [结果及图表说明](https://www.zotero.org/groups/6595176/items/Q8NS8FE9)
+- 6个stored附件MD5与分类回读通过；keys见[zotero-delivery.json](zotero-delivery.json)。科学代码/结果固定版本为6f6d0dc；后续此回执提交仅增加交付索引。
