@@ -1,0 +1,113 @@
+{
+  "normal": {
+    "status": "PASS_CONDITIONAL_NUMERICAL",
+    "radius_Earth": 2.4850265865091026,
+    "rows": 83288,
+    "material_counts": {
+      "core": 563,
+      "hhe": 11993,
+      "mixture": 55608,
+      "water": 15124
+    },
+    "max_independent_volatile_density_rel": 7.771561172376096e-16,
+    "max_TP_rel": 8.881784197001252e-16,
+    "raw_fit_residuals": {
+      "R": 1.3090047885248406e-07,
+      "P": 2.725617248901742e-07,
+      "T": 8.845016422606908e-08
+    },
+    "rejected_table_queries": 0.0,
+    "volatile_base_bar": 6309449.972212475,
+    "pure_HHe_gas_base_bar": 3877.114259688371,
+    "radius_in_observed_box": true,
+    "physical_equilibrium_certified": false,
+    "interfaces": [
+      {
+        "inner": "core",
+        "outer": "water",
+        "P_GPa": 630.9449972212475,
+        "T_K": 4423.789230544974,
+        "R_earth": 0.8797130731210533,
+        "M_earth": 2.404764,
+        "rho_inner": 15.996257148631923,
+        "rho_outer": 5.17789269192253
+      },
+      {
+        "inner": "water",
+        "outer": "mixture",
+        "P_GPa": 155.5001890192515,
+        "T_K": 2869.0208027889407,
+        "R_earth": 1.6534153712491277,
+        "M_earth": 5.210322,
+        "rho_inner": 3.251048304867188,
+        "rho_outer": 3.2195631724973715
+      },
+      {
+        "inner": "mixture",
+        "outer": "hhe",
+        "P_GPa": 0.3877114259688371,
+        "T_K": 1007.2483982290418,
+        "R_earth": 2.270269636248465,
+        "M_earth": 8.02794,
+        "rho_inner": 0.6382881962387085,
+        "rho_outer": 0.06564585204834915
+      }
+    ]
+  },
+  "tight": {
+    "status": "PASS_CONDITIONAL_NUMERICAL",
+    "radius_Earth": 2.48502654673746,
+    "rows": 83626,
+    "material_counts": {
+      "core": 863,
+      "hhe": 12023,
+      "mixture": 55613,
+      "water": 15127
+    },
+    "max_independent_volatile_density_rel": 8.881784197001252e-16,
+    "max_TP_rel": 8.881784197001252e-16,
+    "raw_fit_residuals": {
+      "R": 2.0385221345737107e-10,
+      "P": 7.394563955890718e-09,
+      "T": 1.2202733987943315e-09
+    },
+    "rejected_table_queries": 0.0,
+    "volatile_base_bar": 6309452.0627056165,
+    "pure_HHe_gas_base_bar": 3877.1145630129104,
+    "radius_in_observed_box": true,
+    "physical_equilibrium_certified": false,
+    "interfaces": [
+      {
+        "inner": "core",
+        "outer": "water",
+        "P_GPa": 630.9452062705616,
+        "T_K": 4423.78979251983,
+        "R_earth": 0.8797129151383434,
+        "M_earth": 2.404764,
+        "rho_inner": 15.99625853552037,
+        "rho_outer": 5.177893289096851
+      },
+      {
+        "inner": "water",
+        "outer": "mixture",
+        "P_GPa": 155.50021052347168,
+        "T_K": 2869.0208929616374,
+        "R_earth": 1.6534152972033627,
+        "M_earth": 5.210322,
+        "rho_inner": 3.251048448732332,
+        "rho_outer": 3.21956331573117
+      },
+      {
+        "inner": "mixture",
+        "outer": "hhe",
+        "P_GPa": 0.38771145630129106,
+        "T_K": 1007.24841933317,
+        "R_earth": 2.27026958421059,
+        "M_earth": 8.02794,
+        "rho_inner": 0.6382882049754374,
+        "rho_outer": 0.06564585554107441
+      }
+    ],
+    "radius_refinement_rel": 1.6004514158396432e-08
+  }
+}

@@ -101,3 +101,7 @@ tools/extend_tp.cpp -text whitespace=cr-at-eol
 
 # Preserve authored observation-review artifacts and recorded hashes.
 research/mass-radius-observation-review-20261117/** -text whitespace=cr-at-eol
+
+# Preserve exact compiled interfaces for the four-layer experiment.
+src/tp_profile.h -text whitespace=cr-at-eol
+src/volatile_mixture.h -text whitespace=cr-at-eol

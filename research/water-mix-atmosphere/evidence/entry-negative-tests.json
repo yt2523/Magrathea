@@ -1,0 +1,26 @@
+[
+  {
+    "test": "low_fe",
+    "exit": 1,
+    "stderr": "FAIL restricted native implementation requires fitting mass inside core callback=\n",
+    "native_fit_launched": false
+  },
+  {
+    "test": "bad_sum",
+    "exit": 1,
+    "stderr": "FAIL composition fractions must sum to 1 callback=\n",
+    "native_fit_launched": false
+  },
+  {
+    "test": "bad_split",
+    "exit": 1,
+    "stderr": "FAIL split fractions must be finite and in [0,1] callback=\n",
+    "native_fit_launched": false
+  },
+  {
+    "test": "nan_mass",
+    "exit": 1,
+    "stderr": "FAIL finite numeric input callback=\n",
+    "native_fit_launched": false
+  }
+]

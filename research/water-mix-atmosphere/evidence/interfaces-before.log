@@ -1,0 +1,72 @@
+tests/test_interfaces.cpp: In function ‘int main(int, char**)’:
+tests/test_interfaces.cpp:11:92: error: ‘class TPProfile’ has no member named ‘set_include_inner_water’; did you mean ‘set_include_water’?
+   11 |  tp.set_include_water(true);ck(!tp.applies_to_component(1)&&tp.applies_to_component(2));tp.set_include_inner_water(true);ck(tp.applies_to_component(1)&&!tp.applies_to_component(0));tp.set_include_inner_water(false);ck(!tp.applies_to_component(1));
+      |                                                                                            ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                                            set_include_water
+tests/test_interfaces.cpp:11:185: error: ‘class TPProfile’ has no member named ‘set_include_inner_water’; did you mean ‘set_include_water’?
+   11 |  tp.set_include_water(true);ck(!tp.applies_to_component(1)&&tp.applies_to_component(2));tp.set_include_inner_water(true);ck(tp.applies_to_component(1)&&!tp.applies_to_component(0));tp.set_include_inner_water(false);ck(!tp.applies_to_component(1));
+      |                                                                                                                                                                                         ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                                                                                                                                         set_include_water
+tests/test_interfaces.cpp:15:123: error: no matching function for call to ‘VolatileMixture::VolatileMixture(EOS&, EOS&, int)’
+   15 |  EOS g("g","./tabulated/ChabrierHHe0275.txt"),w("w","./tabulated/AQUA.txt");double p=.75e10,t=1500;VolatileMixture a(g,w,0),z(g,w,1),q(g,w,.25);
+      |                                                                                                                           ^
+tests/test_interfaces.cpp:15:123: note: there are 2 candidates
+In file included from tests/test_interfaces.cpp:1:
+src/volatile_mixture.h:20:5: note: candidate 1: ‘VolatileMixture::VolatileMixture(EOS&, EOS&, double, const std::string&, const std::string&)’
+   20 |     VolatileMixture(EOS& gas, EOS& water, double Z,
+      |     ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:20:5: note: candidate expects 5 arguments, 3 provided
+src/volatile_mixture.h:12:7: note: candidate 2: ‘VolatileMixture::VolatileMixture(VolatileMixture&&)’
+   12 | class VolatileMixture {
+      |       ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:12:7: note: candidate expects 1 argument, 3 provided
+tests/test_interfaces.cpp:15:132: error: no matching function for call to ‘VolatileMixture::VolatileMixture(EOS&, EOS&, int)’
+   15 |  EOS g("g","./tabulated/ChabrierHHe0275.txt"),w("w","./tabulated/AQUA.txt");double p=.75e10,t=1500;VolatileMixture a(g,w,0),z(g,w,1),q(g,w,.25);
+      |                                                                                                                                    ^
+tests/test_interfaces.cpp:15:132: note: there are 2 candidates
+src/volatile_mixture.h:20:5: note: candidate 1: ‘VolatileMixture::VolatileMixture(EOS&, EOS&, double, const std::string&, const std::string&)’
+   20 |     VolatileMixture(EOS& gas, EOS& water, double Z,
+      |     ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:20:5: note: candidate expects 5 arguments, 3 provided
+src/volatile_mixture.h:12:7: note: candidate 2: ‘VolatileMixture::VolatileMixture(VolatileMixture&&)’
+   12 | class VolatileMixture {
+      |       ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:12:7: note: candidate expects 1 argument, 3 provided
+tests/test_interfaces.cpp:15:143: error: no matching function for call to ‘VolatileMixture::VolatileMixture(EOS&, EOS&, double)’
+   15 |  EOS g("g","./tabulated/ChabrierHHe0275.txt"),w("w","./tabulated/AQUA.txt");double p=.75e10,t=1500;VolatileMixture a(g,w,0),z(g,w,1),q(g,w,.25);
+      |                                                                                                                                               ^
+tests/test_interfaces.cpp:15:143: note: there are 2 candidates
+src/volatile_mixture.h:20:5: note: candidate 1: ‘VolatileMixture::VolatileMixture(EOS&, EOS&, double, const std::string&, const std::string&)’
+   20 |     VolatileMixture(EOS& gas, EOS& water, double Z,
+      |     ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:20:5: note: candidate expects 5 arguments, 3 provided
+src/volatile_mixture.h:12:7: note: candidate 2: ‘VolatileMixture::VolatileMixture(VolatileMixture&&)’
+   12 | class VolatileMixture {
+      |       ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:12:7: note: candidate expects 1 argument, 3 provided
+tests/test_interfaces.cpp: In lambda function:
+tests/test_interfaces.cpp:16:247: error: no matching function for call to ‘VolatileMixture::VolatileMixture(EOS&, EOS&, float)’
+   16 |  ck(a.density(p,t)==g.density(p,t,0));ck(z.density(p,t)==w.density(p,t,0));ck(std::abs(q.density(p,t)*( .75/g.density(p,t,0)+.25/w.density(p,t,0))-1)<1e-14);bad([&]{q.gradient(p,t);});bad([&]{q.diagnostic(p,t);});bad([&]{VolatileMixture x(g,w,NAN);});bad([&]{VolatileMixture x(g,w,-.1);});bad([&]{q.density(0,t);});
+      |                                                                                                                                                                                                                                                       ^
+tests/test_interfaces.cpp:16:247: note: there are 2 candidates
+src/volatile_mixture.h:20:5: note: candidate 1: ‘VolatileMixture::VolatileMixture(EOS&, EOS&, double, const std::string&, const std::string&)’
+   20 |     VolatileMixture(EOS& gas, EOS& water, double Z,
+      |     ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:20:5: note: candidate expects 5 arguments, 3 provided
+src/volatile_mixture.h:12:7: note: candidate 2: ‘VolatileMixture::VolatileMixture(VolatileMixture&&)’
+   12 | class VolatileMixture {
+      |       ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:12:7: note: candidate expects 1 argument, 3 provided
+tests/test_interfaces.cpp: In lambda function:
+tests/test_interfaces.cpp:16:285: error: no matching function for call to ‘VolatileMixture::VolatileMixture(EOS&, EOS&, double)’
+   16 |  ck(a.density(p,t)==g.density(p,t,0));ck(z.density(p,t)==w.density(p,t,0));ck(std::abs(q.density(p,t)*( .75/g.density(p,t,0)+.25/w.density(p,t,0))-1)<1e-14);bad([&]{q.gradient(p,t);});bad([&]{q.diagnostic(p,t);});bad([&]{VolatileMixture x(g,w,NAN);});bad([&]{VolatileMixture x(g,w,-.1);});bad([&]{q.density(0,t);});
+      |                                                                                                                                                                                                                                                                                             ^
+tests/test_interfaces.cpp:16:285: note: there are 2 candidates
+src/volatile_mixture.h:20:5: note: candidate 1: ‘VolatileMixture::VolatileMixture(EOS&, EOS&, double, const std::string&, const std::string&)’
+   20 |     VolatileMixture(EOS& gas, EOS& water, double Z,
+      |     ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:20:5: note: candidate expects 5 arguments, 3 provided
+src/volatile_mixture.h:12:7: note: candidate 2: ‘VolatileMixture::VolatileMixture(VolatileMixture&&)’
+   12 | class VolatileMixture {
+      |       ^~~~~~~~~~~~~~~
+src/volatile_mixture.h:12:7: note: candidate expects 1 argument, 3 provided

@@ -1,0 +1,104 @@
+{
+  "TEST_CONDITIONAL": true,
+  "case": "tight",
+  "Zmix": 0.9957197888429162,
+  "x_H2_binary_proxy": 0.027096437568543935,
+  "helium_mass_fraction_inside_HHe": 0.275,
+  "helium_phase_equilibrium": "UNKNOWN",
+  "Gupta_domain": {
+    "P_GPa": [
+      0.25,
+      2000
+    ],
+    "T_K": [
+      750,
+      6000
+    ]
+  },
+  "whole_mixed_layer": {
+    "sample_counts": {
+      "BINARY_SINGLE_PHASE_PERMITTED": 40285,
+      "BINARY_NO_GAP": 15328
+    },
+    "row_count": 55613,
+    "P_GPa": [
+      0.38771145630129106,
+      155.50021052347168
+    ],
+    "T_K": [
+      1007.24841933317,
+      2869.0208929616374
+    ]
+  },
+  "volatile_boundaries": [
+    {
+      "status": "BINARY_SINGLE_PHASE_PERMITTED",
+      "x": 0.027096437568543935,
+      "x_low": 0.2813999687257598,
+      "x_high": 0.9354891415227911,
+      "ternary_status": "UNKNOWN_HELIUM",
+      "inner": "water",
+      "outer": "mixture",
+      "P_GPa": 155.50021052347168,
+      "T_K": 2869.0208929616374,
+      "R_earth": 1.6534152972033627,
+      "M_earth": 5.210322,
+      "rho_inner": 3.251048448732332,
+      "rho_outer": 3.21956331573117,
+      "adjoining_x_H2_proxy": [
+        0.0,
+        0.027096437568543935
+      ],
+      "boundary_equilibrium": "NOT_ENFORCED_PRESCRIBED_DISCONTINUITY",
+      "coexistence_signed_composition_residuals": [
+        -0.2813999687257598,
+        -0.9083927039542471
+      ]
+    },
+    {
+      "status": "BINARY_NO_GAP",
+      "x": 0.027096437568543935,
+      "x_low": null,
+      "x_high": null,
+      "ternary_status": "UNKNOWN_HELIUM",
+      "inner": "mixture",
+      "outer": "hhe",
+      "P_GPa": 0.38771145630129106,
+      "T_K": 1007.24841933317,
+      "R_earth": 2.27026958421059,
+      "M_earth": 8.02794,
+      "rho_inner": 0.6382882049754374,
+      "rho_outer": 0.06564585554107441,
+      "adjoining_x_H2_proxy": [
+        0.027096437568543935,
+        1.0
+      ],
+      "boundary_equilibrium": "NO_BINARY_GAP_AT_INTERFACE",
+      "coexistence_signed_composition_residuals": null
+    }
+  ],
+  "pure_water_layer": {
+    "sample_phase_id_counts": {
+      "5": 15127
+    },
+    "phase_id_legend": {
+      "4": "liquid",
+      "5": "supercritical OR superionic; not certified liquid",
+      "998": "different categorical corner phases; ambiguous",
+      "999": "outside AQUA domain"
+    },
+    "all_samples_liquid": false,
+    "P_GPa": [
+      155.50021052347168,
+      630.9452062705615
+    ],
+    "T_K": [
+      2869.0208929616374,
+      4423.78979251983
+    ]
+  },
+  "physical_four_layer_equilibrium_certified": false,
+  "thermal_entropy_consistency": "NOT_RESOLVED; fixed engineering TP",
+  "density_eos": "AVL approximation, not Gupta free-energy EOS",
+  "note": "Inside binodal favors equilibrium separation; does not establish spinodal instability. No boundary equilibrium enforced. Helium-removal projection is binary proxy only."
+}

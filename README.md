@@ -1,3 +1,7 @@
+## Current experimental branch: water / mixture / atmosphere
+
+`research/water-mix-atmosphere` adds one prescribed four-layer forward case, independently verified at two precision settings. **Numerics pass; physical phase-equilibrium boundaries are not certified.** See [purpose, equations, results, limitations and manual build commands](research/water-mix-atmosphere/README.md). This is the yt2523 development repository; the CID manual-release repository is unchanged. Shared progress stays in the single linked Zotero note.
+
 # 当前开发任务：水／HHe混合端元（2026-11-29）
 
 **条件数值对照通过；严格熵一致性未通过；均匀相平衡未验证。** 相同M、铁／水／HHe预算和规定TP下，分层R=2.524987590、混合R=2.283826352 R⊕，差9.55%。已在4次单例后停止，无新网格。DeepSeek编码、Codex独立验收。

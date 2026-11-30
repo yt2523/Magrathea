@@ -1,0 +1,24 @@
+{
+  "TEST_CONDITIONAL": true,
+  "state": "FINISHED",
+  "command": [
+    "/mnt/d/Codex/downloads/toi732c-three-volatile-layers-20261130/source/build/test_four",
+    "/mnt/d/Codex/downloads/toi732c-three-volatile-layers-20261130/common-tp-fine.csv",
+    "/mnt/d/Codex/downloads/toi732c-three-volatile-layers-20261130/cases/tight/model.csv",
+    "tight",
+    "8.04",
+    ".2991",
+    ".6979",
+    ".003",
+    ".5",
+    ".5"
+  ],
+  "binary_sha256": "9302a54cd39a7add8db98ab504cb68c231af529de9b3f54501bd02a4052996e8",
+  "profile_sha256": "d3850ba1d9b281dcad57a77a5b29104c27895dff8a80170530579d5771f9e548",
+  "aqua_sha256": "c493e0fb214bef945dacb3abf076c4f11b8c27b58aa9d174c293947236db5768",
+  "baseline": "b0ce6906ca4f51edd0323fbbd713c5d81f23371b",
+  "helium_equilibrium": "UNKNOWN",
+  "thermal_model": "fixed engineering TP, not mixture adiabat",
+  "exit": 0,
+  "seconds": 133.513937748
+}

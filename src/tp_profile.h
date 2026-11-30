@@ -15,8 +15,10 @@ struct TPState {
 
 class TPProfile {
 public:
+    void set_include_inner_water(bool enabled) { include_inner_water_ = enabled; }
+
     inline void set_include_water(bool enabled) { include_water_ = enabled; }
-    inline bool applies_to_component(int slot) const { return slot == 3 || (include_water_ && slot == 2); }
+    inline bool applies_to_component(int slot) const { return slot == 3 || (include_water_ && slot == 2) || (include_inner_water_ && slot == 1); }
 
     // Load a UTF-8 ASCII CSV with exact header "P_bar,T_K" and >= 2 data rows.
     // Throws std::runtime_error on any format/content error.
@@ -33,6 +35,8 @@ public:
     const std::vector<double>& pressures_cgs() const { return p_cgs_; }
 
 private:
+    bool include_inner_water_ = false;
+
     bool include_water_ = false;
     TPProfile() {}  // populated by load_csv
     std::vector<double> p_cgs_;     // strictly increasing

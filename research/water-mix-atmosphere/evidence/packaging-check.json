@@ -1,0 +1,9 @@
+{
+  "packaged_build": "PASS; fresh compilation, no native run",
+  "standalone_archived_checker": "PASS normal+tight, 166914 rows",
+  "standalone_binodal_tests": 117,
+  "packaged_physical_screen": "exact JSON equality with reviewed tight evidence",
+  "snapshot_bytes_match_actual_compiled_source": true,
+  "root_interface_headers_match_snapshot": true,
+  "native_models_added_after_tight": 0
+}

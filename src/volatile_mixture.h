@@ -17,7 +17,15 @@ public:
         double nabla_native_g, nabla_native_w;
     };
 
-    VolatileMixture(EOS& gas, EOS& water, double Z,
+        VolatileMixture(EOS& gas, EOS& water, double Z)
+        : gas_eos_(gas), water_eos_(water), Z_(Z)
+    {
+        if (!(Z >= 0.0 && Z <= 1.0)) {
+            throw std::invalid_argument("Z must be in [0,1]");
+        }
+    }
+
+VolatileMixture(EOS& gas, EOS& water, double Z,
                     const std::string& rawHHe, const std::string& rawAQUA)
         : gas_eos_(gas), water_eos_(water), Z_(Z) {
         if (!std::isfinite(Z) || Z < 0.0 || Z > 1.0) {
@@ -49,6 +57,10 @@ public:
     }
 
     double gradient(double P_cgs, double T) const {
+        if (Z_ > 0.0 && Z_ < 1.0 && (!gas_thermo_ || !water_thermo_)) {
+            throw std::logic_error("Thermal data not loaded: density-only mixture");
+        }
+
         validate_input(P_cgs, T);
         if (Z_ == 0.0) {
             validate_domain(gas_eos_, P_cgs, T);
@@ -87,6 +99,10 @@ public:
     }
 
     Diagnostic diagnostic(double P_cgs, double T) const {
+        if (Z_ > 0.0 && Z_ < 1.0 && (!gas_thermo_ || !water_thermo_)) {
+            throw std::logic_error("Thermal data not loaded: density-only mixture");
+        }
+
         if (Z_ <= 0.0 || Z_ >= 1.0) {
             throw std::logic_error("diagnostic only valid for interior Z");
         }
