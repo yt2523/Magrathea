@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-07 Europe/London",
+  "purpose": "literature assumptions, target assessment and public scientific baselines",
+  "new_planet_models": 0,
+  "new_DeepSeek_calls": 0,
+  "physical_EOS_changes": false,
+  "target_change_approved": false,
+  "papers": [
+    {
+      "name": "athenaia2026",
+      "url": "https://arxiv.org/pdf/2512.01805v3",
+      "doi": "10.3847/1538-4357/ae64ff",
+      "sha256": "cc2b2ff351fc9f813a1aaa6a30e45d8cbf25947e372d9b835c357faef6a799fe",
+      "bytes": 4772666,
+      "status": "downloaded versioned author preprint, not publisher PDF"
+    },
+    {
+      "name": "howard2025",
+      "url": "https://arxiv.org/pdf/2507.06288v1",
+      "doi": "10.1051/0004-6361/202556322",
+      "sha256": "0fc806e84697268625d618a7d624996a335ada69d6c7cad3d38403247992a134",
+      "bytes": 26743762,
+      "status": "downloaded versioned author preprint, not publisher PDF"
+    },
+    {
+      "name": "benneke2024",
+      "url": "https://arxiv.org/pdf/2403.03325v1",
+      "doi": null,
+      "sha256": "9008bf7a74f7e6a64499672a77ec878526d07ca894b36b7586e32f0d561f3f72",
+      "bytes": 10420955,
+      "status": "downloaded versioned author preprint, not publisher PDF"
+    },
+    {
+      "name": "aguichine2025",
+      "url": "https://arxiv.org/pdf/2412.17945v2",
+      "doi": "10.48550/arXiv.2412.17945",
+      "sha256": "3c88a8d5df683728ba07634871f0f66b6a0b0600366ad0b4e749107dd8489499",
+      "bytes": 1332647,
+      "status": "versioned author preprint, not publisher PDF",
+      "journal_DOI": "10.3847/1538-4357/add935"
+    }
+  ],
+  "external_dataset": {
+    "doi": "10.5281/zenodo.18937844",
+    "version": "v1.0.0",
+    "files": [
+      {
+        "file": "regular_MR_grid_TOI_270_d_Tint25.0_Ab0.20_20260303.npy",
+        "url": "https://zenodo.org/api/records/18937844/files/regular_MR_grid_TOI_270_d_Tint25.0_Ab0.20_20260303.npy/content",
+        "md5": "6b3dabd1f578fb3124c343c409ef1e22",
+        "sha256": "535334bde3ce67f688b92c8a50721e8abbef8f93c74208060353594124e7cd2b",
+        "bytes": 15024
+      },
+      {
+        "file": "regular_MR_grid_TOI_270_d_Tint25.0_Ab0.40_20260223.npy",
+        "url": "https://zenodo.org/api/records/18937844/files/regular_MR_grid_TOI_270_d_Tint25.0_Ab0.40_20260223.npy/content",
+        "md5": "aba3043cfa287b75112e46783f0dd231",
+        "sha256": "ca5a8b0ff42a92e7ad0dcca81580a766924257ddbb9ea4f898b479927acb0e4d",
+        "bytes": 15024
+      },
+      {
+        "file": "regular_MR_grid_TOI_270_d_Tint25.0_Ab0.00_20260223.npy",
+        "url": "https://zenodo.org/api/records/18937844/files/regular_MR_grid_TOI_270_d_Tint25.0_Ab0.00_20260223.npy/content",
+        "md5": "ebf9cb5aae998bd91999858d06adeb0f",
+        "sha256": "fac009e6cdf626a078622eae3675438f237b98d3944b6ebd71e4cdf5c2aecaf8",
+        "bytes": 15024
+      },
+      {
+        "file": "regular_MR_grid_coordinates.npz",
+        "url": "https://zenodo.org/api/records/18937844/files/regular_MR_grid_coordinates.npz/content",
+        "md5": "ba7c0c539d25a553909f6f2e53154389",
+        "sha256": "740b084140fe8dade2f7e84e0f086190a8eaacac885ca56000c573dea2e55727",
+        "bytes": 1082
+      },
+      {
+        "file": "plot_MR_for_Zenodo.py",
+        "url": "https://zenodo.org/api/records/18937844/files/plot_MR_for_Zenodo.py/content",
+        "md5": "5e218a17015f179eecede41a90abbfaa",
+        "sha256": "c0415822bf0220aa3ad5eb382d7a651ecee4f40f55b0e0011fa628e4a422022d",
+        "bytes": 2286
+      },
+      {
+        "file": "plot_demixing_maps_Zenodo.py",
+        "url": "https://zenodo.org/api/records/18937844/files/plot_demixing_maps_Zenodo.py/content",
+        "md5": "ab5a5b88b268ea3d0ebfa09b14d6c7d7",
+        "sha256": "345bf20a8354bf39c32e3710f9b14dee696d1ecd8d7147138853397ac45588d3",
+        "bytes": 3951
+      },
+      {
+        "file": "StableZ_allMasses_Teqs.npz",
+        "url": "https://zenodo.org/api/records/18937844/files/StableZ_allMasses_Teqs.npz/content",
+        "md5": "cb5d4161f9dd182f770f1be6194e11b5",
+        "sha256": "8512f603ff0aa6d59562f348e894303c2d334e6dc87e63208bbf8cecb24e9ff6",
+        "bytes": 62130
+      }
+    ],
+    "author_scripts_executed": false
+  },
+  "array_inspection": {
+    "regular_MR_grid_coordinates.npz": {
+      "masses": {
+        "shape": [
+          7
+        ],
+        "dtype": "float64",
+        "min": 2.86972662,
+        "max": 20.0,
+        "values": [
+          2.86972662,
+          4.23134484,
+          5.13803866,
+          6.23901909,
+          9.19928784,
+          13.56413495,
+          20.0
+        ],
+        "nan_count": 0
+      },
+      "log10_fEnvs": {
+        "shape": [
+          19
+        ],
+        "dtype": "float64",
+        "min": -3.9482873274531474,
+        "max": 0.0,
+        "values": [
+          -3.9482873274531474,
+          -3.6853591593164343,
+          -3.422430991179721,
+          -3.159502823043008,
+          -2.8965746549062947,
+          -2.6336464867695817,
+          -2.3707183186328686,
+          -2.107790150496155,
+          -1.844861982359442,
+          -1.581933814222729,
+          -1.3190056460860156,
+          -1.0560774779493025,
+          -0.7931493098125895,
+          -0.5302211416758764,
+          -0.2672929735391633,
+          -0.004364805402450088,
+          -0.0004345117740176917,
+          -4.3431619807505604e-05,
+          0.0
+        ],
+        "nan_count": 0
+      },
+      "zEnvs": {
+        "shape": [
+          14
+        ],
+        "dtype": "float64",
+        "min": 0.01,
+        "max": 1.0,
+        "values": [
+          0.01,
+          0.1,
+          0.35,
+          0.4,
+          0.5,
+          0.55,
+          0.6,
+          0.65,
+          0.7,
+          0.75,
+          0.8,
+          0.85,
+          0.9,
+          1.0
+        ],
+        "nan_count": 0
+      }
+    },
+    "StableZ_allMasses_Teqs.npz": {
+      "albedos": {
+        "shape": [
+          3
+        ],
+        "dtype": "float64",
+        "min": 0.0,
+        "max": 0.4,
+        "values": [
+          0.0,
+          0.2,
+          0.4
+        ],
+        "nan_count": 0
+      },
+      "masses_mEarth": {
+        "shape": [
+          7
+        ],
+        "dtype": "float64",
+        "min": 2.86972662,
+        "max": 20.0,
+        "values": [
+          2.86972662,
+          4.23134484,
+          5.13803866,
+          6.23901909,
+          9.19928784,
+          13.56413495,
+          20.0
+        ],
+        "nan_count": 0
+      },
+      "fEnvs": {
+        "shape": [
+          24
+        ],
+        "dtype": "float64",
+        "min": 0.0,
+        "max": 1.0,
+        "values": [
+          0.0,
+          1e-05,
+          1.8320113845008654e-05,
+          3.356265712940778e-05,
+          6.148716995517419e-05,
+          0.00011264519535861881,
+          0.0002063672803063137,
+          0.0003780672069096484,
+          0.00069262342716492,
+          0.0012688940037381396,
+          0.0023246282605731555,
+          0.004258745438102465,
+          0.00780207012629485,
+          0.014293481294046272,
+          0.026185820454842933,
+          0.04797272118576793,
+          0.0878865713578127,
+          0.16100919927226057,
+          0.29497068607614985,
+          0.5403896549855375,
+          0.99,
+          0.999,
+          0.9999,
+          1.0
+        ],
+        "nan_count": 0
+      },
+      "zEnvs": {
+        "shape": [
+          15
+        ],
+        "dtype": "float64",
+        "min": 0.0,
+        "max": 1.0,
+        "values": [
+          0.0,
+          0.01,
+          0.1,
+          0.35,
+          0.4,
+          0.5,
+          0.55,
+          0.6,
+          0.65,
+          0.7,
+          0.75,
+          0.8,
+          0.85,
+          0.9,
+          1.0
+        ],
+        "nan_count": 0
+      },
+      "stable_z": {
+        "shape": [
+          3,
+          7,
+          15,
+          24
+        ],
+        "dtype": "float64",
+        "min": 0.0,
+        "max": 1.0,
+        "values": null,
+        "nan_count": 3393
+      }
+    },
+    "regular_MR_grid_TOI_270_d_Tint25.0_Ab0.00_20260223.npy": {
+      "shape": [
+        7,
+        19,
+        14
+      ],
+      "finite_count": 1862,
+      "total": 1862,
+      "min": 1.3656657715823972,
+      "max": 13.712665803938783
+    },
+    "regular_MR_grid_TOI_270_d_Tint25.0_Ab0.20_20260303.npy": {
+      "shape": [
+        7,
+        19,
+        14
+      ],
+      "finite_count": 1862,
+      "total": 1862,
+      "min": 1.3591155527020986,
+      "max": 13.42146326305038
+    },
+    "regular_MR_grid_TOI_270_d_Tint25.0_Ab0.40_20260223.npy": {
+      "shape": [
+        7,
+        19,
+        14
+      ],
+      "finite_count": 1862,
+      "total": 1862,
+      "min": 1.3523623787929409,
+      "max": 12.487696867206408
+    }
+  },
+  "report_sha256": "df4ea8ddea0287e29f80e7e505e47e6ed67993d024093e3c0d502c319747ae82",
+  "archive_scope": "Self-authored synthesis and public source identities only; no third-party PDFs, source scripts or private service receipts."
+}
