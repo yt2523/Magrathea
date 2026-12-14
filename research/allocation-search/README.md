@@ -70,3 +70,7 @@ Adaptive advisory (no planets):
 python3 -B research/allocation-search/suggest_next.py --data research/allocation-search/evidence/combined-results.json --out /mnt/d/Codex/downloads/NEW-next-points.json --limit 4
 ```
 The4 stored recommendations are uncomputed; actual acceleration and physical-area completeness remain unproven.
+
+## Handoff and personal records
+
+The [shared handoff](https://www.zotero.org/groups/6595176/items/VDGBVMRW) receives major milestones and collaboration interfaces only. Detailed personal progress is recorded in `D:/Codex/downloads/toi732c-allocation-search-20261214/PERSONAL_RESEARCH_LOG.md`. Read the latest milestone and personal log when resuming; do not automatically rerun archived campaigns.
