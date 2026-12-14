@@ -55,3 +55,6 @@ Use yt2523/Magrathea for development, tests and new hypotheses. cid02399021/Magr
 > Historical dated contract: DeepSeek cap/epoch language below is superseded by the 2026-11-13 shared100/day policy. Scientific evidence and closed-run scope remain historical; no automatic rerun.
 
 Read current branch README and research/unified-hhe-100bar-20261112/README.md before coding. This milestone has4 completed native runs and must not be restarted automatically. New mode0 selector is gas_hhe_iso_adiabatic100, no externalTP, strictaudit before integration. Force make -B for clean builds; reusing old object caches was associated with allocator failure in a test harness; fresh rebuilding resolved it. DeepSeek remains programmer; gas seam fixed, water seams/RCB/oldTPinitializer remain open.
+
+## 2026-12-14 个人研究记录例外
+用户个人内部结构研究：详细记录仅个人MD，当前D:/Codex/downloads/toi732c-allocation-search-20261214/PERSONAL_RESEARCH_LOG.md；共享Zotero仅大节点与必要接口，优先于旧逐轮同步要求。参见YEAR4_PROJECT_RULES最新补充。

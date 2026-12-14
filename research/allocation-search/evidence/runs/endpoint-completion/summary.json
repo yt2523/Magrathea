@@ -1,0 +1,46 @@
+{
+  "gridcells": [
+    {
+      "R_Earth": 2.5247773588667077,
+      "check_result": "NUMERICAL_PASS",
+      "eta": 0.25,
+      "in_observed_box": false,
+      "interface_flags": "[{\"P_GPa\": 0.7972069141531352, \"T_K\": 1193.7765781114529, \"diagnostic\": \"NO_BINARY_GAP_FOR_IMPOSED_JUMP\", \"index\": 70471, \"inner_material\": \"water\", \"outer_material\": \"mixture\", \"residual_inner\": null, \"residual_outer\": null, \"x_high\": null, \"x_inner\": 0.0, \"x_low\": null, \"x_outer\": 0.9831399641411858}, {\"P_GPa\": 0.5644102817746631, \"T_K\": 1105.8845920774318, \"diagnostic\": \"NO_BINARY_GAP_FOR_IMPOSED_JUMP\", \"index\": 70885, \"inner_material\": \"mixture\", \"outer_material\": \"hhe\", \"residual_inner\": null, \"residual_outer\": null, \"x_high\": null, \"x_inner\": 0.9831399641411858, \"x_low\": null, \"x_outer\": 1.0}]",
+      "key": "5cbf43d810c7141067794adb3d00ae620827cfb44680e6f515a5c080fadb4c76",
+      "phase_counts": "{\"BINARY_NO_GAP\": 414}",
+      "reason": "",
+      "residual_RE": 0.1347773588667076,
+      "seconds": 146.69303226470947,
+      "status": "DONE",
+      "z": 0.1
+    },
+    {
+      "R_Earth": 2.4222507065038097,
+      "check_result": "NUMERICAL_PASS",
+      "eta": 1.0,
+      "in_observed_box": true,
+      "interface_flags": "[{\"P_GPa\": 1.6106514340061617, \"T_K\": 1354.238001219342, \"diagnostic\": \"NO_BINARY_GAP_FOR_IMPOSED_JUMP\", \"index\": 65045, \"inner_material\": \"water\", \"outer_material\": \"mixture\", \"residual_inner\": null, \"residual_outer\": null, \"x_high\": null, \"x_inner\": 0.0, \"x_low\": null, \"x_outer\": 0.8662939831761818}]",
+      "key": "a56407d7f0c351aa6d69f719adac634e9b94a3c167cb1ad48b109ce9d10a494f",
+      "phase_counts": "{\"BINARY_NO_GAP\": 6727, \"UNKNOWN_OUTSIDE_PAPER_DOMAIN\": 11523}",
+      "reason": "",
+      "residual_RE": 0.03225070650380957,
+      "seconds": 136.40011644363403,
+      "status": "DONE",
+      "z": 0.5
+    },
+    {
+      "R_Earth": 2.310645805130449,
+      "check_result": "NUMERICAL_PASS",
+      "eta": 1.0,
+      "in_observed_box": true,
+      "interface_flags": "[{\"P_GPa\": 18.30231805539434, \"T_K\": 1976.611335775871, \"diagnostic\": \"NOT_A_COEXISTENCE_PAIR\", \"index\": 38799, \"inner_material\": \"water\", \"outer_material\": \"mixture\", \"residual_inner\": -0.46807714618754725, \"residual_outer\": -0.6005005175248695, \"x_high\": 0.8547911424242376, \"x_inner\": 0.0, \"x_low\": 0.46807714618754725, \"x_outer\": 0.25429062489936805}]",
+      "key": "eddce01282abd2ccd0cc809e40e65e6662b5ef0923844f71f0fe7dda311047bb",
+      "phase_counts": "{\"BINARY_NO_GAP\": 15798, \"BINARY_SINGLE_PHASE_PERMITTED\": 17173, \"UNKNOWN_OUTSIDE_PAPER_DOMAIN\": 11522}",
+      "reason": "",
+      "residual_RE": -0.07935419486955109,
+      "seconds": 132.8708517551422,
+      "status": "DONE",
+      "z": 0.95
+    }
+  ]
+}

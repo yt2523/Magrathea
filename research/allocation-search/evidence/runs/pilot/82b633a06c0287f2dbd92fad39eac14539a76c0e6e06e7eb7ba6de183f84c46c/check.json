@@ -1,0 +1,78 @@
+{
+  "Fe_mass": 2.4047639999999997,
+  "H2O_mass": 5.611115999999999,
+  "HHe_mass": 0.02412,
+  "R_Earth": 2.497219283007243,
+  "R_residual_signed": 0.1072192830072427,
+  "TEST_CONDITIONAL": true,
+  "helium": "UNKNOWN",
+  "in_obs_box": false,
+  "interfaces": [
+    {
+      "M": 2.404763999999999,
+      "P": 632.2906102534436,
+      "R": 0.8795948996767261,
+      "T": 4427.402710889235,
+      "from_material": "core",
+      "index": 563,
+      "to_material": "water"
+    },
+    {
+      "M": 7.786739999999999,
+      "P": 9.254590333758465,
+      "R": 2.184624312413275,
+      "T": 1773.7869514890044,
+      "from_material": "water",
+      "index": 46146,
+      "to_material": "mixture"
+    },
+    {
+      "M": 8.027939999999997,
+      "P": 0.38017724332641345,
+      "R": 2.2816387634291573,
+      "T": 1001.9548081948603,
+      "from_material": "mixture",
+      "index": 71300,
+      "to_material": "hhe"
+    }
+  ],
+  "mixed_phase_counts": {
+    "BINARY_NO_GAP": 15327,
+    "BINARY_SINGLE_PHASE_PERMITTED": 9827
+  },
+  "physical_equilibrium_certified": false,
+  "rows": 83292,
+  "status": "NUMERICAL_PASS",
+  "thermal": "UNRESOLVED",
+  "totalM_Earth": 8.039999999999997,
+  "volatile_boundaries": [
+    {
+      "P_GPa": 9.254590333758465,
+      "T_K": 1773.7869514890044,
+      "diagnostic": "NOT_A_COEXISTENCE_PAIR",
+      "index": 46146,
+      "inner_material": "water",
+      "outer_material": "mixture",
+      "residual_inner": -0.5353807318670243,
+      "residual_outer": -0.5584913584068737,
+      "x_high": 0.8127819833062417,
+      "x_inner": 0.0,
+      "x_low": 0.5353807318670243,
+      "x_outer": 0.25429062489936805
+    },
+    {
+      "P_GPa": 0.38017724332641345,
+      "T_K": 1001.9548081948603,
+      "diagnostic": "NO_BINARY_GAP_FOR_IMPOSED_JUMP",
+      "index": 71300,
+      "inner_material": "mixture",
+      "outer_material": "hhe",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.25429062489936805,
+      "x_low": null,
+      "x_outer": 1.0
+    }
+  ]
+}

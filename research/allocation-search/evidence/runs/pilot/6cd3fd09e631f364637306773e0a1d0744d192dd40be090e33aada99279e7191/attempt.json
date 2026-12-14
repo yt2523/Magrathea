@@ -1,0 +1,64 @@
+{
+  "R_Earth": 2.4510735446843266,
+  "artifact_hashes": {
+    "OUT.csv": "78df7fa737e634456695a1666de73dabbd0640e7cef006e5feb865e3feb300ae",
+    "OUT.csv.meta.csv": "41cb71982c1fae5a703caca017dbec2cac8c0b40243d04c607437d1abec43544",
+    "check.json": "c4eef12a781926d498d2dc9eba714348530751ab5296a94f3ee0d422e48dea4b",
+    "stderr.log": "2702cd733cdf34f1f82f68934960e141cacb50b7682c177e7318a41f0916df98",
+    "stdout.log": "797c2e7af9f15ba21809acfada1cd6d1a032c5055014d6555769b31ea0ad13c0"
+  },
+  "eta": 0.75,
+  "fe": 0.2991,
+  "gas": 0.003,
+  "in_observed_box": true,
+  "interface_flags": [
+    {
+      "P_GPa": 298.74330122769004,
+      "T_K": 3413.4303810568563,
+      "diagnostic": "NOT_A_COEXISTENCE_PAIR",
+      "index": 8610,
+      "inner_material": "water",
+      "outer_material": "mixture",
+      "residual_inner": -0.2813289009558852,
+      "residual_outer": -0.9102871220025828,
+      "x_high": 0.9373835595711267,
+      "x_inner": 0.0,
+      "x_low": 0.2813289009558852,
+      "x_outer": 0.027096437568543935
+    },
+    {
+      "P_GPa": 0.19580482290573523,
+      "T_K": 834.18106193697,
+      "diagnostic": "UNKNOWN_OUTSIDE_PAPER_DOMAIN",
+      "index": 72010,
+      "inner_material": "mixture",
+      "outer_material": "hhe",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.027096437568543935,
+      "x_low": null,
+      "x_outer": 1.0
+    }
+  ],
+  "key": "6cd3fd09e631f364637306773e0a1d0744d192dd40be090e33aada99279e7191",
+  "mass": 8.04,
+  "outcome": "NUMERICAL_PASS",
+  "phase_counts": {
+    "BINARY_NO_GAP": 15795,
+    "BINARY_SINGLE_PHASE_PERMITTED": 47307,
+    "UNKNOWN_OUTSIDE_PAPER_DOMAIN": 298
+  },
+  "precision": "normal",
+  "qG": 0.7500000000000001,
+  "qW": 0.7499999999999968,
+  "reason": "",
+  "residual_RE": 0.061073544684326464,
+  "returncode": 0,
+  "seconds": 151.15670228004456,
+  "started_at": 1797257138.4283733,
+  "status": "DONE",
+  "timeout": 300.0,
+  "water": 0.6979,
+  "z": 0.9957197888429162
+}

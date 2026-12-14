@@ -1,0 +1,63 @@
+{
+  "R_Earth": 2.497219283007243,
+  "artifact_hashes": {
+    "OUT.csv": "6d52c962ebdf927a16c397cc38d0d10280d11345db19e31f1d803960529d8836",
+    "OUT.csv.meta.csv": "b3053b44a707b6fa6590a37f6c76e2ca207b5deb794afa851ca4f6cde0a0276e",
+    "check.json": "a5e6893ac5b2adf74f56181c9ffe99972d4e145373cc6e4f8b5de1296e26df51",
+    "stderr.log": "0a1e00d1c8c6d9a9d3496a95d31a6059fb5f1655dfee6935979f4e8fc3da406a",
+    "stdout.log": "797c2e7af9f15ba21809acfada1cd6d1a032c5055014d6555769b31ea0ad13c0"
+  },
+  "eta": 0.5,
+  "fe": 0.2991,
+  "gas": 0.003,
+  "in_observed_box": false,
+  "interface_flags": [
+    {
+      "P_GPa": 9.254590333758465,
+      "T_K": 1773.7869514890044,
+      "diagnostic": "NOT_A_COEXISTENCE_PAIR",
+      "index": 46146,
+      "inner_material": "water",
+      "outer_material": "mixture",
+      "residual_inner": -0.5353807318670243,
+      "residual_outer": -0.5584913584068737,
+      "x_high": 0.8127819833062417,
+      "x_inner": 0.0,
+      "x_low": 0.5353807318670243,
+      "x_outer": 0.25429062489936805
+    },
+    {
+      "P_GPa": 0.38017724332641345,
+      "T_K": 1001.9548081948603,
+      "diagnostic": "NO_BINARY_GAP_FOR_IMPOSED_JUMP",
+      "index": 71300,
+      "inner_material": "mixture",
+      "outer_material": "hhe",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.25429062489936805,
+      "x_low": null,
+      "x_outer": 1.0
+    }
+  ],
+  "key": "82b633a06c0287f2dbd92fad39eac14539a76c0e6e06e7eb7ba6de183f84c46c",
+  "mass": 8.04,
+  "outcome": "NUMERICAL_PASS",
+  "phase_counts": {
+    "BINARY_NO_GAP": 15327,
+    "BINARY_SINGLE_PHASE_PERMITTED": 9827
+  },
+  "precision": "normal",
+  "qG": 0.5,
+  "qW": 0.040836796102593456,
+  "reason": "",
+  "residual_RE": 0.1072192830072427,
+  "returncode": 0,
+  "seconds": 233.74416708946228,
+  "started_at": 1797256904.1750872,
+  "status": "DONE",
+  "timeout": 300.0,
+  "water": 0.6979,
+  "z": 0.95
+}

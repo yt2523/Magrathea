@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": 6,
+  "scope": "MOCK_ONLY; no planets",
+  "covered": [
+    "missing_receipt_field",
+    "contradictory_state",
+    "precision_identity",
+    "nonfinite_timeout",
+    "invalid_limit",
+    "successful_resume_after_restoration"
+  ]
+}

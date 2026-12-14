@@ -1,0 +1,64 @@
+{
+  "R_Earth": 2.4686848341153342,
+  "artifact_hashes": {
+    "OUT.csv": "de5b19526db65b2f8a051fff64715d09c3ed17f229316d35af14e8830cd32838",
+    "OUT.csv.meta.csv": "5000727e187ef85f25924ed92fc01de0b50aa1b5d8460f692d2e465a53ed8ca0",
+    "check.json": "1d4dd349e9946537a5cab0301be7712d78eba854303f41f5b0de63601c5dacf6",
+    "stderr.log": "fbe9d02be5c9816530920ed1e341274987ad3932d52bfc8439be13390d4ab158",
+    "stdout.log": "797c2e7af9f15ba21809acfada1cd6d1a032c5055014d6555769b31ea0ad13c0"
+  },
+  "eta": 0.75,
+  "fe": 0.2991,
+  "gas": 0.003,
+  "in_observed_box": true,
+  "interface_flags": [
+    {
+      "P_GPa": 13.714343272336155,
+      "T_K": 1886.9243665400575,
+      "diagnostic": "NOT_A_COEXISTENCE_PAIR",
+      "index": 41931,
+      "inner_material": "water",
+      "outer_material": "mixture",
+      "residual_inner": -0.49585378539207614,
+      "residual_outer": -0.5841922729382891,
+      "x_high": 0.8384828978376572,
+      "x_inner": 0.0,
+      "x_low": 0.49585378539207614,
+      "x_outer": 0.25429062489936805
+    },
+    {
+      "P_GPa": 0.19031014561475273,
+      "T_K": 827.5238233707682,
+      "diagnostic": "UNKNOWN_OUTSIDE_PAPER_DOMAIN",
+      "index": 72071,
+      "inner_material": "mixture",
+      "outer_material": "hhe",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.25429062489936805,
+      "x_low": null,
+      "x_outer": 1.0
+    }
+  ],
+  "key": "a3306f32f7e0cd4c79b55f3d2bd2fc4abc6d85a3d6a248417104397567356e91",
+  "mass": 8.04,
+  "outcome": "NUMERICAL_PASS",
+  "phase_counts": {
+    "BINARY_NO_GAP": 15799,
+    "BINARY_SINGLE_PHASE_PERMITTED": 14041,
+    "UNKNOWN_OUTSIDE_PAPER_DOMAIN": 300
+  },
+  "precision": "normal",
+  "qG": 0.7500000000000001,
+  "qW": 0.06125519415389019,
+  "reason": "",
+  "residual_RE": 0.07868483411533411,
+  "returncode": 0,
+  "seconds": 265.9464023113251,
+  "started_at": 1797256910.4911647,
+  "status": "DONE",
+  "timeout": 300.0,
+  "water": 0.6979,
+  "z": 0.95
+}

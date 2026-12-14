@@ -1,0 +1,128 @@
+[
+  {
+    "key": "b875c92a9e908de8c646716e170deeeba65a55206be05075e0a6afc01cce0647",
+    "volatile_rows": 82729,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "5cbf43d810c7141067794adb3d00ae620827cfb44680e6f515a5c080fadb4c76",
+    "volatile_rows": 82732,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "fdd8375adfe2f550fba250491abd4227eafa012bc359b77bc61b5625fe5935a7",
+    "volatile_rows": 82733,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "aa005c3d18da209532b9a9b1692980b1aefb089278623d4089b3b749ecb72805",
+    "volatile_rows": 82732,
+    "max_independent_rho_rel": 8.881784197001252e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "2e5df4b0da711449fa2b1d116088bff9f65bb04f3150b5a5d49f645b1a63c2d9",
+    "volatile_rows": 82734,
+    "max_independent_rho_rel": 8.881784197001252e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "9c1d3edb23125aaf490c480f2f5c1f8c84e22ee9e7bc0e7536b5c135ea9daea4",
+    "volatile_rows": 82731,
+    "max_independent_rho_rel": 8.881784197001252e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "e92a9314d97e0402449cac211ce1744669f2a7bb02680d1d6e70eaa76c417deb",
+    "volatile_rows": 82732,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "b32333c5bd99872fed6a041dea0e4e85d10d68935bd849f84ad713e597201208",
+    "volatile_rows": 82730,
+    "max_independent_rho_rel": 8.881784197001252e-16,
+    "max_independent_TP_rel": 9.992007221626409e-16
+  },
+  {
+    "key": "a56407d7f0c351aa6d69f719adac634e9b94a3c167cb1ad48b109ce9d10a494f",
+    "volatile_rows": 82732,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "63d611a569ddecff722620bb56a5570a66a77a651dbb8013965baa435b15f7fe",
+    "volatile_rows": 82731,
+    "max_independent_rho_rel": 8.881784197001252e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "a8a7612d5739e10dc876dad453694a2b375ad2c1500683148cfbf9a0d2d8d8be",
+    "volatile_rows": 82729,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "d5cf3ab007b3bbff843579ad8a7352d11a7007cefe6f211772d1784ac0f663f0",
+    "volatile_rows": 82729,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "6adde22e35e316d78bb8cc80c621a26b8b68d6f9b559cd85c606dac35daa562d",
+    "volatile_rows": 82731,
+    "max_independent_rho_rel": 7.771561172376096e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "42c3a857a1359003d964f7076fb4c6fa57c72545e365a844905fd83ad65fa61a",
+    "volatile_rows": 82728,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "82b633a06c0287f2dbd92fad39eac14539a76c0e6e06e7eb7ba6de183f84c46c",
+    "volatile_rows": 82729,
+    "max_independent_rho_rel": 6.661338147750939e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "a3306f32f7e0cd4c79b55f3d2bd2fc4abc6d85a3d6a248417104397567356e91",
+    "volatile_rows": 82729,
+    "max_independent_rho_rel": 7.771561172376096e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "eddce01282abd2ccd0cc809e40e65e6662b5ef0923844f71f0fe7dda311047bb",
+    "volatile_rows": 82729,
+    "max_independent_rho_rel": 7.771561172376096e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "56ad3e5b4481d0c66add08a59d230dba644ddeac4971ed3052d4ca19df08bd95",
+    "volatile_rows": 82727,
+    "max_independent_rho_rel": 7.771561172376096e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "d1f45ed9559e405c904b813e135fe98faccc8bb3b12c47e0798b5de76d1e8af5",
+    "volatile_rows": 82726,
+    "max_independent_rho_rel": 7.771561172376096e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "6cd3fd09e631f364637306773e0a1d0744d192dd40be090e33aada99279e7191",
+    "volatile_rows": 82670,
+    "max_independent_rho_rel": 7.771561172376096e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  },
+  {
+    "key": "3060b6a4f6f239d0e1bd3ba35035d3916d9b8e13a6857fd348a5869210acbffb",
+    "volatile_rows": 82629,
+    "max_independent_rho_rel": 7.771561172376096e-16,
+    "max_independent_TP_rel": 8.881784197001252e-16
+  }
+]

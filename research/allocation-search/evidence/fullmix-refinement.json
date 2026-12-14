@@ -1,0 +1,7 @@
+{
+  "normal_R_Earth": 2.2838274091085453,
+  "tight_R_Earth": 2.283826351784702,
+  "relative_change": 4.629615741880144e-07,
+  "passed_unchanged_relative_limit": 0.0001,
+  "physical_equilibrium_certified": false
+}

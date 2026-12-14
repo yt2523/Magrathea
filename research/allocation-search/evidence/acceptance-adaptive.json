@@ -1,0 +1,1 @@
+{"status": "PASS", "kind": "SYNTHETIC selection regression, not solver benchmark", "tested": ["observationbracketwithnoinsidecorner", "NUMERICAL_PASSnotfailure", "missingcornerdiscovery", "noinventedradius", "emptydata", "NaNrejection"]}

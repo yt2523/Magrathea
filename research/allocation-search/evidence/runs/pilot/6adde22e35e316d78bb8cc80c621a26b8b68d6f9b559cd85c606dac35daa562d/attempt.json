@@ -1,0 +1,23 @@
+{
+  "artifact_hashes": {
+    "stderr.log": "1741dde5f5440f66db8d6fbd1c338852ecf44661f3db99349ba3e0f9470d53a0",
+    "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "eta": 1.0,
+  "fe": 0.2991,
+  "gas": 0.003,
+  "key": "6adde22e35e316d78bb8cc80c621a26b8b68d6f9b559cd85c606dac35daa562d",
+  "mass": 8.04,
+  "outcome": "NATIVE_FAILED",
+  "precision": "normal",
+  "qG": 1.0,
+  "qW": 0.017194440464249897,
+  "reason": "returncode 1",
+  "returncode": 1,
+  "seconds": 3.1414263248443604,
+  "started_at": 1797256755.9481578,
+  "status": "DONE",
+  "timeout": 300.0,
+  "water": 0.6979,
+  "z": 0.8
+}

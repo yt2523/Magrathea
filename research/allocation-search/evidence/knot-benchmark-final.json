@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "key": "5cbf43d810c7141067794adb3d00ae620827cfb44680e6f515a5c080fadb4c76",
+      "baseline_seconds": 143.15225505828857,
+      "binary_search_seconds": 149.84397315979004,
+      "ratio": 0.9553420937766675,
+      "byte_identical": {
+        "OUT.csv": true,
+        "OUT.csv.meta.csv": true,
+        "check.json": true
+      }
+    },
+    {
+      "key": "b875c92a9e908de8c646716e170deeeba65a55206be05075e0a6afc01cce0647",
+      "baseline_seconds": 143.64935183525085,
+      "binary_search_seconds": 149.37420225143433,
+      "ratio": 0.9616744368847098,
+      "byte_identical": {
+        "OUT.csv": true,
+        "OUT.csv.meta.csv": true,
+        "check.json": true
+      }
+    },
+    {
+      "key": "fdd8375adfe2f550fba250491abd4227eafa012bc359b77bc61b5625fe5935a7",
+      "baseline_seconds": 122.66794776916504,
+      "binary_search_seconds": 126.48892426490784,
+      "ratio": 0.9697920073401806,
+      "byte_identical": {
+        "OUT.csv": true,
+        "OUT.csv.meta.csv": true,
+        "check.json": true
+      }
+    }
+  ],
+  "conclusion": "Numerically byte-identical; no demonstrated speed gain in these3 samples. Not adopted as default. Timing includes checker and is exploratory, not hardware-normalized."
+}

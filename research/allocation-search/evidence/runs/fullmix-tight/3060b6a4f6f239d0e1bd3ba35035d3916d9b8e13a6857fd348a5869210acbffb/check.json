@@ -1,0 +1,32 @@
+{
+  "Fe_mass": 2.4047639999999997,
+  "H2O_mass": 5.611115999999999,
+  "HHe_mass": 0.024120000000000103,
+  "R_Earth": 2.283826351784702,
+  "R_residual_signed": -0.10617364821529796,
+  "TEST_CONDITIONAL": true,
+  "helium": "UNKNOWN",
+  "in_obs_box": true,
+  "interfaces": [
+    {
+      "M": 2.404764,
+      "P": 624.3136336652464,
+      "R": 0.8802942728031259,
+      "T": 4405.925799135772,
+      "from_material": "core",
+      "index": 863,
+      "to_material": "mixture"
+    }
+  ],
+  "mixed_phase_counts": {
+    "BINARY_NO_GAP": 15799,
+    "BINARY_SINGLE_PHASE_PERMITTED": 55300,
+    "UNKNOWN_OUTSIDE_PAPER_DOMAIN": 11530
+  },
+  "physical_equilibrium_certified": false,
+  "rows": 83492,
+  "status": "NUMERICAL_PASS",
+  "thermal": "UNRESOLVED",
+  "totalM_Earth": 8.04,
+  "volatile_boundaries": []
+}

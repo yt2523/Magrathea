@@ -1,0 +1,41 @@
+{
+  "He": "UNKNOWN",
+  "TEST_CONDITIONAL": true,
+  "gridcells": [
+    {
+      "eta": 0.25,
+      "fe": 0.2991,
+      "gas": 0.003,
+      "key": "5cbf43d810c7141067794adb3d00ae620827cfb44680e6f515a5c080fadb4c76",
+      "mass": 8.04,
+      "qG": 0.25,
+      "qW": 0.00011940583655729093,
+      "water": 0.6979,
+      "z": 0.1
+    },
+    {
+      "eta": 1.0,
+      "fe": 0.2991,
+      "gas": 0.003,
+      "key": "a56407d7f0c351aa6d69f719adac634e9b94a3c167cb1ad48b109ce9d10a494f",
+      "mass": 8.04,
+      "qG": 1.0,
+      "qW": 0.0042986101160624735,
+      "water": 0.6979,
+      "z": 0.5
+    },
+    {
+      "eta": 1.0,
+      "fe": 0.2991,
+      "gas": 0.003,
+      "key": "eddce01282abd2ccd0cc809e40e65e6662b5ef0923844f71f0fe7dda311047bb",
+      "mass": 8.04,
+      "qG": 1.0,
+      "qW": 0.08167359220518691,
+      "water": 0.6979,
+      "z": 0.95
+    }
+  ],
+  "physical": false,
+  "selection": "Two previously unsupported endpoint cases plus one nonzero-HHe regression, same global budgets"
+}

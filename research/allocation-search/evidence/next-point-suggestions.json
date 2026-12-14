@@ -1,0 +1,68 @@
+{
+  "suggestions": [
+    {
+      "z": 0.3,
+      "eta": 0.875,
+      "priority": 7,
+      "reasons": [
+        "global_exploration",
+        "R_intersects_observation",
+        "phase_signature_change"
+      ],
+      "status": "PLANNED_NOT_RUN",
+      "R_Earth": null
+    },
+    {
+      "z": 0.65,
+      "eta": 0.625,
+      "priority": 7,
+      "reasons": [
+        "global_exploration",
+        "R_intersects_observation",
+        "phase_signature_change"
+      ],
+      "status": "PLANNED_NOT_RUN",
+      "R_Earth": null
+    },
+    {
+      "z": 0.65,
+      "eta": 0.875,
+      "priority": 7,
+      "reasons": [
+        "global_exploration",
+        "R_intersects_observation",
+        "phase_signature_change"
+      ],
+      "status": "PLANNED_NOT_RUN",
+      "R_Earth": null
+    },
+    {
+      "z": 0.875,
+      "eta": 0.625,
+      "priority": 7,
+      "reasons": [
+        "global_exploration",
+        "R_intersects_observation",
+        "phase_signature_change"
+      ],
+      "status": "PLANNED_NOT_RUN",
+      "R_Earth": null
+    }
+  ],
+  "scope": {
+    "disclaimer": "heuristic priority not proof all regions found; corner agreement no completeness guarantee; predictions not actual radii",
+    "no_actual_forward_runs": true,
+    "planned_count": 4
+  },
+  "metadata": {
+    "global_inputs": {
+      "mass_earth": 8.04,
+      "Fe": 0.2991,
+      "water": 0.6979,
+      "HHe": 0.003,
+      "thermal": "fixed engineering common T(P)",
+      "TEST_CONDITIONAL": true
+    },
+    "scope": "21 distinct allocations at one global composition; not posterior or complete physical region"
+  }
+}

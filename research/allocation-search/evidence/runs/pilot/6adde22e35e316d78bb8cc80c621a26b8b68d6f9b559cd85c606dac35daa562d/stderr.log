@@ -1,0 +1,22 @@
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=1306939630.8221202 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=1470307084.674885 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=1633674538.5276501 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=1797041992.3804152 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=1960409446.23318 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=1045551704.6576962 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=2352491335.479816 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=836441363.72615707 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=2822989602.575779 valid=0 error=Gas component mass must be at least 1 g
+TP diagnostic error in radius trial constructor: Gas component mass must be at least 1 g
+TP_INIT_TRIAL radius=669153090.98092568 valid=0 error=Gas component mass must be at least 1 g
+TP_INIT_NO_VALID_BRACKET: insufficient samples (trials=10)
+FAIL native fit null callback=

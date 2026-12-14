@@ -1,0 +1,18 @@
+{
+  "He": "UNKNOWN",
+  "TEST_CONDITIONAL": true,
+  "gridcells": [
+    {
+      "eta": 1.0,
+      "fe": 0.2991,
+      "gas": 0.003,
+      "key": "3060b6a4f6f239d0e1bd3ba35035d3916d9b8e13a6857fd348a5869210acbffb",
+      "mass": 8.04,
+      "qG": 1.0,
+      "qW": 1.0,
+      "water": 0.6979,
+      "z": 0.9957197888429162
+    }
+  ],
+  "physical": false
+}

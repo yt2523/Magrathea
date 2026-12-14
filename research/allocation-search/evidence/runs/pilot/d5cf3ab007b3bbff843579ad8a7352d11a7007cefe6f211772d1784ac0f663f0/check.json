@@ -1,0 +1,78 @@
+{
+  "Fe_mass": 2.4047639999999997,
+  "H2O_mass": 5.611115999999999,
+  "HHe_mass": 0.024119999999999996,
+  "R_Earth": 2.4866612424609307,
+  "R_residual_signed": 0.09666124246093055,
+  "TEST_CONDITIONAL": true,
+  "helium": "UNKNOWN",
+  "in_obs_box": true,
+  "interfaces": [
+    {
+      "M": 2.4047640000000015,
+      "P": 632.3974550786822,
+      "R": 0.8795862449307074,
+      "T": 4427.689300063106,
+      "from_material": "core",
+      "index": 563,
+      "to_material": "water"
+    },
+    {
+      "M": 7.943520000000001,
+      "P": 3.340617035293012,
+      "R": 2.229378898214945,
+      "T": 1515.1541854067975,
+      "from_material": "water",
+      "index": 57161,
+      "to_material": "mixture"
+    },
+    {
+      "M": 8.033970000000002,
+      "P": 0.1849007502560047,
+      "R": 2.3091092154095327,
+      "T": 820.8523808810393,
+      "from_material": "mixture",
+      "index": 72129,
+      "to_material": "hhe"
+    }
+  ],
+  "mixed_phase_counts": {
+    "BINARY_NO_GAP": 14611,
+    "UNKNOWN_OUTSIDE_PAPER_DOMAIN": 357
+  },
+  "physical_equilibrium_certified": false,
+  "rows": 83292,
+  "status": "NUMERICAL_PASS",
+  "thermal": "UNRESOLVED",
+  "totalM_Earth": 8.040000000000001,
+  "volatile_boundaries": [
+    {
+      "P_GPa": 3.340617035293012,
+      "T_K": 1515.1541854067975,
+      "diagnostic": "NO_BINARY_GAP_FOR_IMPOSED_JUMP",
+      "index": 57161,
+      "inner_material": "water",
+      "outer_material": "mixture",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.0,
+      "x_low": null,
+      "x_outer": 0.6182876474146395
+    },
+    {
+      "P_GPa": 0.1849007502560047,
+      "T_K": 820.8523808810393,
+      "diagnostic": "UNKNOWN_OUTSIDE_PAPER_DOMAIN",
+      "index": 72129,
+      "inner_material": "mixture",
+      "outer_material": "hhe",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.6182876474146395,
+      "x_low": null,
+      "x_outer": 1.0
+    }
+  ]
+}

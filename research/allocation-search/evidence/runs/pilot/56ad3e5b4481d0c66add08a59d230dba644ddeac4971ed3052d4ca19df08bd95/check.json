@@ -1,0 +1,78 @@
+{
+  "Fe_mass": 2.4047639999999997,
+  "H2O_mass": 5.611115999999999,
+  "HHe_mass": 0.02412,
+  "R_Earth": 2.5090956215671314,
+  "R_residual_signed": 0.11909562156713127,
+  "TEST_CONDITIONAL": true,
+  "helium": "UNKNOWN",
+  "in_obs_box": false,
+  "interfaces": [
+    {
+      "M": 2.404764,
+      "P": 632.063429032375,
+      "R": 0.8796154345074536,
+      "T": 4426.793183198255,
+      "from_material": "core",
+      "index": 563,
+      "to_material": "water"
+    },
+    {
+      "M": 6.613101000000006,
+      "P": 63.81020685057451,
+      "R": 1.9328471567945265,
+      "T": 2433.449929474209,
+      "from_material": "water",
+      "index": 25300,
+      "to_material": "mixture"
+    },
+    {
+      "M": 8.02191,
+      "P": 0.5787809964480055,
+      "R": 2.264375482605657,
+      "T": 1112.1568172663237,
+      "from_material": "mixture",
+      "index": 70826,
+      "to_material": "hhe"
+    }
+  ],
+  "mixed_phase_counts": {
+    "BINARY_NO_GAP": 14854,
+    "BINARY_SINGLE_PHASE_PERMITTED": 30672
+  },
+  "physical_equilibrium_certified": false,
+  "rows": 83290,
+  "status": "NUMERICAL_PASS",
+  "thermal": "UNRESOLVED",
+  "totalM_Earth": 8.04,
+  "volatile_boundaries": [
+    {
+      "P_GPa": 63.81020685057451,
+      "T_K": 2433.449929474209,
+      "diagnostic": "NOT_A_COEXISTENCE_PAIR",
+      "index": 25300,
+      "inner_material": "water",
+      "outer_material": "mixture",
+      "residual_inner": -0.3513362076035309,
+      "residual_outer": -0.8829295677816688,
+      "x_high": 0.9100260053502127,
+      "x_inner": 0.0,
+      "x_low": 0.3513362076035309,
+      "x_outer": 0.027096437568543935
+    },
+    {
+      "P_GPa": 0.5787809964480055,
+      "T_K": 1112.1568172663237,
+      "diagnostic": "NO_BINARY_GAP_FOR_IMPOSED_JUMP",
+      "index": 70826,
+      "inner_material": "mixture",
+      "outer_material": "hhe",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.027096437568543935,
+      "x_low": null,
+      "x_outer": 1.0
+    }
+  ]
+}

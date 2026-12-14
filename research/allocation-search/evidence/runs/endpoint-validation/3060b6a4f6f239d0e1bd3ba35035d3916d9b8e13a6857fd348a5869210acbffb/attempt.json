@@ -1,0 +1,35 @@
+{
+  "R_Earth": 2.2838274091085453,
+  "artifact_hashes": {
+    "OUT.csv": "a54eff433fa98ee12a7da9525c9dba6b7764ea51ff33904db05ba0f09aa88a3a",
+    "OUT.csv.meta.csv": "f14ce7524d7aaffcac04dcf25f5bde77c4492a4e7cebce2a25356d87b966b8a4",
+    "check.json": "ce679a57187129ecba77c7be0c078a69370c45cce8165cc0593f01d72197371b",
+    "stderr.log": "70525bac195f96d843ee742c97e343e252d12449abcdce7ae4da646978957cad",
+    "stdout.log": "797c2e7af9f15ba21809acfada1cd6d1a032c5055014d6555769b31ea0ad13c0"
+  },
+  "eta": 1.0,
+  "fe": 0.2991,
+  "gas": 0.003,
+  "in_observed_box": true,
+  "interface_flags": [],
+  "key": "3060b6a4f6f239d0e1bd3ba35035d3916d9b8e13a6857fd348a5869210acbffb",
+  "mass": 8.04,
+  "outcome": "NUMERICAL_PASS",
+  "phase_counts": {
+    "BINARY_NO_GAP": 15795,
+    "BINARY_SINGLE_PHASE_PERMITTED": 55296,
+    "UNKNOWN_OUTSIDE_PAPER_DOMAIN": 11524
+  },
+  "precision": "normal",
+  "qG": 1.0,
+  "qW": 1.0,
+  "reason": "",
+  "residual_RE": -0.10617259089145481,
+  "returncode": 0,
+  "seconds": 130.7685284614563,
+  "started_at": 1797257194.8111644,
+  "status": "DONE",
+  "timeout": 300.0,
+  "water": 0.6979,
+  "z": 0.9957197888429162
+}

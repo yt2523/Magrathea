@@ -1,0 +1,77 @@
+{
+  "Fe_mass": 2.4047639999999997,
+  "H2O_mass": 5.611115999999999,
+  "HHe_mass": 0.02412,
+  "R_Earth": 2.5232263903823484,
+  "R_residual_signed": 0.1332263903823483,
+  "TEST_CONDITIONAL": true,
+  "helium": "UNKNOWN",
+  "in_obs_box": false,
+  "interfaces": [
+    {
+      "M": 2.404764,
+      "P": 632.5153957629707,
+      "R": 0.879575935141261,
+      "T": 4428.005595368796,
+      "from_material": "core",
+      "index": 563,
+      "to_material": "water"
+    },
+    {
+      "M": 8.00985,
+      "P": 0.9863115573374551,
+      "R": 2.253620566492496,
+      "T": 1254.2259258349193,
+      "from_material": "water",
+      "index": 70233,
+      "to_material": "mixture"
+    },
+    {
+      "M": 8.02191,
+      "P": 0.5658114042114418,
+      "R": 2.2774225340326524,
+      "T": 1106.5052331540935,
+      "from_material": "mixture",
+      "index": 70831,
+      "to_material": "hhe"
+    }
+  ],
+  "mixed_phase_counts": {
+    "BINARY_NO_GAP": 598
+  },
+  "physical_equilibrium_certified": false,
+  "rows": 83294,
+  "status": "NUMERICAL_PASS",
+  "thermal": "UNRESOLVED",
+  "totalM_Earth": 8.04,
+  "volatile_boundaries": [
+    {
+      "P_GPa": 0.9863115573374551,
+      "T_K": 1254.2259258349193,
+      "diagnostic": "NO_BINARY_GAP_FOR_IMPOSED_JUMP",
+      "index": 70233,
+      "inner_material": "water",
+      "outer_material": "mixture",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.0,
+      "x_low": null,
+      "x_outer": 0.8662939831761818
+    },
+    {
+      "P_GPa": 0.5658114042114418,
+      "T_K": 1106.5052331540935,
+      "diagnostic": "NO_BINARY_GAP_FOR_IMPOSED_JUMP",
+      "index": 70831,
+      "inner_material": "mixture",
+      "outer_material": "hhe",
+      "residual_inner": null,
+      "residual_outer": null,
+      "x_high": null,
+      "x_inner": 0.8662939831761818,
+      "x_low": null,
+      "x_outer": 1.0
+    }
+  ]
+}
