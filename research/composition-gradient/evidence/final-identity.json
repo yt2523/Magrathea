@@ -1,0 +1,23 @@
+{
+  "end_of_campaign_input_hashes_equal_start": true,
+  "input_hashes": {
+    "binary": "8074e075ebef34d342fae501d846db472834db3ce80aa43eca97e049ab461241",
+    "profile": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+    "checker": "ade0d29b3c4c00c13949df1c210c5bc42441550142d8aecd2f47995a142c98b2",
+    "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d",
+    "self_module": "db6e06767c96b0e2e5c785ca3f1e2881d6266271640ccf3138a3299030c83fcc",
+    "backend_tabulated_ChabrierHHe0275": "6ccb48b3070fd0045a4dffd410d96bdf228df356d13a12537ad38f1613ee6fcb",
+    "backend_tabulated_AQUA": "c493e0fb214bef945dacb3abf076c4f11b8c27b58aa9d174c293947236db5768"
+  },
+  "pool_sha256": "234458d62a37f557bb9fb8ecd3445d1d44da455f07951274c406db6408d3c76b",
+  "all_selected_parameters_equal_archived_pool": true,
+  "base_native_files_unchanged": true,
+  "added_source_files": [
+    "gradient_law.h",
+    "tests/test_gradient.cpp",
+    "tests/test_gradient_law.cpp"
+  ],
+  "scientific_solver_launches": 6,
+  "mock_solver_launches_excluded": 2,
+  "native_original_EOS_hydro_modified": false
+}

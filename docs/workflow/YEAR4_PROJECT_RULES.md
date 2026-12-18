@@ -60,3 +60,8 @@
 ## 2026-12-14 个人研究记录例外（最新用户指令）
 
 用户的后续内部结构研究为个人计划。详细计划、逐次改动、调试与验收记录写个人MD；当前入口为 `D:/Codex/downloads/toi732c-allocation-search-20261214/PERSONAL_RESEARCH_LOG.md`。共享Zotero交接VDGBVMRW仅在大节点同步成果、限制及必要协作接口，不再逐步同步个人研究细节。本条优先于上文“所有进度都写共享交接”的旧要求；既有共同任务和旧记录保留。新窗口先看最近大节点和个人MD。
+
+
+## 2026-12-18 个人梯度研究入口
+
+当前个人研究详记：D:/Codex/downloads/toi732c-gradient-search-20261218/PERSONAL_RESEARCH_LOG.md。静态候选/组成梯度/约束反馈为本次目标；形成与长期演化不是前置任务。共享Zotero仍只同步大节点，旧个人记录保留。

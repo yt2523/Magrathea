@@ -1,0 +1,12 @@
+TP diagnostic error in radius trial constructor: TP profile evaluation failed at pressure: 10000000000000.105469 (error: TPProfile::at_cgs: pressure out of range [10.000000, 10000000000000.000000])
+TP_INIT_TRIAL radius=1306939630.8221202 valid=0 error=TP profile evaluation failed at pressure: 10000000000000.105469 (error: TPProfile::at_cgs: pressure out of range [10.000000, 10000000000000.000000])
+TP diagnostic error in radius trial constructor: TP profile evaluation failed at pressure: 10000000000000.105469 (error: TPProfile::at_cgs: pressure out of range [10.000000, 10000000000000.000000])
+TP_INIT_TRIAL radius=1470307084.674885 valid=0 error=TP profile evaluation failed at pressure: 10000000000000.105469 (error: TPProfile::at_cgs: pressure out of range [10.000000, 10000000000000.000000])
+TP_INIT_TRIAL radius=1633674538.5276501 valid=1 error=
+TP_INIT_TRIAL radius=1797041992.3804152 valid=1 error=
+TP_INIT_TRIAL radius=1960409446.23318 valid=1 error=
+TP_INIT_TRIAL radius=1551990811.6012676 valid=1 error=
+TP diagnostic error in radius trial constructor: TP profile evaluation failed at pressure: 10000000000000.105469 (error: TPProfile::at_cgs: pressure out of range [10.000000, 10000000000000.000000])
+TP_INIT_TRIAL radius=1045551704.6576962 valid=0 error=TP profile evaluation failed at pressure: 10000000000000.105469 (error: TPProfile::at_cgs: pressure out of range [10.000000, 10000000000000.000000])
+TP_INIT_TRIAL radius=1511148948.1380763 valid=1 error=
+TP_INIT_TRIAL radius=1531569879.8696718 valid=1 error=

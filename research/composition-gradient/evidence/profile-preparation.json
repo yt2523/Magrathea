@@ -1,0 +1,8 @@
+{
+  "original": "D:\\Codex\\downloads\\subneptune-research-workflow\\research\\allocation-search\\inputs\\common-tp-fine.csv",
+  "original_nodes": 1782,
+  "new_nodes": 1912,
+  "method": "retain original nodes and insert 129 logP gradient nodes at temperatures of original T-linear-lnP; same TP function, no extrapolation",
+  "Plo_bar": 1000,
+  "Phi_bar": 1000000.0
+}

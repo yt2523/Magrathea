@@ -1,0 +1,34 @@
+{
+  "id": "linear_branch",
+  "parameters": {
+    "id": "linear_branch",
+    "M": 8.04,
+    "Fe": 0.2991,
+    "shape": "linear",
+    "zout": 0.01,
+    "zin": 0.999,
+    "plo_bar": 1000.0,
+    "phi_bar": 1000000.0,
+    "precision": "normal",
+    "selection_reason": "GLOBAL_EXPLORATION"
+  },
+  "reason": "GLOBAL_EXPLORATION",
+  "step": 3,
+  "status": "EXITED",
+  "timestamp": 1797581519.6132343,
+  "command": [
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/gradient_planet_final",
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/profile-gradient.csv",
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/loop-four/cases/linear_branch/OUT.csv",
+    "normal",
+    "8.04",
+    "0.2991",
+    "linear",
+    "0.01",
+    "0.999",
+    "1000.0",
+    "1000000.0"
+  ],
+  "returncode": 0,
+  "elapsed": 118.05896091461182
+}

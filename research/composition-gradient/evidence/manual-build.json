@@ -1,0 +1,6 @@
+{
+  "build_only_no_planet": true,
+  "fresh_manual_build_succeeded": true,
+  "binary_byte_identical_to_executed": true,
+  "profile_byte_identical": true
+}

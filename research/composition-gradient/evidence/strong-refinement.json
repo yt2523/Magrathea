@@ -1,0 +1,8 @@
+{
+  "R_normal": 2.8662726708411457,
+  "R_tight": 2.86627263757859,
+  "R_relative_difference": 1.1604812111265517e-08,
+  "water_mass_difference_Earth": 2.275930377493296e-08,
+  "radius_limit_unchanged": 0.0001,
+  "water_limit_Earth": 2e-06
+}

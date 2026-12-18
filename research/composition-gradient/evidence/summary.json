@@ -1,0 +1,24 @@
+{
+  "models_unique": 5,
+  "scientific_solver_launches": 6,
+  "all_numeric_pass": true,
+  "radius_matches_unique": 2,
+  "known_phase_conflicts_unique": 3,
+  "unknown_no_known_conflicts_unique": 2,
+  "physical_equilibrium_certified_count": 0,
+  "independent_volatile_rows": 535113,
+  "independent_max_rho_rel": 2.4424906541753444e-15,
+  "independent_max_original_TP_rel": 1.3211653993039363e-14,
+  "max_independent_mass_quadrature_delta_Earth": 1.053986107280025e-07,
+  "max_hydrostatic_cell_p99": 8.015801765282054e-07,
+  "max_mass_geometry_cell_p99": 4.546111532244272e-06,
+  "pool_size": 5,
+  "loop_selected": 4,
+  "unexplored": [
+    "weak"
+  ],
+  "actual_loop_wall_seconds_sum": 617.2475883960724,
+  "dense_reference_performed": false,
+  "speedup_certified": false,
+  "DeepSeek_completed_responses": 13
+}

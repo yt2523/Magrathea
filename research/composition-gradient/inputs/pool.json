@@ -1,0 +1,63 @@
+{
+  "candidates": [
+    {
+      "id": "strong",
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "zout": 0.01,
+      "zin": 0.999,
+      "plo_bar": 1000.0,
+      "phi_bar": 1000000.0,
+      "precision": "normal"
+    },
+    {
+      "id": "mild",
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "zout": 0.5,
+      "zin": 0.999,
+      "plo_bar": 1000.0,
+      "phi_bar": 1000000.0,
+      "precision": "normal"
+    },
+    {
+      "id": "middle",
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "zout": 0.8,
+      "zin": 0.999,
+      "plo_bar": 1000.0,
+      "phi_bar": 1000000.0,
+      "precision": "normal"
+    },
+    {
+      "id": "weak",
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "zout": 0.99,
+      "zin": 0.999,
+      "plo_bar": 1000.0,
+      "phi_bar": 1000000.0,
+      "precision": "normal"
+    },
+    {
+      "id": "linear_branch",
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "linear",
+      "zout": 0.01,
+      "zin": 0.999,
+      "plo_bar": 1000.0,
+      "phi_bar": 1000000.0,
+      "precision": "normal"
+    }
+  ],
+  "initial": [
+    "strong",
+    "mild"
+  ]
+}

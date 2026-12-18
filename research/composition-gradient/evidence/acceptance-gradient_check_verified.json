@@ -1,0 +1,17 @@
+[
+  {
+    "mutation": "core_Z",
+    "rejected": true,
+    "reason": "Core row Z=0.2 exceeds tolerance"
+  },
+  {
+    "mutation": "material",
+    "rejected": true,
+    "reason": "Mixture row has material='wrong_material', expected 'mixture'"
+  },
+  {
+    "mutation": "T_prescribed",
+    "rejected": true,
+    "reason": "Temperature mismatch: T_prescribed/T_K - 1 = 1.000000e+00"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "history": [
+    {
+      "id": "strong",
+      "parameters": {
+        "id": "strong",
+        "M": 8.04,
+        "Fe": 0.2991,
+        "shape": "smooth",
+        "zout": 0.01,
+        "zin": 0.999,
+        "plo_bar": 1000.0,
+        "phi_bar": 1000000.0,
+        "precision": "normal",
+        "selection_reason": "INITIAL_UNVISITED"
+      },
+      "step": 0,
+      "native_status": "NATIVE_FAILED",
+      "native_elapsed": 0.03632164001464844,
+      "check": null,
+      "check_status": "NOT_CHECKED",
+      "total_walltime": 0.03632164001464844,
+      "reason": "INITIAL_UNVISITED",
+      "timestamp": 1797581520.527614
+    },
+    {
+      "id": "mild",
+      "parameters": {
+        "id": "mild",
+        "M": 8.04,
+        "Fe": 0.2991,
+        "shape": "smooth",
+        "zout": 0.5,
+        "zin": 0.999,
+        "plo_bar": 1000.0,
+        "phi_bar": 1000000.0,
+        "precision": "normal",
+        "selection_reason": "INITIAL_UNVISITED"
+      },
+      "step": 1,
+      "native_status": "NATIVE_FAILED",
+      "native_elapsed": 0.03864431381225586,
+      "check": null,
+      "check_status": "NOT_CHECKED",
+      "total_walltime": 0.03864431381225586,
+      "reason": "INITIAL_UNVISITED",
+      "timestamp": 1797581520.870235
+    }
+  ],
+  "unexplored_ids": [
+    "middle",
+    "weak",
+    "linear_branch"
+  ],
+  "TEST_CONDITIONAL": true,
+  "physical_equilibrium_certified": false,
+  "timing_only_not_speedup_proof": true,
+  "stated_no_area_or_speed_certification": true,
+  "provenance_hashes": {
+    "binary": "2591f0a9b4e3e9b73b6ba35bff54690dcde14bf52bb4d09c0fe05b104a6e89d0",
+    "profile": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+    "checker": "ade0d29b3c4c00c13949df1c210c5bc42441550142d8aecd2f47995a142c98b2",
+    "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d",
+    "self_module": "db6e06767c96b0e2e5c785ca3f1e2881d6266271640ccf3138a3299030c83fcc",
+    "backend_tabulated_ChabrierHHe0275": "6ccb48b3070fd0045a4dffd410d96bdf228df356d13a12537ad38f1613ee6fcb",
+    "backend_tabulated_AQUA": "c493e0fb214bef945dacb3abf076c4f11b8c27b58aa9d174c293947236db5768"
+  },
+  "timestamp": 1797581520.8856957
+}

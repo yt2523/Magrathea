@@ -1,0 +1,25 @@
+{
+  "cmd": [
+    "wsl",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-allocation-search-20261214/manual-package-build/backend",
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/gradient_planet_final",
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/profile-gradient.csv",
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/runs/uniform/OUT.csv",
+    "normal",
+    "8.04",
+    ".2991",
+    "smooth",
+    ".9957197888429162",
+    ".9957197888429162",
+    "1000",
+    "1000000"
+  ],
+  "started_unix": 1797580012.5863285,
+  "status": "EXITED",
+  "TEST_CONDITIONAL": true,
+  "binary_sha256": "8074e075ebef34d342fae501d846db472834db3ce80aa43eca97e049ab461241",
+  "profile_sha256": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+  "exit_code": 0,
+  "elapsed_seconds": 123.94171989988536
+}

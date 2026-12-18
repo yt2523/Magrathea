@@ -1,3 +1,5 @@
+> **Current branch: `research/composition-gradient` (2026-12-18).** Static water/HHe composition gradients and a real model–physics-check–next-point loop. Start with [the branch module README](research/composition-gradient/README.md), [results and limits](research/composition-gradient/evidence/RESULTS.md), and [the figure](research/composition-gradient/gradient-pilot.png). This is a prescribed-TP conditional milestone; thermal closure/helium remain unknown, and no search-speed advantage is established. Earlier workflow documentation below is preserved.
+
 ## Current experimental branch: water / mixture / atmosphere
 
 `research/water-mix-atmosphere` adds one prescribed four-layer forward case, independently verified at two precision settings. **Numerics pass; physical phase-equilibrium boundaries are not certified.** See [purpose, equations, results, limitations and manual build commands](research/water-mix-atmosphere/README.md). This is the yt2523 development repository; the CID manual-release repository is unchanged. Shared progress stays in the single linked Zotero note.

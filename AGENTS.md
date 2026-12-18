@@ -58,3 +58,8 @@ Read current branch README and research/unified-hhe-100bar-20261112/README.md be
 
 ## 2026-12-14 个人研究记录例外
 用户个人内部结构研究：详细记录仅个人MD，当前D:/Codex/downloads/toi732c-allocation-search-20261214/PERSONAL_RESEARCH_LOG.md；共享Zotero仅大节点与必要接口，优先于旧逐轮同步要求。参见YEAR4_PROJECT_RULES最新补充。
+
+
+## 2026-12-18 个人梯度研究入口
+
+当前个人研究详记：D:/Codex/downloads/toi732c-gradient-search-20261218/PERSONAL_RESEARCH_LOG.md。静态候选/组成梯度/约束反馈为本次目标；形成与长期演化不是前置任务。共享Zotero仍只同步大节点，旧个人记录保留。

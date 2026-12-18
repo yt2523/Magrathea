@@ -1,0 +1,24 @@
+{
+  "id": "linear_branch",
+  "parameters": {
+    "id": "linear_branch",
+    "M": 8.04,
+    "Fe": 0.2991,
+    "shape": "linear",
+    "zout": 0.01,
+    "zin": 0.999,
+    "plo_bar": 1000.0,
+    "phi_bar": 1000000.0,
+    "precision": "normal",
+    "selection_reason": "GLOBAL_EXPLORATION"
+  },
+  "step": 3,
+  "native_status": "NATIVE_OK",
+  "native_returncode": 0,
+  "native_elapsed": 118.05896091461182,
+  "stdout_bytes": 71,
+  "stderr_bytes": 1766,
+  "stdout_preview": "TEST_GRADIENT_NUMERICAL_PASS fixed common TP; physical status separate\n",
+  "stderr_preview": "TP diagnostic error in radius trial constructor: TP profile evaluation failed at pressure: 10000000000000.105469 (error: TPProfile::at_cgs: pressure out of range [10.000000, 10000000000000.000000])\nTP",
+  "timestamp": 1797581637.7983813
+}
