@@ -1,0 +1,154 @@
+{
+  "status": "REJECT_SINGLE_PHASE_WITHIN_RADIUS_CAP",
+  "native_required": false,
+  "R_Earth": null,
+  "numerical_status": "NOT_RUN",
+  "physical_equilibrium_certified": false,
+  "continuous_phase_pass": false,
+  "helium_status": "UNKNOWN_HELIUM",
+  "thermal_status": "UNKNOWN_MIXED_THERMAL_CLOSURE",
+  "proof": {
+    "proof_available": true,
+    "P_lower_GPa": 87.59472511187211,
+    "reason": "computed",
+    "assumptions": {
+      "positive_density_hydrostatic": true,
+      "core_plus_continuous_envelope": true,
+      "R_le_Rcap": true,
+      "surface_pressure_bar": 0.1,
+      "PI_UPPER": 3.142857142857143,
+      "numerical_guard": 0.9999999999,
+      "G_cgs": 6.67384e-08,
+      "ME_g": 5.9722e+27,
+      "RE_cm": 637810000.0
+    }
+  },
+  "radius_cap": 2.49,
+  "radius_reference_bar": 0.1,
+  "rejection_scope": "Only excludes specified single-phase Z(P)/TP candidate satisfying R<=Rcap; not bulk composition, multi-phase alternatives, or intrinsic validity without Rcap",
+  "counts": {
+    "BINARY_NO_GAP": 797,
+    "BINARY_SINGLE_PHASE_PERMITTED": 2394,
+    "BINARY_TWO_PHASE_FAVORED": 268,
+    "UNKNOWN_OUTSIDE_PAPER_DOMAIN": 974,
+    "ambiguous": 0,
+    "errors": 0
+  },
+  "witnesses": {
+    "safe": [
+      {
+        "P_GPa": 3.905945970805395,
+        "T_K": 1552.2861646325996,
+        "Z": 0.7723571683519591,
+        "x": 0.6563141649481136,
+        "x_low": 0.6562904690921018,
+        "x_high": 0.7137401410785426,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      },
+      {
+        "P_GPa": 3.91572305199166,
+        "T_K": 1552.8875971268592,
+        "Z": 0.7726270345207347,
+        "x": 0.6559677189598825,
+        "x_low": 0.6554747717277503,
+        "x_high": 0.714509702059154,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      },
+      {
+        "P_GPa": 3.919954119334496,
+        "T_K": 1553.1476206346422,
+        "Z": 0.7727436037642772,
+        "x": 0.6558179297798542,
+        "x_low": 0.6551288583289023,
+        "x_high": 0.7148356787254263,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      },
+      {
+        "P_GPa": 3.9241897584845358,
+        "T_K": 1553.4076441424256,
+        "Z": 0.7728601684570313,
+        "x": 0.6556680612053883,
+        "x_low": 0.6547865167817546,
+        "x_high": 0.7151580594631045,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      },
+      {
+        "P_GPa": 3.92976626470405,
+        "T_K": 1553.7495550582846,
+        "Z": 0.773013435099042,
+        "x": 0.6554708746631988,
+        "x_low": 0.6543416039301655,
+        "x_high": 0.7155766887285071,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      },
+      {
+        "P_GPa": 3.9353506954694017,
+        "T_K": 1554.091465974144,
+        "Z": 0.7731666937810521,
+        "x": 0.655273550712724,
+        "x_low": 0.6539024144776964,
+        "x_high": 0.7159895529357148,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      },
+      {
+        "P_GPa": 3.9452013804337143,
+        "T_K": 1554.6938734299001,
+        "Z": 0.7734364863048908,
+        "x": 0.6549258276262936,
+        "x_low": 0.6531428849357905,
+        "x_high": 0.7167027079665746,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      },
+      {
+        "P_GPa": 3.955076722919497,
+        "T_K": 1555.2962808856564,
+        "Z": 0.7737062537127146,
+        "x": 0.6545776780130048,
+        "x_low": 0.652399197271874,
+        "x_high": 0.7173998918985677,
+        "phase_status": "BINARY_TWO_PHASE_FAVORED",
+        "range_membership": "GUARANTEED_FOR_RADIUS_CAP",
+        "reason": "robust_two_phase"
+      }
+    ],
+    "deep_unproven": []
+  },
+  "sampling": {
+    "sample_count": 4433,
+    "max_logP_spacing": 0.007812500000000056,
+    "points_per_decade": 64,
+    "method": "TP nodes + log grid + Z breaks + Gupta boundaries + T crossings + midpoints",
+    "limitations": "Finite sampling can find conflict but never prove no conflict"
+  },
+  "input_hashes": {
+    "candidate_physics": "748816b5106da4dbb550eb401309d8dbe79ef429a61da9740a289cc32a79418c",
+    "profile": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+    "checker": "ade0d29b3c4c00c13949df1c210c5bc42441550142d8aecd2f47995a142c98b2",
+    "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d",
+    "self_module": "cfac549e743902713a1eeed2ae529c98c96a8a21cc3473826f5843f4169fc1d4"
+  },
+  "elapsed_seconds": 0.05774664878845215,
+  "source_pressure_domain": {
+    "surface_GPa": 1e-05,
+    "TP_max_GPa": 1000.0
+  },
+  "required_prior_range_not_covered": false,
+  "sampled_conflict_range": {
+    "min_P_GPa": 3.905945970805395,
+    "max_P_GPa": 6.731703824144984
+  }
+}

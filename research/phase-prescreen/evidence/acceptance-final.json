@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "PRESCRIBED_TP_CONDITIONAL_SINGLE_PHASE_WRAPPER",
+  "new_real_native_calls": 0,
+  "archive_replay_native_calls": 0,
+  "archive_reused_actual_cases": 1,
+  "prescreen_rejections": 3,
+  "unit_contract_groups": [
+    "bound",
+    "prescreen",
+    "wrapper"
+  ],
+  "MOCK_exit7_attempt_count": 1,
+  "MOCK_count_excluded_from_real_science": true,
+  "MOCK_altered_history_rejected": true,
+  "production_hashes": {
+    "phase_prescreen.py": "cfac549e743902713a1eeed2ae529c98c96a8a21cc3473826f5843f4169fc1d4",
+    "prescreen_loop.py": "bc531db452a9a498c27835ba7d95d740289f7d265111cf0b143df7393d5059f9"
+  },
+  "independent_reviewer": "gradient_design_review: passed at bc531db452a9a498c27835ba7d95d740289f7d265111cf0b143df7393d5059f9",
+  "physical_equilibrium_certified": false,
+  "speedup_established": false
+}

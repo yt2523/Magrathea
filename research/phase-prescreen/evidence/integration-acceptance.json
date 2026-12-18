@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "INTEGRATION_ARCHIVE_AND_EXPLICIT_MOCK_ONLY",
+  "real_native_calls": 0,
+  "prescreen_rejections": 3,
+  "archive_reuses": 1,
+  "MOCK_attempt_count": 1,
+  "MOCK_actual_metadata_rejected": true,
+  "source_hashes": {
+    "phase_prescreen.py": "cfac549e743902713a1eeed2ae529c98c96a8a21cc3473826f5843f4169fc1d4",
+    "prescreen_loop.py": "bc531db452a9a498c27835ba7d95d740289f7d265111cf0b143df7393d5059f9"
+  }
+}

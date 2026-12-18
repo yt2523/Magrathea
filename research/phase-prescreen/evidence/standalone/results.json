@@ -1,0 +1,37 @@
+[
+  {
+    "id": "strong",
+    "status": "REJECT_SINGLE_PHASE_WITHIN_RADIUS_CAP",
+    "seconds": 0.05947160720825195,
+    "samples": 4433,
+    "safe_bound_GPa": 87.59472511187211
+  },
+  {
+    "id": "mild",
+    "status": "REJECT_SINGLE_PHASE_WITHIN_RADIUS_CAP",
+    "seconds": 0.05774664878845215,
+    "samples": 4433,
+    "safe_bound_GPa": 87.59472511187211
+  },
+  {
+    "id": "middle",
+    "status": "NEEDS_NATIVE_NO_SAMPLED_SAFE_CONFLICT",
+    "seconds": 0.060927629470825195,
+    "samples": 4433,
+    "safe_bound_GPa": 87.59472511187211
+  },
+  {
+    "id": "weak",
+    "status": "NEEDS_NATIVE_NO_SAMPLED_SAFE_CONFLICT",
+    "seconds": 0.05832934379577637,
+    "samples": 4433,
+    "safe_bound_GPa": 87.59472511187211
+  },
+  {
+    "id": "linear_branch",
+    "status": "REJECT_SINGLE_PHASE_WITHIN_RADIUS_CAP",
+    "seconds": 0.07835721969604492,
+    "samples": 4433,
+    "safe_bound_GPa": 87.59472511187211
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "{\"scope\": \"SYNTHETIC_UNIT_FIXTURES_NOT_PLANET_RESULTS\", \"tests\": [\"inside-guaranteed-range-rejects\", \"no-fake-native-radius\", \"deep-conflict-defers\", \"deep-witness-labelled\", \"no-radius-cap-no-rejection\", \"reference-mismatch-no-rejection\", \"binodal-numeric-margin\", \"unknown-never-pass-or-reject\", \"unexpected-error-propagates\", \"unexpected-badbounds-propagates\", \"pure-endpoint-0.0\", \"pure-endpoint-1.0\", \"unsampled-narrow-gap-does-not-certify-pass\", \"sampled-narrow-gap-rejects\", \"each-mass-has-own-bound\", \"other-candidate-bound-not-reused\"], \"count\": 16}\n",
+  "stderr": ""
+}

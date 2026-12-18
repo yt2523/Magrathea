@@ -1,0 +1,11 @@
+# Data provenance and interpretation
+
+This module contains NO new real planet solver outputs. `archive-loop` is a fresh strict replay/recheck of the unchanged composition-gradient archive at baseline e51459b7edad5c98790a1573b063fd15439d234e. The only reused actual model is middle. Its compressed source profile, metadata and original check remain in `../../composition-gradient/evidence/cases/middle/`; compressed/raw hashes are verified during replay. `archive-reuse.json` and the fresh check identify the exact bytes. Historical paths record where an operation ran, not dependencies on a private AI service.
+
+`standalone/` contains cheap phase-prescreen reports for the five fixed pool entries. Rejected reports have no computed radius. The finite sample count and unknown counts are preserved. `independent-certificate-audit.json` independently recomputes24 actual conflict witnesses; prior base pressures are only retrospective membership evidence, not inputs to the pressure theorem. The analytic 500-sphere test checks the conservative bound separately.
+
+`MOCK-*` files are SOFTWARE ACCEPTANCE, NOT scientific outputs. They record a deliberately failing executable and an intentionally altered archive-history fixture. The MOCK solver writes no physical result. Its one process attempt is excluded from the real-native count. The corrupted history is rejected at actual metadata validation. No result or archive reuse is assigned to it.
+
+The four-step archive controller distinguishes prescreen rejection, numerical failure, archive reuse, unresolved phase/He/thermal checks and radius comparison. It does not certify continuous all-pressure compatibility or equilibrium. Global budgets remain derived from the old real profile. No new graph, composition grid, posterior, thermal closure or speedup benchmark was computed in this task.
+
+All inputs and production identities are saved in provenance/report JSON. Source theorem uses baseline G/ME/RE; pi upper bound and downward guards intentionally weaken the bound. References and phase selection remain in `../../composition-gradient/RESEARCH_BASIS.md` and `../../allocation-search/gupta_boundary.py`. Follow the README for pressure-reference and topology restrictions.

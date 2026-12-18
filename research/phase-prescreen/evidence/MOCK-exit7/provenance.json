@@ -1,0 +1,31 @@
+{
+  "args": {
+    "backend": "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/manual-release-build/backend",
+    "base_controller": "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-gradient/feedback_loop.py",
+    "binary": "/mnt/d/Codex/downloads/toi732c-phase-prescreen-20261218/portable-integration/MOCK-fixtures/MOCK_exit7.py",
+    "checker": "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-gradient/gradient_check.py",
+    "gupta": "/mnt/d/Codex/downloads/subneptune-research-workflow/research/allocation-search/gupta_boundary.py",
+    "no_radius_cap": false,
+    "out": "/mnt/d/Codex/downloads/toi732c-phase-prescreen-20261218/portable-integration/MOCK-exit7",
+    "pool": "/mnt/d/Codex/downloads/toi732c-phase-prescreen-20261218/portable-integration/MOCK-fixtures/weak-pool.json",
+    "prescreener": "/mnt/d/Codex/downloads/subneptune-research-workflow/research/phase-prescreen/phase_prescreen.py",
+    "profile": "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-gradient/inputs/profile-gradient.csv",
+    "radius_cap": 2.49,
+    "replay_archive": null,
+    "steps": 1,
+    "timeout": 420.0
+  },
+  "identity_hashes": {
+    "backend_tabulated_AQUA": "c493e0fb214bef945dacb3abf076c4f11b8c27b58aa9d174c293947236db5768",
+    "backend_tabulated_ChabrierHHe0275": "6ccb48b3070fd0045a4dffd410d96bdf228df356d13a12537ad38f1613ee6fcb",
+    "base_controller": "db6e06767c96b0e2e5c785ca3f1e2881d6266271640ccf3138a3299030c83fcc",
+    "binary": "df48a67fc6fea43d4debfc613e4e4096285a64e5e801e65dc09f763152a218d9",
+    "checker": "ade0d29b3c4c00c13949df1c210c5bc42441550142d8aecd2f47995a142c98b2",
+    "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d",
+    "pool": "49d8fae5a9ae961b3290cdc5178177af9e8643e161359ae9462ee7e3f220390e",
+    "prescreener": "cfac549e743902713a1eeed2ae529c98c96a8a21cc3473826f5843f4169fc1d4",
+    "profile": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+    "self": "bc531db452a9a498c27835ba7d95d740289f7d265111cf0b143df7393d5059f9"
+  },
+  "timestamp": 1797585649.3139389
+}

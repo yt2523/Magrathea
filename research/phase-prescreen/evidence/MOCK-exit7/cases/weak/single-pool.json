@@ -1,0 +1,19 @@
+{
+  "candidates": [
+    {
+      "Fe": 0.2991,
+      "M": 8.04,
+      "id": "weak",
+      "phi_bar": 1000000.0,
+      "plo_bar": 1000.0,
+      "precision": "normal",
+      "selection_reason": "INITIAL_UNVISITED",
+      "shape": "smooth",
+      "zin": 0.999,
+      "zout": 0.99
+    }
+  ],
+  "initial": [
+    "weak"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "PASS conservativepressurebound, mass-specific, no-cap, thin-envelope, reference mismatch, 500 analytic spheres; no solver\n",
+  "stderr": ""
+}

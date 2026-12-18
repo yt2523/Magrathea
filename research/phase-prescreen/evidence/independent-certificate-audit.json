@@ -1,0 +1,30 @@
+{
+  "scope": "INDEPENDENT_ARCHIVE_AND_CERTIFICATE_REPLAY_NO_NEW_NATIVE",
+  "reports": [
+    {
+      "candidate": "strong",
+      "safe_witnesses_rechecked": 8,
+      "bound_GPa": 87.59472511187211,
+      "archived_actual_bottom_GPa_for_replay_only": 618.1464548041772,
+      "all_witnesses_in_archived_envelope": true,
+      "all_original_Gupta_checks_match": true
+    },
+    {
+      "candidate": "mild",
+      "safe_witnesses_rechecked": 8,
+      "bound_GPa": 87.59472511187211,
+      "archived_actual_bottom_GPa_for_replay_only": 624.8692939804007,
+      "all_witnesses_in_archived_envelope": true,
+      "all_original_Gupta_checks_match": true
+    },
+    {
+      "candidate": "linear_branch",
+      "safe_witnesses_rechecked": 8,
+      "bound_GPa": 87.59472511187211,
+      "archived_actual_bottom_GPa_for_replay_only": 602.9871572414239,
+      "all_witnesses_in_archived_envelope": true,
+      "all_original_Gupta_checks_match": true
+    }
+  ],
+  "deep_MOCK_band790_to810_is_above_actual_archived_bottom": true
+}

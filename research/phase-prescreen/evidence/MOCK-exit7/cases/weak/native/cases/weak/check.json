@@ -1,0 +1,8 @@
+{
+  "id": "weak",
+  "status": "NOT_CHECKED",
+  "reason": "native failed or CSV missing",
+  "elapsed": 0,
+  "result": null,
+  "timestamp": 1797585652.3175783
+}

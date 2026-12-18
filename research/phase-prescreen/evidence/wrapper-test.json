@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"NO_NATIVE_REAL_ARCHIVE_AND_UNIT_REPLAY\",\n  \"tests\": [\n    \"real-middle-native-success-schema\",\n    \"both-radius-bounds\",\n    \"actual-phase-conflict\",\n    \"outer-checker-failure\",\n    \"invalid-nonfinite-radius\",\n    \"eight-archive-metadata-fields\",\n    \"radius-cap-validation\"\n  ],\n  \"real_success_R_Earth\": 2.3719312928052467\n}\n",
+  "stderr": ""
+}

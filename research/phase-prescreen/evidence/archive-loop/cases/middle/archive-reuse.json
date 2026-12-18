@@ -1,0 +1,23 @@
+{
+  "file_hashes": {
+    "csv": "02760b2419928f9eac7245c756155838374dc8dc24bbb35da28ab9547731507d",
+    "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d",
+    "meta": "7e2a99794768f229d9cf25c5cad38d29a16a22c90032952152eee81f25d361b3",
+    "tp": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e"
+  },
+  "old_id": "middle",
+  "old_parameters": {
+    "Fe": 0.2991,
+    "M": 8.04,
+    "id": "middle",
+    "phi_bar": 1000000.0,
+    "plo_bar": 1000.0,
+    "precision": "normal",
+    "selection_reason": "PHYSICS_FEEDBACK_REDUCE_GRADIENT",
+    "shape": "smooth",
+    "zin": 0.999,
+    "zout": 0.8
+  },
+  "source_archive": "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-gradient",
+  "source_case": "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-gradient/evidence/cases/middle"
+}

@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "Fe": 0.2991,
+    "M": 8.04,
+    "id": "weak",
+    "phi_bar": 1000000.0,
+    "plo_bar": 1000.0,
+    "precision": "normal",
+    "selection_reason": "INITIAL_UNVISITED",
+    "shape": "smooth",
+    "zin": 0.999,
+    "zout": 0.99
+  },
+  "elapsed_seconds": 0.19202589988708496,
+  "result": {
+    "R_Earth": null,
+    "continuous_phase_pass": false,
+    "counts": {
+      "BINARY_NO_GAP": 797,
+      "BINARY_SINGLE_PHASE_PERMITTED": 2662,
+      "BINARY_TWO_PHASE_FAVORED": 0,
+      "UNKNOWN_OUTSIDE_PAPER_DOMAIN": 974,
+      "ambiguous": 0,
+      "errors": 0
+    },
+    "elapsed_seconds": 0.1919572353363037,
+    "helium_status": "UNKNOWN_HELIUM",
+    "input_hashes": {
+      "candidate_physics": "d8dd40c9bea31a1a6eea812b797d831acdcd9531bb5939db497f02bb9a8c8520",
+      "checker": "ade0d29b3c4c00c13949df1c210c5bc42441550142d8aecd2f47995a142c98b2",
+      "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d",
+      "profile": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+      "self_module": "cfac549e743902713a1eeed2ae529c98c96a8a21cc3473826f5843f4169fc1d4"
+    },
+    "native_required": true,
+    "numerical_status": "NOT_RUN",
+    "physical_equilibrium_certified": false,
+    "proof": {
+      "P_lower_GPa": 87.59472511187211,
+      "assumptions": {
+        "G_cgs": 6.67384e-08,
+        "ME_g": 5.9722e+27,
+        "PI_UPPER": 3.142857142857143,
+        "RE_cm": 637810000.0,
+        "R_le_Rcap": true,
+        "core_plus_continuous_envelope": true,
+        "numerical_guard": 0.9999999999,
+        "positive_density_hydrostatic": true,
+        "surface_pressure_bar": 0.1
+      },
+      "proof_available": true,
+      "reason": "computed"
+    },
+    "radius_cap": 2.49,
+    "radius_reference_bar": 0.1,
+    "rejection_scope": "Only excludes specified single-phase Z(P)/TP candidate satisfying R<=Rcap; not bulk composition, multi-phase alternatives, or intrinsic validity without Rcap",
+    "required_prior_range_not_covered": false,
+    "sampling": {
+      "limitations": "Finite sampling can find conflict but never prove no conflict",
+      "max_logP_spacing": 0.007812500000000056,
+      "method": "TP nodes + log grid + Z breaks + Gupta boundaries + T crossings + midpoints",
+      "points_per_decade": 64,
+      "sample_count": 4433
+    },
+    "source_pressure_domain": {
+      "TP_max_GPa": 1000.0,
+      "surface_GPa": 1e-05
+    },
+    "status": "NEEDS_NATIVE_NO_SAMPLED_SAFE_CONFLICT",
+    "thermal_status": "UNKNOWN_MIXED_THERMAL_CLOSURE",
+    "witnesses": {
+      "deep_unproven": [],
+      "safe": []
+    }
+  }
+}

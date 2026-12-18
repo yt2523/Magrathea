@@ -1,0 +1,34 @@
+{
+  "id": "weak",
+  "parameters": {
+    "Fe": 0.2991,
+    "M": 8.04,
+    "id": "weak",
+    "phi_bar": 1000000.0,
+    "plo_bar": 1000.0,
+    "precision": "normal",
+    "selection_reason": "INITIAL_UNVISITED",
+    "shape": "smooth",
+    "zin": 0.999,
+    "zout": 0.99
+  },
+  "reason": "INITIAL_UNVISITED",
+  "step": 0,
+  "status": "EXITED",
+  "timestamp": 1797585651.9995947,
+  "command": [
+    "/mnt/d/Codex/downloads/toi732c-phase-prescreen-20261218/portable-integration/MOCK-fixtures/MOCK_exit7.py",
+    "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-gradient/inputs/profile-gradient.csv",
+    "/mnt/d/Codex/downloads/toi732c-phase-prescreen-20261218/portable-integration/MOCK-exit7/cases/weak/native/cases/weak/OUT.csv",
+    "normal",
+    "8.04",
+    "0.2991",
+    "smooth",
+    "0.99",
+    "0.999",
+    "1000.0",
+    "1000000.0"
+  ],
+  "returncode": 7,
+  "elapsed": 0.11210274696350098
+}

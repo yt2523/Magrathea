@@ -1,0 +1,37 @@
+{
+  "archive_reuses": 0,
+  "history": [
+    {
+      "R_Earth": null,
+      "archive_reuses": 0,
+      "check": null,
+      "id": "weak",
+      "native_launches": 1,
+      "native_status": "NATIVE_FAILED",
+      "outcome": "NATIVE_FAILURE",
+      "parameters": {
+        "Fe": 0.2991,
+        "M": 8.04,
+        "phi_bar": 1000000.0,
+        "plo_bar": 1000.0,
+        "precision": "normal",
+        "shape": "smooth",
+        "zin": 0.999,
+        "zout": 0.99
+      },
+      "prescreen_elapsed": 0.19202589988708496,
+      "prescreen_status": "NEEDS_NATIVE_NO_SAMPLED_SAFE_CONFLICT",
+      "selection_reason": "INITIAL_UNVISITED"
+    }
+  ],
+  "native_launches": 1,
+  "physical_equilibrium_certified": false,
+  "prescreen_rejects": 0,
+  "prescreen_seconds": 0.19202589988708496,
+  "timing_only_not_speedup_proof": true,
+  "total_wall_seconds": 3.8186604976654053,
+  "uncomputed_ids": [
+    "weak"
+  ],
+  "unexplored_ids": []
+}
