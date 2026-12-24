@@ -1,0 +1,199 @@
+[
+  {
+    "id": "warm-A-coarse",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "0.9957197888429162",
+      "0.01",
+      "results-v2/warm-A-coarse.csv",
+      "warm-A-coarse"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.23121094703674316,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "warm-A-fine",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "0.9957197888429162",
+      "0.005",
+      "results-v2/warm-A-fine.csv",
+      "warm-A-fine"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.2757694721221924,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "warm-B-coarse",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "0.9907283096100539",
+      "0.01",
+      "results-v2/warm-B-coarse.csv",
+      "warm-B-coarse"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.21650266647338867,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "warm-B-fine",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "0.9907283096100539",
+      "0.005",
+      "results-v2/warm-B-fine.csv",
+      "warm-B-fine"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.26271605491638184,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "puregas-coarse",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "0.0",
+      "0.01",
+      "results-v2/puregas-coarse.csv",
+      "puregas-coarse"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.2057478427886963,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "puregas-fine",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "0.0",
+      "0.005",
+      "results-v2/puregas-fine.csv",
+      "puregas-fine"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.26513242721557617,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "purewater-coarse",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "1.0",
+      "0.01",
+      "results-v2/purewater-coarse.csv",
+      "purewater-coarse"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.14794015884399414,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "purewater-fine",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "1250000000",
+      "1.0",
+      "0.005",
+      "results-v2/purewater-fine.csv",
+      "purewater-fine"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 0.15495800971984863,
+    "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+    "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87"
+  },
+  {
+    "id": "coverage-attempt",
+    "command": [
+      "wsl",
+      "--cd",
+      "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+      "--exec",
+      "./thermal_probe-v2",
+      "controlled-hhe-potential.txt",
+      "1000000000",
+      "1258.359116298232",
+      "700000000000",
+      "0.9957197888429162",
+      ".01",
+      "results-v2/coverage-attempt.csv",
+      "coverage-attempt"
+    ],
+    "exit_code": 1,
+    "status": "THERMODYNAMIC_PROVIDER_DOMAIN_LIMIT_NOT_PHYSICAL_REJECTION",
+    "stderr": "w\u0000s\u0000l\u0000:\u0000 \u0000\ufffdhKm0R \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000\ufffdN\u0006tM\ufffdn\u007f\f\ufffdFO*g\\\ufffd\ufffdP0R \u0000W\u0000S\u0000L\u0000\u00020N\u0000A\u0000T\u0000 \u0000!j\u000f_\u000bN\ufffdv \u0000W\u0000S\u0000L\u0000 \u0000\rN/e\u0001c \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000\ufffdN\u0006t\u00020\r\u0000\n\u0000Error: Query failed at P=2192406940.733479 Pa, T=1413.050612 K, Z=0.995720: HHePotential: T outside table domain\n"
+  }
+]

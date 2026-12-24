@@ -1,0 +1,91 @@
+{
+  "verdict": "PASS_REAL_LOCAL_COMPOSITION_COUPLED_THERMAL_PATH",
+  "approved_scope": "Fixed-Z local thermal ODE from1 to1.25GPa with TEST boundary T1258.3591163K; not full planet, full thermal transport, RCB, phase/miscibility or global EOS certification.",
+  "independent_review": true,
+  "new_native_planet_runs": 0,
+  "new_thermal_path_runs": 0,
+  "source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+  "binary_sha256": "6497dcdab843bd7b2d450c85d4664d4aecd07123b410eac4adcef368bc6b3a87",
+  "additional_identities": {
+    "hhe_potential.h": "30557e7fb1c56b90c60cb87dec7841df4c62ed61cc3ee581244408a89e8d01e0",
+    "controlled-hhe-potential.txt": "f5f3217c153aa2731c2fcf154368c072fb3603bbfffb0a8cd152eb9adb9e8093",
+    "test_thermal.cpp": "5ff148f8de79c299cb6cba5937d70ca8894e130a2fbe99733d26a75362a4cdb3"
+  },
+  "verified_cases": [
+    {
+      "case": "warm-A-coarse",
+      "rows": 24,
+      "sha256": "6e5132570939944901b4a62eb66d25973e98f9f5bac83328cfe6b40f5eae349b",
+      "Tend_K": 1301.9447772512844
+    },
+    {
+      "case": "warm-A-fine",
+      "rows": 46,
+      "sha256": "ccb85819378a2e7fea8612072022646853b5d54c3c695d6caf2df0b2b4030d77",
+      "Tend_K": 1301.9447922034954
+    },
+    {
+      "case": "warm-B-coarse",
+      "rows": 24,
+      "sha256": "970c19fd47a143d61713eec6eadcb7404867a385842d87cad8aadd98b8bbcbb7",
+      "Tend_K": 1302.5534863249766
+    },
+    {
+      "case": "warm-B-fine",
+      "rows": 46,
+      "sha256": "60d1224da49f7602b53cc02d857afbb3050ae6519257f7e751a8ce9ae3e8b947",
+      "Tend_K": 1302.5535113655926
+    },
+    {
+      "case": "puregas-coarse",
+      "rows": 24,
+      "sha256": "793be23ca61c5b274f7becff818b321c0965611e4e229800614ffb567f17766f",
+      "Tend_K": 1364.0619873535911
+    },
+    {
+      "case": "puregas-fine",
+      "rows": 46,
+      "sha256": "3bff1d24824fe7441139a8cd6ba0bd6e41b5e91116e4e358ee9a50f5bb9a6dd1",
+      "Tend_K": 1364.0622820846709
+    },
+    {
+      "case": "purewater-coarse",
+      "rows": 24,
+      "sha256": "e2ff03edab8a2e75d3af325fe3aa067517f65946e7331c8c32dff72115067303",
+      "Tend_K": 1301.418089684851
+    },
+    {
+      "case": "purewater-fine",
+      "rows": 46,
+      "sha256": "164dc0d70dc409c529bb3297988895edf0ec3c2a6b193b867226a98fdca9c37c",
+      "Tend_K": 1301.4180896848452
+    }
+  ],
+  "verified_results": [
+    "All8CSV parsed: finite positive P/T/rho/cp, increasing pressures, nabla=alpha*imposedP/(rho*cp), summaries and recorded source/binary hashes verified.",
+    "Source endpoint queries skip absent constituent; corrected output writes stored MixedState, no unused EOS reevaluation.",
+    "Source SI conversions and fixedZ additive volume/cp/volume-weightedalpha correct. Current cold/hot alpha-positive restriction is local, not universal EOS assertion.",
+    "Saved finite-difference harness report inspected against its source and thresholds: entropycp,densityalpha,entropygradient,drift and geometric-midpointODE residual. No fresh harness replay in this review.",
+    "Coverage attempt exit1 and diagnostic domain-limit classification verified; no successCSV exists. This is not phase/observational rejection.",
+    "Sequential thermalpath then native structure is mathematically separable under prescribedZ(P), local thermal closure and no m/r/flux feedback."
+  ],
+  "finite_difference_evidence": {
+    "max_cp_fd_relative": 3.315966722317043e-07,
+    "max_alpha_fd_relative": 7.065832966501873e-07,
+    "max_nabla_entropy_fd_relative": 5.335708797016281e-07,
+    "max_entropy_drift_over_cp": 1.5236434465622298e-07,
+    "max_midpoint_relative_ode_residual": 0.00010560269905779407,
+    "pure_water_outside_unused_gas_domain": true
+  },
+  "blocking_findings": [],
+  "limitations": [
+    "Only8short paths, no native planet integration or extendedthermal grid; untouched13earlier planet sensitivity calls not rerun.",
+    "HHe potential controlled local patch and sourceP deviation3.31% remain explicit model assumptions; convergence is not source accuracy.",
+    "HHe patchT794..1413K,rho79..200kg/m3 andwaterbracket700..1600kg/m3 do not cover fullplanet. Coverage attempted stops nearP2.1924GPa/T1413.0506K.",
+    "Saved test harness/source evidence supports local derivative checks, not independent reconstruction of the underlying water/HHe freeenergy.",
+    "Output refusal uses exists then rename, not race-free exclusive publication; accepted for singlewriter research task.",
+    "Boundary is TEST; no production atmosphere, heatflux, RCB, or physicalphase equilibrium certified.",
+    "Full native use requires coverageextension, sameprovider density/thermal handling, join/interpolation residual checks and compositionmass accounting."
+  ],
+  "next_step": "Continue bounded provider-domain expansion and consistent native-density/thermal integration planning; do not call fullplanet completed."
+}

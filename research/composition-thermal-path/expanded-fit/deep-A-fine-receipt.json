@@ -1,0 +1,21 @@
+{
+  "command": [
+    "wsl",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-composition-thermal-path-20261224",
+    "--exec",
+    "./expanded-fit/thermal_probe-expanded",
+    "expanded-fit/expanded-hhe-potential.txt",
+    "1000000000",
+    "1258.359116298232",
+    "700000000000",
+    "0.9957197888429162",
+    "0.005",
+    "expanded-fit/deep-A-fine.csv",
+    "deep-A-fine"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 3.5887298583984375,
+  "source_sha256": "7ee8bf8cb276eb7a8b30bbfcfc7a4ff7323316835014248f3c5d9c67f1ba03f7",
+  "binary_sha256": "cfc48ab6a5bdc3df69b18d34ef85e70fc2be98d2bccb92566ee53ceed3b3c7cd"
+}

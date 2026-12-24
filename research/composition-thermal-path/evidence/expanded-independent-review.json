@@ -1,0 +1,74 @@
+{
+  "verdict": "PASS_EXPANDED_COMPOSITION_COUPLED_THERMAL_PATH_EXPERIMENT",
+  "new_whole_planet_runs": 0,
+  "new_path_runs": 0,
+  "scope": "One fixedZ mixed adiabat from1 to700GPa with TEST outer boundary; not planet structure or phaseequilibrium certification.",
+  "blocking_findings": [],
+  "verified_results": [
+    "Exactsource differences are only2rootbracket bounds; parent source identities and binary receipts match.",
+    "All665training records reproduce rawTrho node P/u/s; unchangedfit_patch hash matches frozenplan.",
+    "All121heldout retained, seed coordinates reproducible, independent rawTrho logbilinear reference matches savedfields. No test filtering.",
+    "Bernstein coefficient minima independently recomputed; thermal/mechanical andpressure positivity constraints hold over each fittedB-spline cell.",
+    "Both657/1312rowpaths have finite positive states, ascendingP, consistentnabla andboundreceipt identities.",
+    "Fresh200pointserialization test binary exits0, maxrelativeerror8.546496843564455e-13; nativevstable independentPythonpotential reference agrees.",
+    "Saved deepfinite-difference report andharness checked; no longpath or planet rerun.",
+    "1312phaseproxy rows/counts inspected:252no-gap/1060singlephasepermitted; not actualplanetmembership,continuousdomain or ternaryequilibrium certification."
+  ],
+  "heldout_recomputed": {
+    "P": {
+      "max_relative": 0.04857926418856806,
+      "median_relative": 0.00345218404981118
+    },
+    "u": {
+      "max_relative": 0.03844312873840783,
+      "median_relative": 0.002971223581053173
+    },
+    "s": {
+      "max_relative": 0.0743539467420693,
+      "median_relative": 0.003098438741656162
+    }
+  },
+  "independent_raw_reference_max_relative": 5.395683899678261e-14,
+  "bernstein_minima": {
+    "cv": 100.00000100955367,
+    "K_over_T": 4782.646826176846,
+    "P_over_rhoT": 4811.166530764537
+  },
+  "cases": [
+    {
+      "name": "deep-A-coarse",
+      "rows": 657,
+      "Tend": 4004.342835826791,
+      "sha256": "8d5cab3fd0a57309b485f8397439f6fb74015a98bc7d01b548245a3f0780d22a"
+    },
+    {
+      "name": "deep-A-fine",
+      "rows": 1312,
+      "Tend": 4004.342885676941,
+      "sha256": "97a251f274bdba667ea47bae9ad2ca4446a67f3a8ff6f3f0dfeb369b43423b1c"
+    }
+  ],
+  "finite_difference_evidence": {
+    "max_cp_fd_relative": 2.205553427558904e-06,
+    "max_alpha_fd_relative": 3.416908662789986e-06,
+    "max_nabla_entropy_fd_relative": 1.5714301799807373e-06,
+    "max_entropy_drift_over_cp": 6.611720262473583e-07,
+    "max_midpoint_relative_ode_residual": 6.585296159822285e-06,
+    "pure_water_outside_unused_gas_domain": true
+  },
+  "limitations": [
+    "Sourcefidelity changed: heldoutPmax4.858%,umax3.844%,smax7.435%; not automatically failed byuniversal1%rule; these are modelerrorbudget inputs. TrainingPmax7.022%,umax4.118%,smax8.503% also retained.",
+    "Controlledpotential is a constrainedreconstruction ofCD21Trho,not theunalteredpublishedEOS; Bernstein certifieslocalthermodynamic stability,not realphaseequilibrium.",
+    "No wholeplanet mass-radius integration,observational inversion,globalmasscomposition validation,RCB or transportclosure done.",
+    "One fixedZ path andTEST anchor; no variableZ backgroundclosure proof.",
+    "Savedfinite-difference metrics supported bysource/record inspection,not freshharnessreplay inthisreview.",
+    "Expandedtable/buildlib andhelper mustbe included inarchive identities; rootreceipts alone are not independent reproduciblebuild attestation."
+  ],
+  "next_step": "Archive this achieved deepthermalpath experiment; any consistentnative structurecoupling should be explicit nextboundedtask.",
+  "serialization_independent_replay": {
+    "exit_code": 0,
+    "states": 200,
+    "max_relative_serialization_error": 8.546496843564455e-13,
+    "method": "Existingtest_expanded_serialization binary replay only; no fittedmodel,path,orplanet recomputation."
+  }
+}

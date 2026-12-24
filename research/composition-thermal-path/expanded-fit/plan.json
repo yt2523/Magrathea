@@ -1,0 +1,17 @@
+{
+  "scope": "NUMERICAL_EXPERIMENT_USING_EXISTING_UNMODIFIED_DEEPSEEK_FITTER",
+  "bounds": [
+    794.3282347242813,
+    6309.57344480193,
+    79.43282347242823,
+    3981.0717055349774
+  ],
+  "training_count": 665,
+  "n_internal": 6,
+  "seed": 73220261224,
+  "heldout_count": 121,
+  "criterion": "Report fidelity, no universal1percent hard cutoff; retain thermodynamic positivity and domain",
+  "source_hashes": {
+    "controlled_potential.py": "bd92a5c34b3cbe29317c99974918cef6749282886f659142a7e0cd64d763d68e"
+  }
+}

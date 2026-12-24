@@ -1,0 +1,13 @@
+{
+  "scope": "COMPOSITION_COUPLED_DEEP_THERMAL_PATH_ONLY_NOT_WHOLE_PLANET",
+  "Z": 0.9957197888429162,
+  "Pstart_GPa": 1.0,
+  "Pend_GPa": 699.9999999999999,
+  "Tstart_K": 1258.359116298232,
+  "Tend_coarse_K": 4004.342835826791,
+  "Tend_fine_K": 4004.342885676941,
+  "refinement_relative_Tend": 1.244902136932069e-08,
+  "rho_end_kg_m3": 5371.585087031702,
+  "coarse_rows": 657,
+  "fine_rows": 1312
+}

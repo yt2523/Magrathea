@@ -1,0 +1,33 @@
+{
+  "fit": {
+    "iterations": 641,
+    "objective": -0.4999329097793948,
+    "condition_scope": "local HHe patch",
+    "min_certified_cv": 100.00000100396574,
+    "min_certified_dPdrho_T": 4782.646826177021,
+    "min_certified_P_rhoT": 4811.166530764487,
+    "training_max_relative_P": 0.07022415137313824,
+    "training_max_relative_u": 0.04118276578320674,
+    "training_max_relative_s": 0.08503267191236051,
+    "physical_equilibrium_certified": false
+  },
+  "heldout": {
+    "P": {
+      "max_relative": 0.04857926418856806,
+      "median_relative": 0.003452184049810958
+    },
+    "u": {
+      "max_relative": 0.03844312873840772,
+      "median_relative": 0.002971223581053284
+    },
+    "s": {
+      "max_relative": 0.07435394674207663,
+      "median_relative": 0.003098438741655718
+    }
+  },
+  "n_heldout": 121,
+  "elapsed_seconds": 6.87021803855896,
+  "physical_equilibrium_certified": false,
+  "postfit_cv_min": 5122.205464420258,
+  "postfit_alpha_min": 5.47114799475863e-06
+}

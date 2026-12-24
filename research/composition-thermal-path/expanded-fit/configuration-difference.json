@@ -1,0 +1,7 @@
+{
+  "only_changes": "HHe upper rho from199.526 to3981.072; water upper root bracket1600 to6000, both kg/m3",
+  "algorithms_EOS_formulas_and_tolerances": "UNCHANGED_DEEPSEEK",
+  "original_source_sha256": "c0effa8bcd420ff77ada2b38123d5790829ae5f448c7466bcddab36c3c01775d",
+  "expanded_source_sha256": "7ee8bf8cb276eb7a8b30bbfcfc7a4ff7323316835014248f3c5d9c67f1ba03f7",
+  "compiler": "g++ C++11 O2"
+}

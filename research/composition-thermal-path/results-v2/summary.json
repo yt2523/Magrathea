@@ -1,0 +1,54 @@
+{
+  "scope": "REAL_LOCAL_COMPOSITION_COUPLED_THERMAL_ODE_NOT_FULL_PLANET",
+  "new_complete_planet_calls": 0,
+  "rows": [
+    {
+      "id": "warm-A",
+      "Z": 0.9957197888429162,
+      "Pstart_GPa": 1.0,
+      "Pend_GPa": 1.2499999999999978,
+      "Tstart_K": 1258.359116298232,
+      "Tend_coarse_K": 1301.9447772512844,
+      "Tend_fine_K": 1301.9447922034954,
+      "refinement_relative_difference": 1.1484519890636591e-08,
+      "coarse_nodes": 24,
+      "fine_nodes": 46
+    },
+    {
+      "id": "warm-B",
+      "Z": 0.9907283096100539,
+      "Pstart_GPa": 1.0,
+      "Pend_GPa": 1.2499999999999978,
+      "Tstart_K": 1258.359116298232,
+      "Tend_coarse_K": 1302.5534863249766,
+      "Tend_fine_K": 1302.5535113655926,
+      "refinement_relative_difference": 1.922425130196359e-08,
+      "coarse_nodes": 24,
+      "fine_nodes": 46
+    },
+    {
+      "id": "puregas",
+      "Z": 0.0,
+      "Pstart_GPa": 1.0,
+      "Pend_GPa": 1.2499999999999978,
+      "Tstart_K": 1258.359116298232,
+      "Tend_coarse_K": 1364.0619873535911,
+      "Tend_fine_K": 1364.0622820846709,
+      "refinement_relative_difference": 2.1606863820355926e-07,
+      "coarse_nodes": 24,
+      "fine_nodes": 46
+    },
+    {
+      "id": "purewater",
+      "Z": 1.0,
+      "Pstart_GPa": 1.0,
+      "Pend_GPa": 1.2499999999999978,
+      "Tstart_K": 1258.359116298232,
+      "Tend_coarse_K": 1301.418089684851,
+      "Tend_fine_K": 1301.4180896848452,
+      "refinement_relative_difference": 4.440892098500626e-15,
+      "coarse_nodes": 24,
+      "fine_nodes": 46
+    }
+  ]
+}
