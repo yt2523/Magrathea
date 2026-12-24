@@ -1,0 +1,118 @@
+{
+  "numerical_status": "PASS",
+  "R_Earth": 2.283281932721536,
+  "radius_inside_interval": true,
+  "radius_residual": -0.106718067278464,
+  "derived": {
+    "water_mass_Earth": 5.611116000000751,
+    "gas_mass_Earth": 0.024119999999247632,
+    "global_water_fraction": 0.6979000000000936,
+    "global_gas_fraction": 0.002999999999906422,
+    "quadrature_delta_Earth": 0.0,
+    "max_deltaZ": 0.0
+  },
+  "row_count": 89830,
+  "phase_counts": {
+    "Fe_hcp": 563,
+    "Mix_AVL": 89267
+  },
+  "check_counts": {
+    "rows": {
+      "total": 89267,
+      "conflict": 0,
+      "unknown": 12446
+    },
+    "midpoints": {
+      "total": 89266,
+      "conflict": 0,
+      "unknown": 12446
+    }
+  },
+  "binary_status": "UNRESOLVED",
+  "physical_equilibrium_certified": false,
+  "helium": "UNKNOWN",
+  "thermal": "UNKNOWN_MIXED_THERMAL_CLOSURE",
+  "Ledoux": "UNKNOWN_ADIABATIC_DERIVATIVE",
+  "file_hashes": {
+    "csv": "1c96db8e683ca226e53867d3effa1284b2f98b031b7ef45b0192484e166fc851",
+    "meta": "8051c523977984c16b2139345f2e151f574164de967e2363f8703fa1caab1240",
+    "tp": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+    "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d"
+  },
+  "wall_seconds": 2.7741785049438477,
+  "examples": [
+    {
+      "P_GPa": 624.6679262553336,
+      "T_K": 4406.8824663091245,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.3687815717202657,
+      "x_high": 0.9123278889977505,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    },
+    {
+      "P_GPa": 624.5521350324923,
+      "T_K": 4406.569864484056,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.3687424741532251,
+      "x_high": 0.9123406125182709,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    },
+    {
+      "P_GPa": 623.5360204606442,
+      "T_K": 4403.824169240924,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.36839917450682946,
+      "x_high": 0.9124522798631076,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    },
+    {
+      "P_GPa": 623.3332515228974,
+      "T_K": 4403.275721407589,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.3683306242595232,
+      "x_high": 0.912474566339067,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    },
+    {
+      "P_GPa": 623.2927158408542,
+      "T_K": 4403.166059414872,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.3683169185825924,
+      "x_high": 0.9124790217611106,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    },
+    {
+      "P_GPa": 623.2846094282387,
+      "T_K": 4403.144128118691,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.36831417762199037,
+      "x_high": 0.9124799127706454,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    },
+    {
+      "P_GPa": 623.2829881746638,
+      "T_K": 4403.139741903543,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.36831362943685964,
+      "x_high": 0.9124800909695581,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    },
+    {
+      "P_GPa": 623.2826639251068,
+      "T_K": 4403.138864662279,
+      "Z": 0.9957197888429162,
+      "x": 0.027096437568543935,
+      "x_low": 0.36831351980011406,
+      "x_high": 0.9124801266092206,
+      "status": "BINARY_SINGLE_PHASE_PERMITTED"
+    }
+  ],
+  "conflict_P_range": null
+}

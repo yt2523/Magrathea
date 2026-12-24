@@ -1,0 +1,17 @@
+{
+  "scope": "INPUT_PROFILE_ALGEBRA_NO_NEW_PLANET",
+  "results": [
+    {
+      "id": "gradient_minus5",
+      "expected_deep_gradient_ratio": 0.95,
+      "max_absolute_ratio_error_from_csv_interpolation": 1.8055499569902267e-06,
+      "join_T_K": 369.35813075598554
+    },
+    {
+      "id": "gradient_plus5",
+      "expected_deep_gradient_ratio": 1.05,
+      "max_absolute_ratio_error_from_csv_interpolation": 2.0979368875462256e-06,
+      "join_T_K": 369.35813075598554
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "INPUT_THERMAL_GRADIENT_SENSITIVITY_FIXED_MASS_AND_COMPOSITION_NOT_DYNAMIC_CLOSURE",
+  "id": "gradient_plus5",
+  "deep_gradient_fractional_shift": 0.05,
+  "gas_density_scale": 1.0,
+  "command": [
+    "wsl",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/manual-release-build/backend",
+    "--exec",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5",
+    "420",
+    "env",
+    "TOI_DIAGNOSTIC_GAS_SCALE=1.0",
+    "/mnt/d/Codex/downloads/toi732c-eos-impact-20261224/impact_planet",
+    "/mnt/d/Codex/downloads/toi732c-eos-impact-20261224/thermal-sensitivity-v2/gradient_plus5/profile.csv",
+    "/mnt/d/Codex/downloads/toi732c-eos-impact-20261224/thermal-sensitivity-v2/gradient_plus5/OUT.csv",
+    "normal",
+    "8.04",
+    ".2991",
+    "smooth",
+    "0.9957197888429162",
+    "0.9957197888429162",
+    "1000",
+    "1000000"
+  ],
+  "profile_sha256": "b5e94dd53f823145b3fa91f50ef3806c351bee4e7e9082caa181f68aa12fca5e"
+}

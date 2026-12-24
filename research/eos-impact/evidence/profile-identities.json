@@ -1,0 +1,93 @@
+[
+  {
+    "case": "A_1",
+    "group": "density",
+    "raw_csv_sha256": "56687b0b4d3d9f0f379893897a901f2bb75cd779de9fdcb18d4e861e4834ab8f",
+    "gzip_sha256": "444e608ba3305b79cb71d076b67dd78d9aa29383411301d736f423a3bc36ff1c",
+    "meta_sha256": "62957dd64f52a053e6d2a8abc7137cd95ad00128baa69f30c234648ddb2a6842"
+  },
+  {
+    "case": "A_3",
+    "group": "density",
+    "raw_csv_sha256": "1c96db8e683ca226e53867d3effa1284b2f98b031b7ef45b0192484e166fc851",
+    "gzip_sha256": "57846229574525b318a1d3f49a8b1f9f8249348dd12feac0a52564dcba1ae49c",
+    "meta_sha256": "8051c523977984c16b2139345f2e151f574164de967e2363f8703fa1caab1240"
+  },
+  {
+    "case": "A_5",
+    "group": "density",
+    "raw_csv_sha256": "d1a238f25f593eb9691fb1aa26a203cf98095d4b2ec68f04f160888f5dea2300",
+    "gzip_sha256": "c0345c4c768f40abc7548e2b1109631227cc45fed90ae3d44b7560372358533c",
+    "meta_sha256": "83d639a0f6d2dae791b38be2b4e5e74bfd792ec2f8956571f97d5facf332a0db"
+  },
+  {
+    "case": "A_extreme_tight",
+    "group": "density",
+    "raw_csv_sha256": "80d0df68e56507ab9782c0f363d0057a1a1b9b5b30c5e4923ef5da919de37f81",
+    "gzip_sha256": "44e7e15149adada8f315d6166487f5dfe6d4df43ec13c48acc4dd346ddd8d530",
+    "meta_sha256": "7a0ab106413e0002e136f2d656692053d6e9a228e31ca5e2f7bc602f69b90423"
+  },
+  {
+    "case": "A_minus1",
+    "group": "density",
+    "raw_csv_sha256": "eb9c6824fc02fbfba799a12cae95393d881c5f7c599ac10d9ab8b43587dd19a0",
+    "gzip_sha256": "c68fd6c8c0e478148d70851d44c3576360c3bacd37a04521a220e1ae38d9280c",
+    "meta_sha256": "dadf54e6cb004fcb863ce561c1a361fe20120c51c23e4e7674b99bff8e054352"
+  },
+  {
+    "case": "A_minus3",
+    "group": "density",
+    "raw_csv_sha256": "8c544864792bc1950124fb77fd5b7f5a2d4f022b0070e12700b22ed9f56f2209",
+    "gzip_sha256": "0e623166ab7e5d49fb99bcd9cc46b8a78cdbb44d8174e07523a8fe73e13ea660",
+    "meta_sha256": "1d801b1dfbcfb2ba7f2dadb284da219cc0a85b1cdbd7c4b23958560db49285bb"
+  },
+  {
+    "case": "A_minus5",
+    "group": "density",
+    "raw_csv_sha256": "cbc4af4a8026d67fb46b66b93549f3a190a3771cc603a8fcc4d0c8d8474e9dd9",
+    "gzip_sha256": "04c906daaac7d5cbb49d6e3779d04732d77cefb2f2521612219894cbcbf7e2b9",
+    "meta_sha256": "aab0a6ebb0eaaead46f696c3511eb706562e76eedebfe4ace6a5e5af349bfdcf"
+  },
+  {
+    "case": "A_zero",
+    "group": "density",
+    "raw_csv_sha256": "3ff35e16368bf9b830fae56555dccad4ca07a33130e3979ae04f7171e28be191",
+    "gzip_sha256": "0b83af29df6be7a06956ba18a44a5516cc9ce3e4a2ef08a023eb07ad810318b5",
+    "meta_sha256": "91918f076e97a5e0b9fb09b65d498948ddd9b49ad08a01c0ac1606b57e1e4db5"
+  },
+  {
+    "case": "B_minus5",
+    "group": "density",
+    "raw_csv_sha256": "d7f7229ad256fdbd51e30fb8f09f71f567d1dec1e84c35276db0d31e1d27a229",
+    "gzip_sha256": "edfc9582f550b1e95a5c2d90ae15cd9cff196ea34df44f48bd74953efcd318ad",
+    "meta_sha256": "8a986f469cdfebfa8fd2199c1437cc88e5ca025916f9219cc88d0909f6a5633a"
+  },
+  {
+    "case": "B_plus5",
+    "group": "density",
+    "raw_csv_sha256": "4da3c3f30b8ab462ccbe955ae972d26ff488a4e9ddfd9883b4a1c8f42239039d",
+    "gzip_sha256": "5d734e9af71ed405a4ebad39eb30f643ce9fa253d1f9e8fbc329cd2c881879df",
+    "meta_sha256": "a2d1ba2b39ebebb71596fbe3c36c20bb6a7d6a230dba2f245b167df75f639e3c"
+  },
+  {
+    "case": "B_zero",
+    "group": "density",
+    "raw_csv_sha256": "846c03c0e0329737b3f3645d39221640ad9323944c34b440ea67b1db70df7a60",
+    "gzip_sha256": "392aa869940e4b1961621f7b58f4ec26bbb97f1c5908cfe4ee58116a6ce93d07",
+    "meta_sha256": "c954b6e3389cb57471f9c60e7b131912867f0ed950cdb4824c665ed4bfbcb63e"
+  },
+  {
+    "case": "gradient_minus5",
+    "group": "thermal",
+    "raw_csv_sha256": "625b9530c8c15615d7ef73467174c887b0181c587458ebeb247861a43ade53c0",
+    "gzip_sha256": "80d2a82b5f228d3a562b05926dca2a36d33b3158c99a5f32909520229658dc3c",
+    "meta_sha256": "5896770afea7f7c5b780f5ce396725d8867ca1ce297f81bb86ca380ba8e89b7e"
+  },
+  {
+    "case": "gradient_plus5",
+    "group": "thermal",
+    "raw_csv_sha256": "59ee8abce741aa7d1a68343e810f6fdf06b0596d547e33bf3a6cc577cdd65e29",
+    "gzip_sha256": "a6bfd4a6f3673e9ebad12b664fa2111b2c3f6d13ab410ca2e8960db4ab543029",
+    "meta_sha256": "04faf1b9036f35d302fb1838931356efa3d702c9353bd1017d353c0b81a16cfb"
+  }
+]

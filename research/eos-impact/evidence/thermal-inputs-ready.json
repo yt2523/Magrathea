@@ -1,0 +1,11 @@
+{
+  "scope": "THERMAL_GRADIENT_INPUT_SENSITIVITY_NOT_DYNAMIC_MIXTURE_CLOSURE",
+  "profile_transform": "Tnew=Tjoin*(Told/Tjoin)^(1+eps) above100bar, unchanged below",
+  "relative_deep_gradient_shift": [
+    -0.05,
+    0.05
+  ],
+  "join_temperature_K": 369.35813075598554,
+  "same_mass_and_global_budgets": true,
+  "no_new_native_launched_yet": true
+}

@@ -1,0 +1,13 @@
+{
+  "identity": {
+    "D:\\Codex\\downloads\\toi732c-eos-impact-20261224\\impact_planet": "2d7fa925546f372e60ce68008a0ab8974dd119cceca3740b3cf20861fc71c31b",
+    "D:\\Codex\\downloads\\toi732c-eos-impact-20261224\\source\\tests\\test_gradient.cpp": "6c578820c480af3d2b476642944852a558c51365283ec4b46220e89e602e9541",
+    "D:\\Codex\\downloads\\subneptune-research-workflow\\research\\composition-gradient\\inputs\\profile-gradient.csv": "9ea6f8813d20142cdc4ae9dc0aa5ae2481d8eed092ba9d396bf1c38a89438c1e",
+    "D:\\Codex\\downloads\\subneptune-research-workflow\\research\\composition-gradient\\gradient_check.py": "ade0d29b3c4c00c13949df1c210c5bc42441550142d8aecd2f47995a142c98b2",
+    "D:\\Codex\\downloads\\subneptune-research-workflow\\research\\allocation-search\\gupta_boundary.py": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d",
+    "D:\\Codex\\downloads\\subneptune-research-workflow\\tabulated\\ChabrierHHe0275.txt": "6ccb48b3070fd0045a4dffd410d96bdf228df356d13a12537ad38f1613ee6fcb",
+    "D:\\Codex\\downloads\\toi732c-gradient-search-20261218\\manual-release-build\\backend\\tabulated\\AQUA.txt": "c493e0fb214bef945dacb3abf076c4f11b8c27b58aa9d174c293947236db5768"
+  },
+  "mode": "DIAGNOSTIC_DENSITY_STRESS_FIXED_TP_NOT_THERMODYNAMIC_EOS",
+  "native_max_calls": 11
+}

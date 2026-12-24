@@ -1,0 +1,32 @@
+{
+  "id": "A_1",
+  "scale": 1.01,
+  "gas_fraction": 0.003,
+  "Z": 0.9957197888429162,
+  "precision": "normal",
+  "scope": "DIAGNOSTIC_DENSITY_STRESS_FIXED_TP",
+  "R_Earth": null,
+  "command": [
+    "wsl",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-gradient-search-20261218/manual-release-build/backend",
+    "--exec",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5",
+    "420",
+    "env",
+    "TOI_DIAGNOSTIC_GAS_SCALE=1.01",
+    "/mnt/d/Codex/downloads/toi732c-eos-impact-20261224/impact_planet",
+    "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-gradient/inputs/profile-gradient.csv",
+    "/mnt/d/Codex/downloads/toi732c-eos-impact-20261224/campaign-v2/A_1/OUT.csv",
+    "normal",
+    "8.04",
+    ".2991",
+    "smooth",
+    "0.9957197888429162",
+    "0.9957197888429162",
+    "1000",
+    "1000000"
+  ]
+}
