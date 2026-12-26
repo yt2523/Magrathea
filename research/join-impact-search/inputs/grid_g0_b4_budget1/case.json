@@ -1,0 +1,23 @@
+{
+  "Fe": 0.2991,
+  "M": 8.04,
+  "Zin": 0.9998762252285291,
+  "Zout": 0.9865365411026272,
+  "beta": 1.0,
+  "dlnP": 0.005,
+  "eta": 0.01,
+  "gradient_amplitude": 0.01333968412590193,
+  "id": "grid_g0_b4_budget1",
+  "inventory_correction": {
+    "actual_gas_fraction": 0.0014882462626760482,
+    "delta_Z": -1.67694925438035e-05,
+    "generation": 1,
+    "parent_id": "grid_g0_b4",
+    "target_gas_fraction": 0.0015
+  },
+  "join_GPa": 1.0,
+  "kind": "TEST_FIXED_JOIN_CONDITIONAL_SEARCH_NOT_FULL_PHYSICAL_CERTIFICATION",
+  "precision": "normal",
+  "seed_gas_fraction": 0.0015,
+  "target_gas_fraction": 0.0015
+}

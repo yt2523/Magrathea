@@ -1,0 +1,580 @@
+{
+  "frozen_utc": "2026-12-26T12:24:12.178520+00:00",
+  "state": {
+    "nodes": [
+      {
+        "id": "grid_g0_b0",
+        "i": 0,
+        "j": 0
+      },
+      {
+        "id": "grid_g0_b1",
+        "i": 0,
+        "j": 1
+      },
+      {
+        "id": "grid_g0_b2",
+        "i": 0,
+        "j": 2
+      },
+      {
+        "id": "grid_g0_b3",
+        "i": 0,
+        "j": 3
+      },
+      {
+        "id": "grid_g0_b4",
+        "i": 0,
+        "j": 4
+      },
+      {
+        "id": "grid_g1_b0",
+        "i": 1,
+        "j": 0
+      },
+      {
+        "id": "grid_g1_b1",
+        "i": 1,
+        "j": 1
+      },
+      {
+        "id": "grid_g1_b2",
+        "i": 1,
+        "j": 2
+      },
+      {
+        "id": "grid_g1_b3",
+        "i": 1,
+        "j": 3
+      },
+      {
+        "id": "grid_g1_b4",
+        "i": 1,
+        "j": 4
+      },
+      {
+        "id": "grid_g2_b0",
+        "i": 2,
+        "j": 0
+      },
+      {
+        "id": "grid_g2_b1",
+        "i": 2,
+        "j": 1
+      },
+      {
+        "id": "grid_g2_b2",
+        "i": 2,
+        "j": 2
+      },
+      {
+        "id": "grid_g2_b3",
+        "i": 2,
+        "j": 3
+      },
+      {
+        "id": "grid_g2_b4",
+        "i": 2,
+        "j": 4
+      },
+      {
+        "id": "grid_g3_b0",
+        "i": 3,
+        "j": 0
+      },
+      {
+        "id": "grid_g3_b1",
+        "i": 3,
+        "j": 1
+      },
+      {
+        "id": "grid_g3_b2",
+        "i": 3,
+        "j": 2
+      },
+      {
+        "id": "grid_g3_b3",
+        "i": 3,
+        "j": 3
+      },
+      {
+        "id": "grid_g3_b4",
+        "i": 3,
+        "j": 4
+      },
+      {
+        "id": "grid_g4_b0",
+        "i": 4,
+        "j": 0
+      },
+      {
+        "id": "grid_g4_b1",
+        "i": 4,
+        "j": 1
+      },
+      {
+        "id": "grid_g4_b2",
+        "i": 4,
+        "j": 2
+      },
+      {
+        "id": "grid_g4_b3",
+        "i": 4,
+        "j": 3
+      },
+      {
+        "id": "grid_g4_b4",
+        "i": 4,
+        "j": 4
+      }
+    ],
+    "observations": {
+      "grid_g1_b0": {
+        "status": "NUMERICAL_OK",
+        "R": 2.283461112380699,
+        "origin": "COMMON_WARMSTART",
+        "actual_gas_fraction": 0.002999999999904655,
+        "physical_equilibrium_certified": false
+      },
+      "grid_g1_b4": {
+        "status": "NUMERICAL_OK",
+        "R": 2.3001067588247865,
+        "origin": "COMMON_WARMSTART",
+        "actual_gas_fraction": 0.0030050551301172585,
+        "physical_equilibrium_certified": false
+      },
+      "grid_g0_b0": {
+        "status": "NUMERICAL_OK",
+        "R": 2.2764189307591165,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g0_b0",
+        "actual_gas_fraction": 0.0014999999999183579,
+        "target_gas_fraction": 0.0015,
+        "gas_budget_error": -8.164215831163446e-14,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g0_b2": {
+        "status": "NUMERICAL_OK",
+        "R": 2.2808105350180425,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g0_b2",
+        "actual_gas_fraction": 0.0014937765847021342,
+        "target_gas_fraction": 0.0015,
+        "gas_budget_error": -6.223415297865837e-06,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g0_b4": {
+        "status": "NUMERICAL_OK",
+        "R": 2.285266656628403,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g0_b4_budget1",
+        "actual_gas_fraction": 0.0015000998035170213,
+        "target_gas_fraction": 0.0015,
+        "gas_budget_error": 9.980351702129804e-08,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g2_b0": {
+        "status": "NUMERICAL_OK",
+        "R": 2.290512525226736,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g2_b0",
+        "actual_gas_fraction": 0.004499999999917685,
+        "target_gas_fraction": 0.0045,
+        "gas_budget_error": -8.231436365857547e-14,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g2_b2": {
+        "status": "NUMERICAL_OK",
+        "R": 2.298822334885607,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g2_b2_budget1",
+        "actual_gas_fraction": 0.004499885694680326,
+        "target_gas_fraction": 0.0045,
+        "gas_budget_error": -1.1430531967390051e-07,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g2_b4": {
+        "status": "NUMERICAL_OK",
+        "R": 2.307153656649552,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g2_b4_budget1",
+        "actual_gas_fraction": 0.004499497314019472,
+        "target_gas_fraction": 0.0045,
+        "gas_budget_error": -5.026859805279046e-07,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g4_b0": {
+        "status": "NUMERICAL_OK",
+        "R": 2.304642689054654,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g4_b0",
+        "actual_gas_fraction": 0.007499999999925298,
+        "target_gas_fraction": 0.0075,
+        "gas_budget_error": -7.470152968425126e-14,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g4_b2": {
+        "status": "NUMERICAL_OK",
+        "R": 2.312972137986604,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g4_b2_budget1",
+        "actual_gas_fraction": 0.007499673004033353,
+        "target_gas_fraction": 0.0075,
+        "gas_budget_error": -3.2699596664697433e-07,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g4_b4": {
+        "status": "NUMERICAL_OK",
+        "R": 2.3213232435480253,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g4_b4_budget1",
+        "actual_gas_fraction": 0.007498645015881481,
+        "target_gas_fraction": 0.0075,
+        "gas_budget_error": -1.354984118518733e-06,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g1_b1": {
+        "status": "NUMERICAL_OK",
+        "R": 2.2876101708802303,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g1_b1",
+        "actual_gas_fraction": 0.0030003229446878975,
+        "target_gas_fraction": 0.003,
+        "gas_budget_error": 3.2294468789743555e-07,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "physical_equilibrium_certified": false
+      },
+      "grid_g1_b3": {
+        "status": "NUMERICAL_OK",
+        "R": 2.29593415655461,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g1_b3",
+        "actual_gas_fraction": 0.0030028690078231232,
+        "target_gas_fraction": 0.003,
+        "gas_budget_error": 2.8690078231231875e-06,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "physical_equilibrium_certified": false
+      },
+      "grid_g3_b1": {
+        "status": "NUMERICAL_OK",
+        "R": 2.3017307736646884,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g3_b1_budget1",
+        "actual_gas_fraction": 0.005999946596140536,
+        "target_gas_fraction": 0.006,
+        "gas_budget_error": -5.3403859463958814e-08,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "physical_equilibrium_certified": false
+      },
+      "grid_g3_b3": {
+        "status": "NUMERICAL_OK",
+        "R": 2.3100604277310035,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g3_b3_budget1",
+        "actual_gas_fraction": 0.005999488819621026,
+        "target_gas_fraction": 0.006,
+        "gas_budget_error": -5.111803789738245e-07,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "physical_equilibrium_certified": false
+      },
+      "grid_g0_b1": {
+        "status": "NUMERICAL_OK",
+        "R": 2.278613544930984,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g0_b1",
+        "actual_gas_fraction": 0.0014968009291216997,
+        "target_gas_fraction": 0.0015,
+        "gas_budget_error": -3.1990708783003613e-06,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g0_b3": {
+        "status": "NUMERICAL_OK",
+        "R": 2.283010394787788,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g0_b3",
+        "actual_gas_fraction": 0.0014909262604333182,
+        "target_gas_fraction": 0.0015,
+        "gas_budget_error": -9.073739566681834e-06,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g1_b2": {
+        "status": "NUMERICAL_OK",
+        "R": 2.291767143805885,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g1_b2",
+        "actual_gas_fraction": 0.003001282231483943,
+        "target_gas_fraction": 0.003,
+        "gas_budget_error": 1.2822314839431442e-06,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g2_b1": {
+        "status": "NUMERICAL_OK",
+        "R": 2.2946961716111662,
+        "origin": "NATIVE",
+        "native_case_id": "grid_g2_b1",
+        "actual_gas_fraction": 0.00450653349013209,
+        "target_gas_fraction": 0.0045,
+        "gas_budget_error": 6.533490132090702e-06,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      },
+      "grid_g2_b3": {
+        "status": "NUMERICAL_OK",
+        "R": 2.3029857847734427,
+        "origin": "NATIVE_NORMALIZED",
+        "native_case_id": "grid_g2_b3_budget1",
+        "actual_gas_fraction": 0.0044997286394637325,
+        "target_gas_fraction": 0.0045,
+        "gas_budget_error": -2.713605362671123e-07,
+        "binary_status": "UNRESOLVED",
+        "target_thermal_L_min": 0.0,
+        "full_thermal_stability": "UNKNOWN_INTERPOLATION_OUTER_SEAM",
+        "physical_equilibrium_certified": false
+      }
+    },
+    "radius_interval": [
+      2.28,
+      2.49
+    ],
+    "radius_resolution": 0.001
+  },
+  "decision": {
+    "stage": "DONE",
+    "next": [],
+    "physical_equilibrium_certified": false,
+    "continuous_region_certified": false,
+    "observed_unknown_count": 0
+  },
+  "predictions": {
+    "grid_g0_b0": {
+      "status": "NUMERICAL_OK",
+      "R": 2.2764189307591165,
+      "classification": "BELOW",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g0_b1": {
+      "status": "NUMERICAL_OK",
+      "R": 2.278613544930984,
+      "classification": "BELOW",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g0_b2": {
+      "status": "NUMERICAL_OK",
+      "R": 2.2808105350180425,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g0_b3": {
+      "status": "NUMERICAL_OK",
+      "R": 2.283010394787788,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g0_b4": {
+      "status": "NUMERICAL_OK",
+      "R": 2.285266656628403,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g1_b0": {
+      "status": "NUMERICAL_OK",
+      "R": 2.283461112380699,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g1_b1": {
+      "status": "NUMERICAL_OK",
+      "R": 2.2876101708802303,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g1_b2": {
+      "status": "NUMERICAL_OK",
+      "R": 2.291767143805885,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g1_b3": {
+      "status": "NUMERICAL_OK",
+      "R": 2.29593415655461,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g1_b4": {
+      "status": "NUMERICAL_OK",
+      "R": 2.3001067588247865,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g2_b0": {
+      "status": "NUMERICAL_OK",
+      "R": 2.290512525226736,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g2_b1": {
+      "status": "NUMERICAL_OK",
+      "R": 2.2946961716111662,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g2_b2": {
+      "status": "NUMERICAL_OK",
+      "R": 2.298822334885607,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g2_b3": {
+      "status": "NUMERICAL_OK",
+      "R": 2.3029857847734427,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g2_b4": {
+      "status": "NUMERICAL_OK",
+      "R": 2.307153656649552,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g3_b0": {
+      "status": "PREDICTED_ONLY",
+      "R": 2.297577607140695,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g3_b1": {
+      "status": "NUMERICAL_OK",
+      "R": 2.3017307736646884,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g3_b2": {
+      "status": "PREDICTED_ONLY",
+      "R": 2.3058972364361057,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g3_b3": {
+      "status": "NUMERICAL_OK",
+      "R": 2.3100604277310035,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g3_b4": {
+      "status": "PREDICTED_ONLY",
+      "R": 2.314238450098789,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g4_b0": {
+      "status": "NUMERICAL_OK",
+      "R": 2.304642689054654,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g4_b1": {
+      "status": "PREDICTED_ONLY",
+      "R": 2.308807413520629,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g4_b2": {
+      "status": "NUMERICAL_OK",
+      "R": 2.312972137986604,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g4_b3": {
+      "status": "PREDICTED_ONLY",
+      "R": 2.3171476907673147,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    },
+    "grid_g4_b4": {
+      "status": "NUMERICAL_OK",
+      "R": 2.3213232435480253,
+      "classification": "IN",
+      "physical_equilibrium_certified": false
+    }
+  },
+  "native_attempt_ids": [
+    "grid_g0_b0",
+    "grid_g0_b2",
+    "grid_g0_b4",
+    "grid_g0_b4_budget1",
+    "grid_g2_b0",
+    "grid_g2_b2",
+    "grid_g2_b2_budget1",
+    "grid_g2_b4",
+    "grid_g2_b4_budget1",
+    "grid_g4_b0",
+    "grid_g4_b2",
+    "grid_g4_b2_budget1",
+    "grid_g4_b4",
+    "grid_g4_b4_budget1",
+    "grid_g1_b1",
+    "grid_g1_b3",
+    "grid_g3_b1",
+    "grid_g3_b1_budget1",
+    "grid_g3_b3",
+    "grid_g3_b3_budget1",
+    "grid_g0_b1",
+    "grid_g0_b3",
+    "grid_g1_b2",
+    "grid_g2_b1",
+    "grid_g2_b3",
+    "grid_g2_b3_budget1"
+  ],
+  "fresh_nodes": 18,
+  "warm_nodes": 2,
+  "decision_sha256": {
+    "round_00.json": "2e76940f33fedd6115c4a9941a4ad8fba122983ac32deb1f268ebefcdc4a8fd8",
+    "round_01.json": "2ad1a1ad0b959a56348070d645fd061ecca9f85fa9908fdf66419432d581e42f",
+    "round_02.json": "eea2bf779dd4ac0b617d01f17b0e40e421c83d292139518a4334f71daf9a34f2"
+  },
+  "manifest_sha256": "580cb8c51b9903527be1bcf36c4f1e0b7ee2c6415711ca90e5af878c8fc7cea1",
+  "physical_equilibrium_certified": false,
+  "continuous_region_certified": false
+}

@@ -1,0 +1,102 @@
+{
+  "results": [
+    {
+      "original_id": "grid_g3_b2",
+      "id": "grid_g3_b2_budget1",
+      "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b2_budget1.json",
+      "original_error": 2.6254559796066133e-05,
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"grid_g3_b2_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g3_b2_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"id\": \"grid_g3_b2_budget1\", \"R_Earth\": 2.3058928996285166, \"gas_budget_error\": -2.1944210817480964e-07, \"budget_within_1e-5\": true, \"actual_volatile_base_GPa\": 625.9584568260196, \"numerical_acceptance\": \"PASS_WITH_MODEL_LIMITATIONS\"}\r\n",
+          "stderr": ""
+        }
+      ],
+      "actual_wall_seconds": 120.06845426559448
+    },
+    {
+      "original_id": "grid_g3_b4",
+      "id": "grid_g3_b4_budget1",
+      "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b4_budget1.json",
+      "original_error": 5.5254696294902185e-05,
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"grid_g3_b4_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g3_b4_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"id\": \"grid_g3_b4_budget1\", \"R_Earth\": 2.314233063328271, \"gas_budget_error\": -9.326715286403497e-07, \"budget_within_1e-5\": true, \"actual_volatile_base_GPa\": 628.1413644850682, \"numerical_acceptance\": \"PASS_WITH_MODEL_LIMITATIONS\"}\r\n",
+          "stderr": ""
+        }
+      ],
+      "actual_wall_seconds": 132.67331337928772
+    },
+    {
+      "original_id": "grid_g4_b1",
+      "id": "grid_g4_b1_budget1",
+      "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b1_budget1.json",
+      "original_error": 1.9058366178281022e-05,
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"grid_g4_b1_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g4_b1_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"id\": \"grid_g4_b1_budget1\", \"R_Earth\": 2.3088049737517706, \"gas_budget_error\": -8.011234364866532e-08, \"budget_within_1e-5\": true, \"actual_volatile_base_GPa\": 620.6915835704478, \"numerical_acceptance\": \"PASS_WITH_MODEL_LIMITATIONS\"}\r\n",
+          "stderr": ""
+        }
+      ],
+      "actual_wall_seconds": 115.25881457328796
+    },
+    {
+      "original_id": "grid_g4_b3",
+      "id": "grid_g4_b3_budget1",
+      "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b3_budget1.json",
+      "original_error": 5.935634662627195e-05,
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"grid_g4_b3_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g4_b3_budget1\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"id\": \"grid_g4_b3_budget1\", \"R_Earth\": 2.3171440215765626, \"gas_budget_error\": -7.554870696110591e-07, \"budget_within_1e-5\": true, \"actual_volatile_base_GPa\": 622.8609691346368, \"numerical_acceptance\": \"PASS_WITH_MODEL_LIMITATIONS\"}\r\n",
+          "stderr": ""
+        }
+      ],
+      "actual_wall_seconds": 119.94996094703674
+    }
+  ],
+  "actual_wall_seconds": 252.63056540489197,
+  "new_native_starts": 4
+}

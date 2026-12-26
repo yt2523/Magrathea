@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "id": "boundary_g0_b2_j0p8",
+      "join_GPa": 0.8,
+      "R_Earth": 2.279642551051323,
+      "classification": "BELOW",
+      "actual_gas_fraction": 0.0014926871970030139,
+      "gas_budget_error": -7.312802996986166e-06,
+      "binary_status": "UNRESOLVED",
+      "physical_equilibrium_certified": false
+    },
+    {
+      "id": "grid_g0_b2",
+      "join_GPa": 1.0,
+      "R_Earth": 2.2808105350180425,
+      "classification": "IN",
+      "actual_gas_fraction": 0.0014937765847021342,
+      "gas_budget_error": -6.223415297865837e-06,
+      "binary_status": "UNRESOLVED",
+      "physical_equilibrium_certified": false
+    },
+    {
+      "id": "boundary_g0_b2_j1p25",
+      "join_GPa": 1.25,
+      "R_Earth": 2.280678814775471,
+      "classification": "IN",
+      "actual_gas_fraction": 0.0014937813815150535,
+      "gas_budget_error": -6.218618484946526e-06,
+      "binary_status": "UNRESOLVED",
+      "physical_equilibrium_certified": false
+    }
+  ],
+  "same_Z_endpoints_not_exact_same_integrated_inventory": true,
+  "classification_changes": true,
+  "outside_benchmark_score": true,
+  "meaning": "Near-boundary membership depends on the stated join assumption; do not claim seam resolved or unique physical composition boundary."
+}

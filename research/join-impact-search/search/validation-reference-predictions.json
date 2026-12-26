@@ -1,0 +1,123 @@
+{
+  "utc": "2026-12-26T12:36:21.419230+00:00",
+  "rows": [
+    {
+      "id": "validation_v0",
+      "gas": 0.00225,
+      "beta": 0.125,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v0.json",
+      "config_sha256": "35ef4d194f3223475f12a74bb8779e74cf47e611df587cbcf15a1b8035efcc33",
+      "prediction": {
+        "R": 2.281525939737757,
+        "corner_ids": [
+          "grid_g0_b0",
+          "grid_g1_b0",
+          "grid_g0_b1",
+          "grid_g1_b1"
+        ],
+        "weights": [
+          0.2500000000000001,
+          0.24999999999999992,
+          0.2500000000000001,
+          0.24999999999999992
+        ],
+        "cell": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "status": "PREDICTED_ONLY"
+      }
+    },
+    {
+      "id": "validation_v1",
+      "gas": 0.00225,
+      "beta": 0.625,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v1.json",
+      "config_sha256": "2ab2c47fd2b7ef5c014e893fef85ebfc683c09fb71432ade68a462883a0b8c41",
+      "prediction": {
+        "R": 2.2878805575415813,
+        "corner_ids": [
+          "grid_g0_b2",
+          "grid_g1_b2",
+          "grid_g0_b3",
+          "grid_g1_b3"
+        ],
+        "weights": [
+          0.2500000000000001,
+          0.24999999999999992,
+          0.2500000000000001,
+          0.24999999999999992
+        ],
+        "cell": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "status": "PREDICTED_ONLY"
+      }
+    },
+    {
+      "id": "validation_v2",
+      "gas": 0.00525,
+      "beta": 0.375,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v2.json",
+      "config_sha256": "098e49d2f061b74cb4c6858929c91991e752f433ec0f9b30e2141450dbcc15c5",
+      "prediction": {
+        "R": 2.300285544947495,
+        "corner_ids": [
+          "grid_g2_b1",
+          "grid_g3_b1",
+          "grid_g2_b2",
+          "grid_g3_b2"
+        ],
+        "weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "cell": [
+          2,
+          3,
+          1,
+          2
+        ],
+        "status": "PREDICTED_ONLY"
+      }
+    },
+    {
+      "id": "validation_v3",
+      "gas": 0.00675,
+      "beta": 0.875,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v3.json",
+      "config_sha256": "03ec039897aa760b6cab5dcedfaabed7cbb4f1e68e54a9fbeebbfba59bb80a95",
+      "prediction": {
+        "R": 2.3156901890459656,
+        "corner_ids": [
+          "grid_g3_b3",
+          "grid_g4_b3",
+          "grid_g3_b4",
+          "grid_g4_b4"
+        ],
+        "weights": [
+          0.2500000000000002,
+          0.24999999999999978,
+          0.2500000000000002,
+          0.24999999999999978
+        ],
+        "cell": [
+          3,
+          4,
+          3,
+          4
+        ],
+        "status": "PREDICTED_ONLY"
+      }
+    }
+  ],
+  "validation_native_not_yet_started": true,
+  "reference_final_sha256": "a831ec39a3696e14698033970a689f2d9a186829a4b7e095d15488fb209f7f93"
+}

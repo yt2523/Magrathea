@@ -1,4 +1,4 @@
-Current branch research/join-impact-search: Stage1 independently accepted; Stage2 bounded conditional search in progress. [Results, principles, manual example](research/join-impact-search/README.md).
+Current branch research/join-impact-search: Stage1 join-impact and Stage2 finite conditional search benchmark independently accepted; RCE feedback not performed. [Results, principles, manual example](research/join-impact-search/README.md).
 
 Current branch research/native-thermal-coupling: forward native models with same-source deep thermal/density curves, smooth composition gradients and bounded initialization32. See [principles, checked results and manual commands](research/native-thermal-coupling/README.md). Personal progress is local-only; no Zotero/shared-handoff updates.
 

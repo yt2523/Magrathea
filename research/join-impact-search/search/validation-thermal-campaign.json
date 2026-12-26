@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "id": "validation_v0",
+      "exit": 0,
+      "actual_wall_seconds": 5.207242488861084
+    },
+    {
+      "id": "validation_v1",
+      "exit": 0,
+      "actual_wall_seconds": 5.207171678543091
+    },
+    {
+      "id": "validation_v2",
+      "exit": 0,
+      "actual_wall_seconds": 5.3138768672943115
+    },
+    {
+      "id": "validation_v3",
+      "exit": 0,
+      "actual_wall_seconds": 5.316520929336548
+    }
+  ],
+  "actual_wall_seconds": 10.530917882919312,
+  "no_native_truth_computed": true
+}

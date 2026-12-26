@@ -1,0 +1,198 @@
+{
+  "grid_g0_b0": {
+    "accepted_case_id": "grid_g0_b0",
+    "attempt_ids": [
+      "grid_g0_b0"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g0_b2": {
+    "accepted_case_id": "grid_g0_b2",
+    "attempt_ids": [
+      "grid_g0_b2"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g0_b4": {
+    "accepted_case_id": "grid_g0_b4_budget1",
+    "attempt_ids": [
+      "grid_g0_b4",
+      "grid_g0_b4_budget1"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g2_b0": {
+    "accepted_case_id": "grid_g2_b0",
+    "attempt_ids": [
+      "grid_g2_b0"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g2_b2": {
+    "accepted_case_id": "grid_g2_b2_budget1",
+    "attempt_ids": [
+      "grid_g2_b2",
+      "grid_g2_b2_budget1"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g2_b4": {
+    "accepted_case_id": "grid_g2_b4_budget1",
+    "attempt_ids": [
+      "grid_g2_b4",
+      "grid_g2_b4_budget1"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g4_b0": {
+    "accepted_case_id": "grid_g4_b0",
+    "attempt_ids": [
+      "grid_g4_b0"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g4_b2": {
+    "accepted_case_id": "grid_g4_b2_budget1",
+    "attempt_ids": [
+      "grid_g4_b2",
+      "grid_g4_b2_budget1"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g4_b4": {
+    "accepted_case_id": "grid_g4_b4_budget1",
+    "attempt_ids": [
+      "grid_g4_b4",
+      "grid_g4_b4_budget1"
+    ],
+    "role_first": "adaptive_round00",
+    "unknown_or_rejected": false
+  },
+  "grid_g1_b1": {
+    "accepted_case_id": "grid_g1_b1",
+    "attempt_ids": [
+      "grid_g1_b1"
+    ],
+    "role_first": "adaptive_round01",
+    "unknown_or_rejected": false
+  },
+  "grid_g1_b3": {
+    "accepted_case_id": "grid_g1_b3",
+    "attempt_ids": [
+      "grid_g1_b3"
+    ],
+    "role_first": "adaptive_round01",
+    "unknown_or_rejected": false
+  },
+  "grid_g3_b1": {
+    "accepted_case_id": "grid_g3_b1_budget1",
+    "attempt_ids": [
+      "grid_g3_b1",
+      "grid_g3_b1_budget1"
+    ],
+    "role_first": "adaptive_round01",
+    "unknown_or_rejected": false
+  },
+  "grid_g3_b3": {
+    "accepted_case_id": "grid_g3_b3_budget1",
+    "attempt_ids": [
+      "grid_g3_b3",
+      "grid_g3_b3_budget1"
+    ],
+    "role_first": "adaptive_round01",
+    "unknown_or_rejected": false
+  },
+  "grid_g0_b1": {
+    "accepted_case_id": "grid_g0_b1",
+    "attempt_ids": [
+      "grid_g0_b1"
+    ],
+    "role_first": "adaptive_round02",
+    "unknown_or_rejected": false
+  },
+  "grid_g0_b3": {
+    "accepted_case_id": "grid_g0_b3",
+    "attempt_ids": [
+      "grid_g0_b3"
+    ],
+    "role_first": "adaptive_round02",
+    "unknown_or_rejected": false
+  },
+  "grid_g1_b2": {
+    "accepted_case_id": "grid_g1_b2",
+    "attempt_ids": [
+      "grid_g1_b2"
+    ],
+    "role_first": "adaptive_round02",
+    "unknown_or_rejected": false
+  },
+  "grid_g2_b1": {
+    "accepted_case_id": "grid_g2_b1",
+    "attempt_ids": [
+      "grid_g2_b1"
+    ],
+    "role_first": "adaptive_round02",
+    "unknown_or_rejected": false
+  },
+  "grid_g2_b3": {
+    "accepted_case_id": "grid_g2_b3_budget1",
+    "attempt_ids": [
+      "grid_g2_b3",
+      "grid_g2_b3_budget1"
+    ],
+    "role_first": "adaptive_round02",
+    "unknown_or_rejected": false
+  },
+  "grid_g3_b0": {
+    "accepted_case_id": "grid_g3_b0",
+    "attempt_ids": [
+      "grid_g3_b0"
+    ],
+    "role_first": "reference_only",
+    "unknown_or_rejected": false
+  },
+  "grid_g3_b2": {
+    "accepted_case_id": "grid_g3_b2_budget1",
+    "attempt_ids": [
+      "grid_g3_b2",
+      "grid_g3_b2_budget1"
+    ],
+    "role_first": "reference_only",
+    "unknown_or_rejected": false
+  },
+  "grid_g3_b4": {
+    "accepted_case_id": "grid_g3_b4_budget1",
+    "attempt_ids": [
+      "grid_g3_b4",
+      "grid_g3_b4_budget1"
+    ],
+    "role_first": "reference_only",
+    "unknown_or_rejected": false
+  },
+  "grid_g4_b1": {
+    "accepted_case_id": "grid_g4_b1_budget1",
+    "attempt_ids": [
+      "grid_g4_b1",
+      "grid_g4_b1_budget1"
+    ],
+    "role_first": "reference_only",
+    "unknown_or_rejected": false
+  },
+  "grid_g4_b3": {
+    "accepted_case_id": "grid_g4_b3_budget1",
+    "attempt_ids": [
+      "grid_g4_b3",
+      "grid_g4_b3_budget1"
+    ],
+    "role_first": "reference_only",
+    "unknown_or_rejected": false
+  }
+}

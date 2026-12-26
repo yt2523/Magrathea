@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "id": "grid_g3_b0",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.2975740544199272,
+      "gas_budget_error": -8.85055917443367e-14,
+      "budget_within_1e-5": true,
+      "execute_and_check_wall_seconds": 134.25382208824158
+    },
+    {
+      "id": "grid_g3_b2",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.30601763729616,
+      "gas_budget_error": 2.6254559796066133e-05,
+      "budget_within_1e-5": false,
+      "execute_and_check_wall_seconds": 117.71500849723816
+    },
+    {
+      "id": "grid_g3_b4",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.314499127212143,
+      "gas_budget_error": 5.5254696294902185e-05,
+      "budget_within_1e-5": false,
+      "execute_and_check_wall_seconds": 120.59748482704163
+    },
+    {
+      "id": "grid_g4_b1",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.308895383775595,
+      "gas_budget_error": 1.9058366178281022e-05,
+      "budget_within_1e-5": false,
+      "execute_and_check_wall_seconds": 111.28915667533875
+    },
+    {
+      "id": "grid_g4_b3",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.317429304907045,
+      "gas_budget_error": 5.935634662627195e-05,
+      "budget_within_1e-5": false,
+      "execute_and_check_wall_seconds": 117.21257376670837
+    }
+  ],
+  "actual_wall_seconds": 355.53431034088135,
+  "new_native_starts": 5,
+  "adaptive_already_frozen": true
+}

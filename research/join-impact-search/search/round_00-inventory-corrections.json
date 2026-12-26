@@ -1,0 +1,42 @@
+[
+  {
+    "original_id": "grid_g0_b4",
+    "corrected_id": "grid_g0_b4_budget1",
+    "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g0_b4_budget1.json",
+    "config_sha256": "6009585255079022edca5e6b4a9bed8dbf67347e0a37cdb921e33531212e1ae4",
+    "measured_gas_error": -1.1753737323951874e-05,
+    "delta_Z": -1.67694925438035e-05
+  },
+  {
+    "original_id": "grid_g2_b2",
+    "corrected_id": "grid_g2_b2_budget1",
+    "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g2_b2_budget1.json",
+    "config_sha256": "6b22f639293e471ca5199a949e72383063faf9288cacca3140b8945efc3a5c65",
+    "measured_gas_error": 1.373284871710942e-05,
+    "delta_Z": 1.9593164099171663e-05
+  },
+  {
+    "original_id": "grid_g2_b4",
+    "corrected_id": "grid_g2_b4_budget1",
+    "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g2_b4_budget1.json",
+    "config_sha256": "30e7d748ec9d743a9f01d4f5a2d609ae83e579bf4e57dddef49fe488d81fa243",
+    "measured_gas_error": 3.0082176738651344e-05,
+    "delta_Z": 4.291935616871357e-05
+  },
+  {
+    "original_id": "grid_g4_b2",
+    "corrected_id": "grid_g4_b2_budget1",
+    "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b2_budget1.json",
+    "config_sha256": "653faa361f90bc9eec025ff7a1ea6e45a696b601d071a3a6dfc77b6d95b17a6e",
+    "measured_gas_error": 3.88464476440073e-05,
+    "delta_Z": 5.542366620631658e-05
+  },
+  {
+    "original_id": "grid_g4_b4",
+    "corrected_id": "grid_g4_b4_budget1",
+    "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b4_budget1.json",
+    "config_sha256": "c9b33a267b92023abe7e67c36a8476897078b8df21b25f833c40bc39cc8d5572",
+    "measured_gas_error": 8.05641234091917e-05,
+    "delta_Z": 0.00011494381995889812
+  }
+]

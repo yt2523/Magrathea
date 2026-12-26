@@ -1,0 +1,16 @@
+{
+  "Fe": 0.2991,
+  "M": 8.04,
+  "Zin": 0.997171047938365,
+  "Zout": 0.9946698571647583,
+  "beta": 0.125,
+  "dlnP": 0.005,
+  "eta": 0.01,
+  "gradient_amplitude": 0.0025011907736066114,
+  "id": "validation_v0",
+  "join_GPa": 1.0,
+  "kind": "TEST_FIXED_JOIN_CONDITIONAL_SEARCH_NOT_FULL_PHYSICAL_CERTIFICATION",
+  "precision": "normal",
+  "seed_gas_fraction": 0.00225,
+  "target_gas_fraction": 0.00225
+}

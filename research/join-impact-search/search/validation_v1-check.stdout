@@ -1,0 +1,1 @@
+{"id": "validation_v1", "R_Earth": 2.288213923159267, "gas_budget_error": -4.919821351867092e-06, "budget_within_1e-5": true, "actual_volatile_base_GPa": 636.6135443790299, "numerical_acceptance": "PASS_WITH_MODEL_LIMITATIONS"}

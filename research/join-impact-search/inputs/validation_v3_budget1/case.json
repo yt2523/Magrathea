@@ -1,0 +1,23 @@
+{
+  "Fe": 0.2991,
+  "M": 8.04,
+  "Zin": 0.9937873822924284,
+  "Zout": 0.9719123822924284,
+  "beta": 0.875,
+  "dlnP": 0.005,
+  "eta": 0.01,
+  "gradient_amplitude": 0.021875000000000002,
+  "id": "validation_v3_budget1",
+  "inventory_correction": {
+    "actual_gas_fraction": 0.006808798652997241,
+    "delta_Z": 8.38902168600956e-05,
+    "generation": 1,
+    "parent_id": "validation_v3",
+    "target_gas_fraction": 0.00675
+  },
+  "join_GPa": 1.0,
+  "kind": "TEST_FIXED_JOIN_CONDITIONAL_SEARCH_NOT_FULL_PHYSICAL_CERTIFICATION",
+  "precision": "normal",
+  "seed_gas_fraction": 0.00675,
+  "target_gas_fraction": 0.00675
+}

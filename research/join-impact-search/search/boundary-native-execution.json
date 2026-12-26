@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "id": "boundary_g0_b2_j0p8",
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"boundary_g0_b2_j0p8\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"id\": \"boundary_g0_b2_j0p8\", \"R_Earth\": 2.279642551051323, \"gas_budget_error\": -7.312802996986166e-06, \"budget_within_1e-5\": true, \"actual_volatile_base_GPa\": 638.620070715034, \"numerical_acceptance\": \"PASS_WITH_MODEL_LIMITATIONS\"}\r\n",
+          "stderr": ""
+        }
+      ],
+      "actual_wall_seconds": 131.39271903038025
+    },
+    {
+      "id": "boundary_g0_b2_j1p25",
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"boundary_g0_b2_j1p25\"}\r\n",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"id\": \"boundary_g0_b2_j1p25\", \"R_Earth\": 2.280678814775471, \"gas_budget_error\": -6.218618484946526e-06, \"budget_within_1e-5\": true, \"actual_volatile_base_GPa\": 637.7769749648106, \"numerical_acceptance\": \"PASS_WITH_MODEL_LIMITATIONS\"}\r\n",
+          "stderr": ""
+        }
+      ],
+      "actual_wall_seconds": 135.07917714118958
+    }
+  ],
+  "actual_wall_seconds": 135.08733129501343,
+  "new_native_starts": 2,
+  "not_in_benchmark_selection_or_score": true
+}

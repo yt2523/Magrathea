@@ -1,0 +1,11 @@
+{
+  "all_new_native_attempts": 54,
+  "conditional_grid_fresh_nodes": 23,
+  "validation_nodes": 4,
+  "validation_attempts": 6,
+  "boundary_join_attempts": 2,
+  "stage1_attempts": 11,
+  "rejected_controller_exported": false,
+  "provider_responses_exported": false,
+  "files_copied_without_replacing_existing_different_bytes": true
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "original_id": "grid_g3_b1",
+    "corrected_id": "grid_g3_b1_budget1",
+    "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b1_budget1.json",
+    "measured_gas_error": 1.2778690847087618e-05,
+    "delta_Z": 1.8231831712209468e-05
+  },
+  {
+    "original_id": "grid_g3_b3",
+    "corrected_id": "grid_g3_b3_budget1",
+    "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b3_budget1.json",
+    "measured_gas_error": 4.042000936098182e-05,
+    "delta_Z": 5.766872501210132e-05
+  }
+]

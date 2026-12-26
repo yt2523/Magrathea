@@ -1,0 +1,26 @@
+[
+  {
+    "original_id": "grid_g3_b2",
+    "id": "grid_g3_b2_budget1",
+    "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b2_budget1.json",
+    "original_error": 2.6254559796066133e-05
+  },
+  {
+    "original_id": "grid_g3_b4",
+    "id": "grid_g3_b4_budget1",
+    "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b4_budget1.json",
+    "original_error": 5.5254696294902185e-05
+  },
+  {
+    "original_id": "grid_g4_b1",
+    "id": "grid_g4_b1_budget1",
+    "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b1_budget1.json",
+    "original_error": 1.9058366178281022e-05
+  },
+  {
+    "original_id": "grid_g4_b3",
+    "id": "grid_g4_b3_budget1",
+    "config": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b3_budget1.json",
+    "original_error": 5.935634662627195e-05
+  }
+]

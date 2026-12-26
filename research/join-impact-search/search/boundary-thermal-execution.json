@@ -1,0 +1,18 @@
+{
+  "results": [
+    {
+      "id": "boundary_g0_b2_j0p8",
+      "exit": 0,
+      "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"boundary_g0_b2_j0p8\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "id": "boundary_g0_b2_j1p25",
+      "exit": 0,
+      "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"boundary_g0_b2_j1p25\"}\r\n",
+      "stderr": ""
+    }
+  ],
+  "actual_wall_seconds": 5.727304458618164,
+  "new_native_calls": 0
+}

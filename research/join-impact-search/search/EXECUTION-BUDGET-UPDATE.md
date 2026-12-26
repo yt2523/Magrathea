@@ -1,0 +1,3 @@
+# Evidence-driven local attempt plan update
+
+2026-12-26, before remaining grid/reference/validation runs. Original50 was planning allowance, not user'stask/project cap. Actual first9coarse and4centers required7additional inventorynormalization solves; these are counted in BOTH comparable arms, not hidden. Forecast full23freshgridnodes+~12normalization plus11Stage1+4holdouts/~2corrections andpotential2nearboundaryjoinchecks is ~54total. Update local execution allowance to60true native attempts, same fixed25+4domain, noRCE/largegrid/EOSchanges. Frozenoriginalprotocol/manifest remainunchanged forprovenance; thisdocument explicitly recordscost-only increase. If actualbudgetnormalizationfails after2tries, keepUNKNOWNandreason ratherthanrelax1e-5. DeepSeek remains100/day.

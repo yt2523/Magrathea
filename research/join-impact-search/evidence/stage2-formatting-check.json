@@ -1,0 +1,10 @@
+{
+  "formatting_only": true,
+  "removed_trailing_spaces_lines": 3,
+  "python_AST_identical": true,
+  "before_sha256": "0cadbdec457fa48242804a6f85b68c24972f013326b0aea0c9dbeda16bf4eb86",
+  "after_sha256": "7941ec5d57617a93c851820ee3d63afd56996234dc1b81ad85f9b2138398e4ff",
+  "scientific_data_and_rendered_figures_unchanged": true,
+  "builder": "DeepSeek",
+  "mechanical_packaging_formatting": "Codex"
+}

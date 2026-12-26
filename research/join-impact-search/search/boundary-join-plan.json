@@ -1,0 +1,17 @@
+{
+  "reason": "Adaptive-observed grid_g0_b2 R=2.280810535 is only .000810535 above lower comparison bound, less than Stage1 max local join shift .001180188. Test both previous connection alternatives here instead of extrapolating local amplitude. No feedback to frozen benchmark; same Z endpoints, actual budgets independently checked; not a global EOS error bound.",
+  "cases": [
+    {
+      "id": "boundary_g0_b2_j0p8",
+      "parent_id": "grid_g0_b2",
+      "join_GPa": 0.8
+    },
+    {
+      "id": "boundary_g0_b2_j1p25",
+      "parent_id": "grid_g0_b2",
+      "join_GPa": 1.25
+    }
+  ],
+  "benchmark_adaptive_already_frozen": true,
+  "max_extra_native_attempts": 2
+}

@@ -1,0 +1,173 @@
+{
+  "state_before": {
+    "nodes": [
+      {
+        "id": "grid_g0_b0",
+        "i": 0,
+        "j": 0
+      },
+      {
+        "id": "grid_g0_b1",
+        "i": 0,
+        "j": 1
+      },
+      {
+        "id": "grid_g0_b2",
+        "i": 0,
+        "j": 2
+      },
+      {
+        "id": "grid_g0_b3",
+        "i": 0,
+        "j": 3
+      },
+      {
+        "id": "grid_g0_b4",
+        "i": 0,
+        "j": 4
+      },
+      {
+        "id": "grid_g1_b0",
+        "i": 1,
+        "j": 0
+      },
+      {
+        "id": "grid_g1_b1",
+        "i": 1,
+        "j": 1
+      },
+      {
+        "id": "grid_g1_b2",
+        "i": 1,
+        "j": 2
+      },
+      {
+        "id": "grid_g1_b3",
+        "i": 1,
+        "j": 3
+      },
+      {
+        "id": "grid_g1_b4",
+        "i": 1,
+        "j": 4
+      },
+      {
+        "id": "grid_g2_b0",
+        "i": 2,
+        "j": 0
+      },
+      {
+        "id": "grid_g2_b1",
+        "i": 2,
+        "j": 1
+      },
+      {
+        "id": "grid_g2_b2",
+        "i": 2,
+        "j": 2
+      },
+      {
+        "id": "grid_g2_b3",
+        "i": 2,
+        "j": 3
+      },
+      {
+        "id": "grid_g2_b4",
+        "i": 2,
+        "j": 4
+      },
+      {
+        "id": "grid_g3_b0",
+        "i": 3,
+        "j": 0
+      },
+      {
+        "id": "grid_g3_b1",
+        "i": 3,
+        "j": 1
+      },
+      {
+        "id": "grid_g3_b2",
+        "i": 3,
+        "j": 2
+      },
+      {
+        "id": "grid_g3_b3",
+        "i": 3,
+        "j": 3
+      },
+      {
+        "id": "grid_g3_b4",
+        "i": 3,
+        "j": 4
+      },
+      {
+        "id": "grid_g4_b0",
+        "i": 4,
+        "j": 0
+      },
+      {
+        "id": "grid_g4_b1",
+        "i": 4,
+        "j": 1
+      },
+      {
+        "id": "grid_g4_b2",
+        "i": 4,
+        "j": 2
+      },
+      {
+        "id": "grid_g4_b3",
+        "i": 4,
+        "j": 3
+      },
+      {
+        "id": "grid_g4_b4",
+        "i": 4,
+        "j": 4
+      }
+    ],
+    "observations": {
+      "grid_g1_b0": {
+        "status": "NUMERICAL_OK",
+        "R": 2.283461112380699,
+        "origin": "COMMON_WARMSTART",
+        "actual_gas_fraction": 0.002999999999904655,
+        "physical_equilibrium_certified": false
+      },
+      "grid_g1_b4": {
+        "status": "NUMERICAL_OK",
+        "R": 2.3001067588247865,
+        "origin": "COMMON_WARMSTART",
+        "actual_gas_fraction": 0.0030050551301172585,
+        "physical_equilibrium_certified": false
+      }
+    },
+    "radius_interval": [
+      2.28,
+      2.49
+    ],
+    "radius_resolution": 0.001
+  },
+  "decision": {
+    "stage": "COARSE_SEED",
+    "next": [
+      "grid_g0_b0",
+      "grid_g0_b2",
+      "grid_g0_b4",
+      "grid_g2_b0",
+      "grid_g2_b2",
+      "grid_g2_b4",
+      "grid_g4_b0",
+      "grid_g4_b2",
+      "grid_g4_b4"
+    ],
+    "physical_equilibrium_certified": false,
+    "continuous_region_certified": false,
+    "observed_unknown_count": 0
+  },
+  "manifest_sha256": "580cb8c51b9903527be1bcf36c4f1e0b7ee2c6415711ca90e5af878c8fc7cea1",
+  "selector_sha256": "b9b92a7e6136e7256aeee3cce2bd61b223f6d546527e3c42e6831d25bb7f3350",
+  "pre_rejected_count": 0,
+  "physical_equilibrium_certified": false
+}

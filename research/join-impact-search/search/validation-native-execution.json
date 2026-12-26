@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "id": "validation_v0",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.2815917828123937,
+      "gas_budget_error": -1.183500761302303e-06,
+      "budget_within_1e-5": true,
+      "actual_wall_seconds": 127.73030281066895
+    },
+    {
+      "id": "validation_v1",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.288213923159267,
+      "gas_budget_error": -4.919821351867092e-06,
+      "budget_within_1e-5": true,
+      "actual_wall_seconds": 128.12037825584412
+    },
+    {
+      "id": "validation_v2",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.3003457577256414,
+      "gas_budget_error": 1.4733686970286493e-05,
+      "budget_within_1e-5": false,
+      "actual_wall_seconds": 126.8886308670044
+    },
+    {
+      "id": "validation_v3",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.3159708361134452,
+      "gas_budget_error": 5.879865299724101e-05,
+      "budget_within_1e-5": false,
+      "actual_wall_seconds": 118.72002649307251
+    }
+  ],
+  "actual_wall_seconds": 254.62599277496338,
+  "new_native_starts": 4,
+  "both_predictions_frozen_before_native": true
+}

@@ -1,0 +1,16 @@
+{
+  "Fe": 0.2991,
+  "M": 8.04,
+  "Zin": 0.9988764445712656,
+  "Zout": 0.9922066025083146,
+  "beta": 0.5,
+  "dlnP": 0.005,
+  "eta": 0.01,
+  "gradient_amplitude": 0.006669842062950965,
+  "id": "boundary_g0_b2_j1p25",
+  "join_GPa": 1.25,
+  "kind": "TEST_NEAR_OBSERVATION_BOUNDARY_JOIN_SENSITIVITY_NOT_BENCHMARK_SELECTION",
+  "precision": "normal",
+  "seed_gas_fraction": 0.0015,
+  "target_gas_fraction": 0.0015
+}

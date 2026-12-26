@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "grid_g0_b0",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 9.46072793006897
+    },
+    {
+      "id": "grid_g0_b1",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 10.560027360916138
+    },
+    {
+      "id": "grid_g0_b2",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.072760105133057
+    },
+    {
+      "id": "grid_g0_b3",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.0661022663116455
+    },
+    {
+      "id": "grid_g0_b4",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.075271129608154
+    },
+    {
+      "id": "grid_g1_b0",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 3.967613697052002
+    },
+    {
+      "id": "grid_g1_b1",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.200171947479248
+    },
+    {
+      "id": "grid_g1_b2",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.19465708732605
+    },
+    {
+      "id": "grid_g1_b3",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.080183982849121
+    },
+    {
+      "id": "grid_g1_b4",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.074786424636841
+    },
+    {
+      "id": "grid_g2_b0",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 3.9747724533081055
+    },
+    {
+      "id": "grid_g2_b1",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.071750640869141
+    },
+    {
+      "id": "grid_g2_b2",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.067073106765747
+    },
+    {
+      "id": "grid_g2_b3",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.165584087371826
+    },
+    {
+      "id": "grid_g2_b4",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.067309617996216
+    },
+    {
+      "id": "grid_g3_b0",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 3.968249559402466
+    },
+    {
+      "id": "grid_g3_b1",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.179835319519043
+    },
+    {
+      "id": "grid_g3_b2",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.068648338317871
+    },
+    {
+      "id": "grid_g3_b3",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.079215049743652
+    },
+    {
+      "id": "grid_g3_b4",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.073426246643066
+    },
+    {
+      "id": "grid_g4_b0",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 3.976774215698242
+    },
+    {
+      "id": "grid_g4_b1",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.177422761917114
+    },
+    {
+      "id": "grid_g4_b2",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.068665504455566
+    },
+    {
+      "id": "grid_g4_b3",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.065837860107422
+    },
+    {
+      "id": "grid_g4_b4",
+      "status": "PREPARED",
+      "thermal_wall_seconds": 5.172521352767944
+    }
+  ],
+  "actual_wall_seconds": 68.85840606689453,
+  "new_native_calls": 0,
+  "not_reference_or_adaptive_radius_data": true
+}

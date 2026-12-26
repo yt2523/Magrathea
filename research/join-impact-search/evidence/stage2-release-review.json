@@ -1,0 +1,8 @@
+{
+  "reviewer": "/root/audit_questions",
+  "verdict": "PASS_RELEASE",
+  "blocking": [],
+  "basis": "Reviewer confirmed README/manual parameter interfaces; rendered Target gas axis and reference guide; 7 artifact SHA bindings; 59 inputs and search matched private; 54 raw archives; selector replay DONE with certifications false.",
+  "post_review_formatting_ast_identical": true,
+  "scope": "No solver/build/physical rerun or Zotero writes"
+}

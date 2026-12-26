@@ -1,0 +1,288 @@
+{
+  "nodes": [
+    {
+      "id": "grid_g0_b0",
+      "i": 0,
+      "j": 0,
+      "gas": 0.0015,
+      "beta": 0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g0_b0.json",
+      "config_sha256": "81f5610330edc39578d32f45b00ef006ac0d77e3fdf6204dbb426f28959afb97"
+    },
+    {
+      "id": "grid_g0_b1",
+      "i": 0,
+      "j": 1,
+      "gas": 0.0015,
+      "beta": 0.25,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g0_b1.json",
+      "config_sha256": "5ce266b0cac203b0fe2509b306ed1a6ad1a95d3c9a9d38b0077151ad7506a278"
+    },
+    {
+      "id": "grid_g0_b2",
+      "i": 0,
+      "j": 2,
+      "gas": 0.0015,
+      "beta": 0.5,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g0_b2.json",
+      "config_sha256": "75aee843c2b1b4e5c7c8d97f83bfa3c5d021a6690a068f388f7e9d42a880559f"
+    },
+    {
+      "id": "grid_g0_b3",
+      "i": 0,
+      "j": 3,
+      "gas": 0.0015,
+      "beta": 0.75,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g0_b3.json",
+      "config_sha256": "b3cdd845e372d998326a2459103d9092905552026de445962a09fe3d32ef9c7a"
+    },
+    {
+      "id": "grid_g0_b4",
+      "i": 0,
+      "j": 4,
+      "gas": 0.0015,
+      "beta": 1.0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g0_b4.json",
+      "config_sha256": "d06fbba83668085d61bfc00fcc9bab9ddebcb16418a0e4803ecdd5c1ba591d0b"
+    },
+    {
+      "id": "grid_g1_b0",
+      "i": 1,
+      "j": 0,
+      "gas": 0.003,
+      "beta": 0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g1_b0.json",
+      "config_sha256": "bb6cc7c8aee809b434f8be674dd0bc0b00004eb784f781c9dbd10592f03c5feb"
+    },
+    {
+      "id": "grid_g1_b1",
+      "i": 1,
+      "j": 1,
+      "gas": 0.003,
+      "beta": 0.25,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g1_b1.json",
+      "config_sha256": "9d8a9aea5532c7fd2f74e9eb012988dcd6ef93de1f25d05e2baf0c6ab7b4e81c"
+    },
+    {
+      "id": "grid_g1_b2",
+      "i": 1,
+      "j": 2,
+      "gas": 0.003,
+      "beta": 0.5,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g1_b2.json",
+      "config_sha256": "c3f68247735cb111aaaa511acec9162c6a5bcf1fc2a64865c7f4c3a0c4c888ee"
+    },
+    {
+      "id": "grid_g1_b3",
+      "i": 1,
+      "j": 3,
+      "gas": 0.003,
+      "beta": 0.75,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g1_b3.json",
+      "config_sha256": "c0b64f638252aa5306075c0b1be075a7a9016702c49b8d36c80024fda876e0be"
+    },
+    {
+      "id": "grid_g1_b4",
+      "i": 1,
+      "j": 4,
+      "gas": 0.003,
+      "beta": 1.0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g1_b4.json",
+      "config_sha256": "a4ba0b08c0b24c98863232277c960b49ab221deb54f1b9bd06974998bdc3dbb6"
+    },
+    {
+      "id": "grid_g2_b0",
+      "i": 2,
+      "j": 0,
+      "gas": 0.0045,
+      "beta": 0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g2_b0.json",
+      "config_sha256": "f2a44070316e783d9e36542be9221d72ff00ae5a7fb4636e9cb4f5f84b66300f"
+    },
+    {
+      "id": "grid_g2_b1",
+      "i": 2,
+      "j": 1,
+      "gas": 0.0045,
+      "beta": 0.25,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g2_b1.json",
+      "config_sha256": "86881552f576ec1d47d4c8c93a4d477788043235304b2670f3575c6e6c55808b"
+    },
+    {
+      "id": "grid_g2_b2",
+      "i": 2,
+      "j": 2,
+      "gas": 0.0045,
+      "beta": 0.5,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g2_b2.json",
+      "config_sha256": "a3740ff60ede1623820cc9571f24a1f404b5446071dc9e60689d5e0e7e79feb8"
+    },
+    {
+      "id": "grid_g2_b3",
+      "i": 2,
+      "j": 3,
+      "gas": 0.0045,
+      "beta": 0.75,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g2_b3.json",
+      "config_sha256": "3080c5385b4daa6faf5731fac22e7fda57ed6eddd6f7e16e5dd26b1581f00299"
+    },
+    {
+      "id": "grid_g2_b4",
+      "i": 2,
+      "j": 4,
+      "gas": 0.0045,
+      "beta": 1.0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g2_b4.json",
+      "config_sha256": "d87bf76d74205fc013024079387b7a26a3e18805187f315c3cfdc6751da7f7d6"
+    },
+    {
+      "id": "grid_g3_b0",
+      "i": 3,
+      "j": 0,
+      "gas": 0.006,
+      "beta": 0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b0.json",
+      "config_sha256": "d8ab817a3d18b4348782830bf524cbaaa8db11d9cae4186670315cdad7818ef2"
+    },
+    {
+      "id": "grid_g3_b1",
+      "i": 3,
+      "j": 1,
+      "gas": 0.006,
+      "beta": 0.25,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b1.json",
+      "config_sha256": "9d1818998c14bb13ff8a40cf64fa0d48ebe253bd284f909f8cb510a940412533"
+    },
+    {
+      "id": "grid_g3_b2",
+      "i": 3,
+      "j": 2,
+      "gas": 0.006,
+      "beta": 0.5,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b2.json",
+      "config_sha256": "8bfb8c470b358039e53c125d63e6cbbde77b345d1bfad8ed35e573bc88ac9c5f"
+    },
+    {
+      "id": "grid_g3_b3",
+      "i": 3,
+      "j": 3,
+      "gas": 0.006,
+      "beta": 0.75,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b3.json",
+      "config_sha256": "d74e38b21797a89b79a6d9f1c1d03317c8d56c75cc83e333ad6ae4df46b92722"
+    },
+    {
+      "id": "grid_g3_b4",
+      "i": 3,
+      "j": 4,
+      "gas": 0.006,
+      "beta": 1.0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g3_b4.json",
+      "config_sha256": "9774d95a3c329785a0569935aeb1087b8af84f34f66b934794592fbe38df9162"
+    },
+    {
+      "id": "grid_g4_b0",
+      "i": 4,
+      "j": 0,
+      "gas": 0.0075,
+      "beta": 0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b0.json",
+      "config_sha256": "bd77041059c277332d836f74a2c68336d39a5d37e62f0994231c3be24cbee23c"
+    },
+    {
+      "id": "grid_g4_b1",
+      "i": 4,
+      "j": 1,
+      "gas": 0.0075,
+      "beta": 0.25,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b1.json",
+      "config_sha256": "af03c5b69ae48fbd8ca2e31346f880b2aab320bdf435f56b1831fbb290e27b66"
+    },
+    {
+      "id": "grid_g4_b2",
+      "i": 4,
+      "j": 2,
+      "gas": 0.0075,
+      "beta": 0.5,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b2.json",
+      "config_sha256": "8e69ce9137af125aa1ce6ad742609dcc57cbefc5ca796cd0c8cb8ad03f460e9e"
+    },
+    {
+      "id": "grid_g4_b3",
+      "i": 4,
+      "j": 3,
+      "gas": 0.0075,
+      "beta": 0.75,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b3.json",
+      "config_sha256": "6900cc0ed00093d1d7b842033c2ac1c25c3f2eb8d8e1af6d95be65d3625867a7"
+    },
+    {
+      "id": "grid_g4_b4",
+      "i": 4,
+      "j": 4,
+      "gas": 0.0075,
+      "beta": 1.0,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\grid_g4_b4.json",
+      "config_sha256": "25eb6cc0f0810d4e456197b187685fdf19660b11bda37340158ddc92b5fdc820"
+    }
+  ],
+  "validation": [
+    {
+      "id": "validation_v0",
+      "gas": 0.00225,
+      "beta": 0.125,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v0.json",
+      "config_sha256": "35ef4d194f3223475f12a74bb8779e74cf47e611df587cbcf15a1b8035efcc33"
+    },
+    {
+      "id": "validation_v1",
+      "gas": 0.00225,
+      "beta": 0.625,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v1.json",
+      "config_sha256": "2ab2c47fd2b7ef5c014e893fef85ebfc683c09fb71432ade68a462883a0b8c41"
+    },
+    {
+      "id": "validation_v2",
+      "gas": 0.00525,
+      "beta": 0.375,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v2.json",
+      "config_sha256": "098e49d2f061b74cb4c6858929c91991e752f433ec0f9b30e2141450dbcc15c5"
+    },
+    {
+      "id": "validation_v3",
+      "gas": 0.00675,
+      "beta": 0.875,
+      "config_file": "D:\\Codex\\downloads\\toi732c-join-impact-search-20261226\\configs\\validation_v3.json",
+      "config_sha256": "03ec039897aa760b6cab5dcedfaabed7cbb4f1e68e54a9fbeebbfba59bb80a95"
+    }
+  ],
+  "warmstarts": {
+    "grid_g1_b0": {
+      "status": "NUMERICAL_OK",
+      "R": 2.283461112380699,
+      "actual_gas_fraction": 0.002999999999904655,
+      "archive_case": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\results\\A-primary",
+      "raw_csv_sha256": "7d5bd2768e9321786a36d163864f8e2a992994c26103e77c3aa8d4bc938d5cb8",
+      "expected_thermal_sha256": "f8014dfee4b22e6505c656433aa4a570558fe9a410698ef89d7430d2fa3d6e6a",
+      "shared_historical_warmstart": true
+    },
+    "grid_g1_b4": {
+      "status": "NUMERICAL_OK",
+      "R": 2.3001067588247865,
+      "actual_gas_fraction": 0.0030050551301172585,
+      "archive_case": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\results\\gradient-amp025-cap32",
+      "raw_csv_sha256": "18c4fbefb30807b2be02993a194580036d8ddb3383b4c6e547f02cdc3ee459cd",
+      "expected_thermal_sha256": "2470f7408bf6b1a2927a947cc4b72659b2cf68b717247b8fa219b518c50b4c08",
+      "shared_historical_warmstart": true
+    }
+  },
+  "radius_interval": [
+    2.28,
+    2.49
+  ],
+  "radius_resolution": 0.001,
+  "max_native_attempts_this_task": 50,
+  "stage1_new_native_attempts": 11,
+  "protocol_sha256": "fbba6307977ca71151ea6a428e94232fb310d57627a3f32f797d2ec6a1efc919",
+  "physical_equilibrium_certified": false
+}

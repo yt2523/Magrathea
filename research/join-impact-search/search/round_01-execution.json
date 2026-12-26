@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "id": "grid_g1_b1",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.2876101708802303,
+      "gas_budget_error": 3.2294468789743555e-07,
+      "budget_within_1e_5": true,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 119.99564981460571
+    },
+    {
+      "id": "grid_g1_b3",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.29593415655461,
+      "gas_budget_error": 2.8690078231231875e-06,
+      "budget_within_1e_5": true,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 120.40715551376343
+    },
+    {
+      "id": "grid_g3_b1",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.3017913065927162,
+      "gas_budget_error": 1.2778690847087618e-05,
+      "budget_within_1e_5": false,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 132.3432056903839
+    },
+    {
+      "id": "grid_g3_b3",
+      "native_driver_exit": 0,
+      "acceptance_exit": 0,
+      "R_Earth": 2.310254317397702,
+      "gas_budget_error": 4.042000936098182e-05,
+      "budget_within_1e_5": false,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 128.5117950439453
+    }
+  ],
+  "actual_wall_seconds": 252.3400535583496,
+  "role": "ADAPTIVE_GLOBAL_CENTERS",
+  "new_native_starts": 4
+}

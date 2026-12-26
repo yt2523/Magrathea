@@ -1,0 +1,106 @@
+{
+  "results": [
+    {
+      "id": "grid_g0_b0",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g0_b0\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.2764189307591165,
+      "gas_budget_error": -8.164215831163446e-14,
+      "budget_within_1e_5": true,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 142.74558424949646
+    },
+    {
+      "id": "grid_g0_b2",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g0_b2\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.2808105350180425,
+      "gas_budget_error": -6.223415297865837e-06,
+      "budget_within_1e_5": true,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 125.65874528884888
+    },
+    {
+      "id": "grid_g0_b4",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g0_b4\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.285212352789394,
+      "gas_budget_error": -1.1753737323951874e-05,
+      "budget_within_1e_5": false,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 111.18910384178162
+    },
+    {
+      "id": "grid_g2_b0",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g2_b0\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.290512525226736,
+      "gas_budget_error": -8.231436365857547e-14,
+      "budget_within_1e_5": true,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 132.46514868736267
+    },
+    {
+      "id": "grid_g2_b2",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g2_b2\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.2988875645102405,
+      "gas_budget_error": 1.373284871710942e-05,
+      "budget_within_1e_5": false,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 133.80817937850952
+    },
+    {
+      "id": "grid_g2_b4",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g2_b4\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.3072978286504062,
+      "gas_budget_error": 3.0082176738651344e-05,
+      "budget_within_1e_5": false,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 126.30091190338135
+    },
+    {
+      "id": "grid_g4_b0",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g4_b0\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.304642689054654,
+      "gas_budget_error": -7.470152968425126e-14,
+      "budget_within_1e_5": true,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 130.98347544670105
+    },
+    {
+      "id": "grid_g4_b2",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g4_b2\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.3131571646857965,
+      "gas_budget_error": 3.88464476440073e-05,
+      "budget_within_1e_5": false,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 109.96439218521118
+    },
+    {
+      "id": "grid_g4_b4",
+      "native_driver_exit": 0,
+      "driver_stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"grid_g4_b4\"}",
+      "acceptance_exit": 0,
+      "R_Earth": 2.321709019857806,
+      "gas_budget_error": 8.05641234091917e-05,
+      "budget_within_1e_5": false,
+      "binary_status": "UNRESOLVED",
+      "execute_and_check_wall_seconds": 103.61642050743103
+    }
+  ],
+  "actual_wall_seconds": 605.2577409744263,
+  "role": "ADAPTIVE_FIRST_FRESH_SOLVES",
+  "new_native_starts": 9
+}
