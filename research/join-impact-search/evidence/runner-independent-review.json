@@ -1,0 +1,47 @@
+{
+  "verdict": "FAILED_PENDING_NARROW_FIXES",
+  "scope": "Read-only prepare/run interface and scientificcompatibility audit; no thermal/native execution.",
+  "source_sha256": "a5736263be37bd7e106ccbac5ef10a1f8587e008dcf61e991a70cebf6920aa6e",
+  "new_thermal_calls": 0,
+  "new_native_calls": 0,
+  "blocking_findings": [
+    {
+      "id": "SMOOTH_LAW_MISMATCH",
+      "function": "analytic_Z",
+      "actual": "0.5-0.5*cos(pi*x)",
+      "required_existing_thermal_native": "3*x*x-2*x*x*x",
+      "nonendpoint_test": {
+        "x": 0.25,
+        "actual_Z": 0.993616358455686,
+        "expected_Z": 0.9936457686274658,
+        "absolute_difference": 2.9410171779820082e-05
+      },
+      "impact": "Real mild/strong thermalCSV correctly follows originalcubic; runner rejects it against wrongcosine oracle. Mustfixformula,notloosen1e-8tolerance."
+    },
+    {
+      "id": "RUN_PREPARED_PATH_GUARD_MISSING",
+      "function": "run_native",
+      "impact": "prepare checksresolvedprepared path; run onlyguardsresults path,readsreceipt/profile/curve/configthroughuncheckedprepared path. Changedprepared symlinkcanreferoutsideROOT; enforcecontainedresolvedprepared dirandinputs before reads/launch."
+    }
+  ],
+  "verified": [
+    "PreparethermalCLI uses correctPa forjoin/end/Plo/Phi, outputWSLpath,shape/Z/eta/stepordering; nativeprecisionnormal/tight andmetaOUT.csv.meta.csvpaths correct.",
+    "Deepthermal7columncurve preserved,real11columnthermooutputrequired/headerchecked andhashed,not overwrittenwithplaceholder.",
+    "TstartfromrequestedouterTPusingT-lnP; analyticqueryfiniteguard rejectsNaN.",
+    "Caseexclusive mkdir/outputchecks refuseexistingdirectories; rootmustsameDmodule andprepareresultscanonicalcontainmentapplied.",
+    "runchecksprofile/curve/config/nativehashbindings beforecreatingresults; timeout/stdoutstderr/failureUNKNOWN retained.",
+    "SuccessstatusNEEDS_INDEPENDENT_CHECKdoesnotclaimnumerical/physicalacceptance."
+  ],
+  "additional_limits": [
+    "PrepareonlychecksfirstthermalP/Z/finitephysicsfields,notexplicitlastP==Pend/Tfirst==commandanchor norfullthermodiagnosticrowalignment; fixedtrustedthermalbinaryreducesriskbutcontracttests shouldinclude truncated/wronganchoroutputs.",
+    "runverifiescurve/profile/config/nativebutnotthermodiagnostic hash; diagnostic provenance shouldbecheckedbeforeanalysis.",
+    "MissingmetastillproducesNEEDS_INDEPENDENT_CHECK; independentchecker mustrejectmissingrequiredmetadata andnotinterpretCLIexit0asacceptance.",
+    "WSL timeoutandpostexecutionbinarieshash do not independentlyestablishbyteidentityduringlaunch; one-writerfrozenbinaryassumptionneeded."
+  ],
+  "required_tests": [
+    "Cubic smoothatx.25/.75 andderivative/thermalCSVcompatibility",
+    "Runpreparedsymlinkescape rejection before subprocesslaunch",
+    "Existingmockcontracttestwithcorrectunits,nativeargv,diagnosticpreservation,inputmutation/overwrite refusal"
+  ],
+  "next_step": "DeepSeeknarrowrepairoftwoblockingitems,rerunindependentmocktests,thenfreshreviewbefore9thermalpreparationsor6nativecalls."
+}

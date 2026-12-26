@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "id": "uniform_gaslo",
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"uniform_gaslo\"}"
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"uniform_gaslo\"}"
+        }
+      ]
+    },
+    {
+      "id": "uniform_gashi",
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"uniform_gashi\"}"
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"uniform_gashi\"}"
+        }
+      ]
+    },
+    {
+      "id": "strong_gaslo",
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"strong_gaslo\"}"
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"strong_gaslo\"}"
+        }
+      ]
+    },
+    {
+      "id": "strong_gashi",
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"strong_gashi\"}"
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"strong_gashi\"}"
+        }
+      ]
+    },
+    {
+      "id": "strong_j1p25_fine",
+      "steps": [
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"PREPARED\", \"case_id\": \"strong_j1p25_fine\"}"
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"status\": \"NEEDS_INDEPENDENT_CHECK\", \"case_id\": \"strong_j1p25_fine\"}"
+        }
+      ]
+    }
+  ],
+  "wall_seconds": 640.7835037708282,
+  "new_native_starts_at_most": 5
+}

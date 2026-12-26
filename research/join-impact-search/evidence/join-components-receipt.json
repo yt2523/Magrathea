@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "wsl.exe",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/query_join",
+    "/mnt/d/Codex/downloads/subneptune-research-workflow/research/composition-thermal-path/expanded-fit/expanded-hhe-potential.txt",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/join-queries.csv"
+  ],
+  "exit": 0,
+  "source_sha256": "eb6db6d3c94d9c552a82cb182879e5fcf0b07dbf1d5df158299ca6060007e8f4",
+  "native_calls": 0
+}

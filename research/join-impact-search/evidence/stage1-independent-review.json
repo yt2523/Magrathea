@@ -1,0 +1,170 @@
+{
+  "reviewer": "Codex independent read-only reviewer; no production edits, no native/thermal reruns, no Zotero",
+  "verdict": "PASS_STAGE1_CONDITIONAL_SCIENTIFIC_USE_FOR_FIXED_JOIN_COARSE_BENCHMARK",
+  "blocking_findings": [],
+  "scope": "Join sensitivity around one representative bulk composition with uniform/mild/strong redistribution; local gas response and one selected strong thermal-table refinement. Not a full physical model or a global allowed-area certificate.",
+  "identity": {
+    "native_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+    "summary_sha256": "9d95df2970ebaf22b00f331134b86820bc973f4187986397c26e97607ab91df3",
+    "protocol_sha256": "fbba6307977ca71151ea6a428e94232fb310d57627a3f32f797d2ec6a1efc919",
+    "runner_sha256": "d6659423406ebbdeffc711bf2b95561e1208d0923e179d45b9f4d92efb961c6c",
+    "query_source_sha256": "eb6db6d3c94d9c552a82cb182879e5fcf0b07dbf1d5df158299ca6060007e8f4",
+    "new_success_count": 11,
+    "baseline_reuse_count": 3,
+    "new_native_reruns_by_reviewer": 0
+  },
+  "verified": {
+    "all_11_new_receipts": "exit0, no timeout; raw/meta/profile/thermal/true-thermo and normalized-config hashes match; all checks retain physical_equilibrium_certified=false",
+    "six_join_cases": "Earlier independent raw-profile review checked finite positive states, mass/radius ordering, species inventory, fit residuals and deep interpolation against bound curve. All numerical checks passed; original source/binary and failed runner reviews preserved.",
+    "baseline": "Three archived OUT.csv SHA match reuse records; reuse is not new work. 1GPa thermal replay records zero field differences, not a new native computation.",
+    "local_response": {
+      "uniform": {
+        "dR_d_global_gas_fraction_secant": 4.697652340106301,
+        "left_secant": 4.696659966927638,
+        "right_secant": 4.698644713284939,
+        "measured_actual_gas_fraction_range": [
+          0.0027499999999072698,
+          0.003249999999908336
+        ],
+        "not_posterior_or_global_linear_law": true
+      },
+      "strong": {
+        "dR_d_global_gas_fraction_secant": 4.715549009527896,
+        "left_secant": 4.712989895057813,
+        "right_secant": 4.718108044585817,
+        "measured_actual_gas_fraction_range": [
+          0.002750896362260545,
+          0.003259221785047277
+        ],
+        "not_posterior_or_global_linear_law": true
+      }
+    },
+    "arithmetic": "Independently recalculated actual-inventory two-sided and one-sided secants; adjusted R=R-slope*(actualgas-.003); signal differences; difference-in-differences; fixed-radius correction=-deltaR/slope. Match supplied summary to <=1e-12 for slopes and <=1e-14 RE/fraction for summary arithmetic.",
+    "max_join_R_shift_RE": 0.0011801880924147135,
+    "max_budget_adjusted_mild_DID_RE": 1.8596874219678483e-05,
+    "max_budget_adjusted_strong_DID_RE": 0.00015324081129186595,
+    "max_local_inferred_gas_correction": 0.0002512293390336347,
+    "relative_to_nominal_gas": 0.08374311301121157,
+    "selected_strong_refinement_deltaR_RE": 1.271243276868006e-06,
+    "refinement_identity": "strong_j1p25 and fine differ only id and dlnP .005 to .0025; same normal native precision, mass, Fe, Z endpoints, eta, join, EOS providers",
+    "query": {
+      "rows": 9,
+      "max_AVL_relative_error": 0.0,
+      "max_delta_v_additivity_absolute_m3kg": 0.0,
+      "units": "query P GPa->Pa1e9/cgs1e10; legacy g/cm3->kg/m3 1000; new SI; v correction m3/kg",
+      "interpretation": "Same local P,T,Z distinguishes the two EOS density branches; water specific-volume difference dominates this seam. This is an artificial EOS seam, not evidence for a physical phase jump."
+    }
+  },
+  "case_evidence": {
+    "mild_j0p8": {
+      "R_Earth": 2.284280007299539,
+      "actual_global_gas_fraction": 0.002999580171681391,
+      "gas_budget_error": -4.1982831860921596e-07,
+      "raw_sha256": "eb829e8483b9d0b9160ea9fa983639150dbc2fd6979095473fc77e6ea86a967e",
+      "check_sha256": "3e90ab8f83db1cae525f8eca0e627bb27b79bf44dc065a98ec8fe9eabf729833",
+      "receipt_sha256": "a448827b214c3912c54f21977667f26dc22f4a1c6aeca672d717c790a0097006"
+    },
+    "mild_j1p25": {
+      "R_Earth": 2.285326063195058,
+      "actual_global_gas_fraction": 0.0030000793267177662,
+      "gas_budget_error": 7.932671776617398e-08,
+      "raw_sha256": "df3c4717a269bb8b7ae0bdcf52cdac3bdf581651fd2115cfb20e18aac03ec238",
+      "check_sha256": "84a5652a48d1a605e10ea177e8dd2f2ab675c98d85f888563530264cf42db701",
+      "receipt_sha256": "5149b17d8013cda88d3db7d95d1a092ee7e773f84d3b5ca0ddf3a36715f9c754"
+    },
+    "strong_gashi": {
+      "R_Earth": 2.3013059445640773,
+      "actual_global_gas_fraction": 0.003259221785047277,
+      "gas_budget_error": 9.22178504727698e-06,
+      "raw_sha256": "36402d104db85b6e7b3b32da014cceb22b978f2b52caa0338467abfd2b272160",
+      "check_sha256": "889a69e5b7bd222eee9b35e08c35a0c462506da432f45cfa0944d6d18d3d47e5",
+      "receipt_sha256": "c169ce6ed440babeabb399aa41b9641ec5729b1213cd45fdf3ebc92ea30366cf"
+    },
+    "strong_gaslo": {
+      "R_Earth": 2.2989089111201375,
+      "actual_global_gas_fraction": 0.002750896362260545,
+      "gas_budget_error": 8.963622605451423e-07,
+      "raw_sha256": "f167b8f18743104df9a3ece8607c60bb5c123d8a0f37e1b88205ba0ee116fcb1",
+      "check_sha256": "5410ad93ab2b4082b4edc9a3aa1dfe44393744d614084ab49dc3b346bbf7362c",
+      "receipt_sha256": "23a34eaf54228d4a8d53b4a37125fbd17311ca983dc222bfadc8fee30d7c5a71"
+    },
+    "strong_j0p8": {
+      "R_Earth": 2.299003329588556,
+      "actual_global_gas_fraction": 0.0030012204088123618,
+      "gas_budget_error": 1.2204088123616945e-06,
+      "raw_sha256": "9d2458c8a22aadbfa106d59fab85ca7c2c43da7b4a41a60e9218686b73fc06b7",
+      "check_sha256": "e9b5be198f3d51f5ad39aa861f37cdc6aa84b328d6ffd517d90370b3794b5808",
+      "receipt_sha256": "0abb27acd165604dc60f4889fded1ae133a3d89358ab302fe6622f5def19796c"
+    },
+    "strong_j1p25": {
+      "R_Earth": 2.2998445260437754,
+      "actual_global_gas_fraction": 0.003004680054993286,
+      "gas_budget_error": 4.680054993285929e-06,
+      "raw_sha256": "cba65edaa5a18e6fd83814d41dd5c65e7ee5489ebef40384b498207aeeb0e853",
+      "check_sha256": "6f99d69724508cbcbb0f1e40561f2f223a104242559dff6a1d0fe45d9b0dd697",
+      "receipt_sha256": "bac344a6794f5cd85c7592f52fc83bb3491175d75b23b0c302e4cb6ec1a19e53"
+    },
+    "strong_j1p25_fine": {
+      "R_Earth": 2.2998457972870523,
+      "actual_global_gas_fraction": 0.0030046847104955826,
+      "gas_budget_error": 4.6847104955825315e-06,
+      "raw_sha256": "f982af0714c6f18fbe556d30b393ef081d0dd1168c2c681614a9be23e1aee012",
+      "check_sha256": "a5e7f2560c6e744ce7a3d0c975f53167ca75dbe981a79bb225c7a51eec3a17e9",
+      "receipt_sha256": "33b8816f9cb63ec0d9b732ab3dca2a6f523d6574e1acc66a6783b3aa01b45717"
+    },
+    "uniform_gashi": {
+      "R_Earth": 2.2846357735590375,
+      "actual_global_gas_fraction": 0.003249999999908336,
+      "gas_budget_error": -9.166365583235248e-14,
+      "raw_sha256": "26599bfdcc3655979f477941ef8bc680b99e3423a638fb633db717a819e01fa3",
+      "check_sha256": "fc906143f7c5e49fc4bd315031ef4d87bfa3a07dd6134d3a850ecd3922694602",
+      "receipt_sha256": "1c647911fa137ccd896041ab10a498b2e1e36af4ed7499a4aa4f383fb5304057"
+    },
+    "uniform_gaslo": {
+      "R_Earth": 2.2822869473889793,
+      "actual_global_gas_fraction": 0.0027499999999072698,
+      "gas_budget_error": -9.273007708920922e-14,
+      "raw_sha256": "62a6a0fd752d2592802dd73f66c77d50b19ac728f7c3afa6b3150ca2aec50bcb",
+      "check_sha256": "c3e13e211707af54d8638fe42450049bb6649725b59c74f03e694467403daaef",
+      "receipt_sha256": "4e6b4c4fe9dc1c95dc227a6fbf5b8b4f70b5b7d271152e8f043dfb2f23e3abb8"
+    },
+    "uniform_j0p8": {
+      "R_Earth": 2.282280924288284,
+      "actual_global_gas_fraction": 0.002999999999899794,
+      "gas_budget_error": -1.0020586790893127e-13,
+      "raw_sha256": "c245761b5b4f1176bb633d43de4e86c72566a749c828165f36946f107251a71c",
+      "check_sha256": "a0bd573ef5fd39d834e7387927fb9f714c54740a022f2d405b42997c10059cba",
+      "receipt_sha256": "e3c55e671e34fc13f5942e244201c630579bade0db22657c774be9307f01a0b6"
+    },
+    "uniform_j1p25": {
+      "R_Earth": 2.2833538890961367,
+      "actual_global_gas_fraction": 0.0029999999999105096,
+      "gas_budget_error": -8.949048099782253e-14,
+      "raw_sha256": "f602c1f0d7f0a5d862c98e41450e0b16925f699ebe61da7163451721ef8d6039",
+      "check_sha256": "0e037ebcbadfe93379cbcf3da71451fbc9e1346f2effca52430b9c30dd65c2bc",
+      "receipt_sha256": "3099ab24817a85954718e62b28a0908afa60e1e04571c9cfdefdc668d214fcc7"
+    }
+  },
+  "limitations": [
+    "Changing join changes both deep thermal boundary and density partition; small net radius shift does not establish physical equivalence or validate the density inversion.",
+    "Local gas response spans approximately .00275-.00326 only. It is not a derivative bound over the planned .0015-.0075 grid, a posterior, or proof of globally linear response.",
+    "Mild correction uses uniform slope as an approximation. Differences between strong and uniform slopes are small locally, but this does not independently bound the unknown mild slope.",
+    "Budget adjustments are linear estimates, not additional solved planets at exactly identical global inventories. Fixed-radius gas correction uses raw join radius differences and therefore includes the small retained inventory residual.",
+    "Selected refinement is evidence for that case, not a universal numerical error bound across all candidate models.",
+    "Shallow TP, artificial EOS seam, fixed-Y HHe reconstruction/source fidelity, He/ternary phase equilibrium, complete transport, and continuous path phase certification remain unresolved. These are retained conditional-model limitations, not preconditions for the bounded numerical benchmark."
+  ],
+  "task2_gate": {
+    "decision": "PROCEED with frozen fixed-join conditional numerical benchmark",
+    "rationale": "Selected refinement 1.27e-6 RE is below .001 RE benchmark target. Local maximum inferred-gas shift .000251 is below planned half-cell .00075, while its 8.37% of nominal gas remains scientifically material. Gradient-signal join differences are small at the tested representative composition. These observations support a bounded same-model algorithm comparison, not absolute composition accuracy.",
+    "required_reporting": [
+      "Fix join1GPa and common model/seeds/checks for both arms.",
+      "Use actual inventories and preserve UNKNOWN; display seed and actual coordinates.",
+      "Honor frozen global exploration, finite-grid status transitions, offgrid validation and extra targeted boundary tests when needed.",
+      "Report shared-fresh-pool unique work accounting separately from measured adaptive walltime; do not claim independent end-to-end wall speedup from lookups.",
+      "If no valid prescreen negatives occur, report zero measured prescreen savings.",
+      "Do not claim continuous area completeness or global join-systematic bounds from this finite benchmark.",
+      "No third RCE task."
+    ],
+    "protocol_review": "Predeclared 5x5 + four offgrid, common two archived seeds, same conditional model, known/UNKNOWN statuses, fresh-pool work reconstruction and fixed accuracy targets are scientifically acceptable for this scope."
+  }
+}

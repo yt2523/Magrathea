@@ -1,0 +1,18 @@
+test_bad_configs_and_foreign_root_no_launch (__main__.Contract.test_bad_configs_and_foreign_root_no_launch) ... ok
+test_bad_query_and_rows (__main__.Contract.test_bad_query_and_rows) ... ok
+test_input_tamper_fails_before_launch (__main__.Contract.test_input_tamper_fails_before_launch) ... ok
+test_log_interpolation_and_exact_endpoints (__main__.Contract.test_log_interpolation_and_exact_endpoints) ... ok
+test_native_cubic_composition_quarterpoints (__main__.Contract.test_native_cubic_composition_quarterpoints) ... ok
+test_native_identity_pin (__main__.Contract.test_native_identity_pin) ... ok
+test_outside_resolved_input_rejected_before_open (__main__.Contract.test_outside_resolved_input_rejected_before_open) ... ok
+test_prepare_argv_units_and_real_thermo_not_copied (__main__.Contract.test_prepare_argv_units_and_real_thermo_not_copied) ... ok
+test_profile_preserves_nodes_and_inserts_required (__main__.Contract.test_profile_preserves_nodes_and_inserts_required) ... ok
+test_provider_failure_not_result (__main__.Contract.test_provider_failure_not_result) ... ok
+test_real_metadata_filename_and_no_overwrite (__main__.Contract.test_real_metadata_filename_and_no_overwrite) ... ok
+test_tamper_fails_before_result_directory (__main__.Contract.test_tamper_fails_before_result_directory) ... ok
+test_thermo_tamper_fails_before_launch (__main__.Contract.test_thermo_tamper_fails_before_launch) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.141s
+
+OK

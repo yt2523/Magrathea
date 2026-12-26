@@ -1,0 +1,13 @@
+{
+  "Fe": 0.2991,
+  "M": 8.04,
+  "Zin": 0.9953631045798259,
+  "Zout": 0.9953631045798259,
+  "dlnP": 0.005,
+  "eta": 0.01,
+  "id": "uniform_gashi",
+  "join_GPa": 1.0,
+  "kind": "TEST_LOCAL_COMPOSITION_RESPONSE_NOT_POSTERIOR",
+  "precision": "normal",
+  "target_gas_fraction": 0.00325
+}

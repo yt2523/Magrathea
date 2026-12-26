@@ -1,0 +1,44 @@
+[
+  {
+    "scenario": "uniform",
+    "archive_curve": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\gradient\\uniform-regression.csv",
+    "rows": 1313,
+    "max_relative_or_unit_scale_difference": {
+      "P_bar": 0.0,
+      "T_K": 0.0,
+      "Z": 0.0,
+      "rho_kg_m3": 0.0,
+      "cp_J_kg_K": 0.0,
+      "alpha_per_K": 0.0,
+      "nabla_ad": 0.0
+    }
+  },
+  {
+    "scenario": "mild",
+    "archive_curve": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\gradient\\gradient-coarse.csv",
+    "rows": 1313,
+    "max_relative_or_unit_scale_difference": {
+      "P_bar": 0.0,
+      "T_K": 0.0,
+      "Z": 0.0,
+      "rho_kg_m3": 0.0,
+      "cp_J_kg_K": 0.0,
+      "alpha_per_K": 0.0,
+      "nabla_ad": 0.0
+    }
+  },
+  {
+    "scenario": "strong",
+    "archive_curve": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\feedback-pilot\\amp025.csv",
+    "rows": 1313,
+    "max_relative_or_unit_scale_difference": {
+      "P_bar": 0.0,
+      "T_K": 0.0,
+      "Z": 0.0,
+      "rho_kg_m3": 0.0,
+      "cp_J_kg_K": 0.0,
+      "alpha_per_K": 0.0,
+      "nabla_ad": 0.0
+    }
+  }
+]

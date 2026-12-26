@@ -1,0 +1,148 @@
+{
+  "id": "strong_gaslo",
+  "numerical_acceptance": "PASS_WITH_MODEL_LIMITATIONS",
+  "R_Earth": 2.2989089111201375,
+  "radius_inside_comparison": true,
+  "derived": {
+    "water_mass_Earth": 5.613118793247424,
+    "gas_mass_Earth": 0.02211720675257478,
+    "global_water_fraction": 0.6981491036377394,
+    "global_gas_fraction": 0.002750896362260545,
+    "quadrature_delta_Earth": 1.8693082637355474e-09,
+    "max_deltaZ": 2.6668663855144992e-05
+  },
+  "target_gas_fraction": 0.00275,
+  "gas_budget_error": 8.963622605451423e-07,
+  "budget_within_1e-5": true,
+  "deep_T_error": 8.881784197001252e-16,
+  "deep_rho_error": 8.881784197001252e-16,
+  "Z_projection_error": 8.77374398688957e-08,
+  "eos_region_counts": {
+    "core": 563,
+    "DEEP_SAME_SOURCE_CURVE": 69784,
+    "OUTER_LEGACY": 15440
+  },
+  "actual_volatile_base_GPa": 637.3214111208182,
+  "common_checker": {
+    "numerical_status": "PASS",
+    "R_Earth": 2.2989089111201375,
+    "radius_inside_interval": true,
+    "radius_residual": -0.09109108887986261,
+    "derived": {
+      "water_mass_Earth": 5.613118793247424,
+      "gas_mass_Earth": 0.02211720675257478,
+      "global_water_fraction": 0.6981491036377394,
+      "global_gas_fraction": 0.002750896362260545,
+      "quadrature_delta_Earth": 1.8693082637355474e-09,
+      "max_deltaZ": 2.6668663855144992e-05
+    },
+    "row_count": 85787,
+    "phase_counts": {
+      "Fe_hcp": 563,
+      "Mix_AVL": 85224
+    },
+    "check_counts": {
+      "rows": {
+        "total": 85224,
+        "conflict": 0,
+        "unknown": 12441
+      },
+      "midpoints": {
+        "total": 85223,
+        "conflict": 0,
+        "unknown": 12441
+      }
+    },
+    "binary_status": "UNRESOLVED",
+    "physical_equilibrium_certified": false,
+    "helium": "UNKNOWN",
+    "thermal": "UNKNOWN_MIXED_THERMAL_CLOSURE",
+    "Ledoux": "UNKNOWN_ADIABATIC_DERIVATIVE",
+    "file_hashes": {
+      "csv": "e89dbf50161062ceb85db876b818a168d9849486332f01e8f3298057c17d9f94",
+      "meta": "d5b4919acd73c20f4bd96bea62041bd57f5c6619a5ddc648d1c3d7f30d0040df",
+      "tp": "44483824726c427a6b6a87190328aad3facd729070fa21a17c8b995d9f190a74",
+      "gupta": "3140e5326d49c880368371abaad52da0412682f7a403cb71575f944eabd0c18d"
+    },
+    "wall_seconds": 2.7051594257354736,
+    "examples": [
+      {
+        "P_GPa": 637.3214111208182,
+        "T_K": 3980.4320396806847,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.2553560481003575,
+        "x_high": 0.9459224292449786,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      },
+      {
+        "P_GPa": 637.2794923960488,
+        "T_K": 3980.32993648959,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.25534489302576036,
+        "x_high": 0.945925247054741,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      },
+      {
+        "P_GPa": 636.2409797210211,
+        "T_K": 3977.7982411501207,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.2550683317991954,
+        "x_high": 0.9459950869827527,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      },
+      {
+        "P_GPa": 636.0337385842314,
+        "T_K": 3977.292532307541,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.2550130961806853,
+        "x_high": 0.9460090309270072,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      },
+      {
+        "P_GPa": 635.9923087585191,
+        "T_K": 3977.1914156798607,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.2550020521122147,
+        "x_high": 0.9460118187573329,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      },
+      {
+        "P_GPa": 635.9840235290096,
+        "T_K": 3977.171193359415,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.25499984342065174,
+        "x_high": 0.946012376285082,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      },
+      {
+        "P_GPa": 635.9823665125296,
+        "T_K": 3977.1671489355244,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.25499940168722357,
+        "x_high": 0.9460124877890993,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      },
+      {
+        "P_GPa": 635.9820351104105,
+        "T_K": 3977.1663400523544,
+        "Z": 0.9998867213105856,
+        "x": 0.0007334881383892073,
+        "x_low": 0.2549993133407332,
+        "x_high": 0.9460125100898417,
+        "status": "BINARY_SINGLE_PHASE_PERMITTED"
+      }
+    ],
+    "conflict_P_range": null
+  },
+  "raw_csv_sha256": "f167b8f18743104df9a3ece8607c60bb5c123d8a0f37e1b88205ba0ee116fcb1",
+  "wall_seconds": 136.90180730819702,
+  "physical_equilibrium_certified": false,
+  "thermal_note": "deep composition-coupled parameterized; legacy checker total-thermal UNKNOWN not a deep numerical failure; outer/EOSjoin/He/full transport unresolved"
+}

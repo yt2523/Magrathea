@@ -1,0 +1,35 @@
+{
+  "argv": [
+    "wsl.exe",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "env",
+    "TMPDIR=/mnt/d/Codex/tmp",
+    "TOI_DEEP_CURVE=/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/uniform_gaslo/thermal.csv",
+    "TOI_DENSITY_BACKEND=path",
+    "timeout",
+    "900",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/initializer/gradient_planet_cap32",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/uniform_gaslo/profile.csv",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/results/uniform_gaslo/OUT.csv",
+    "normal",
+    "8.04",
+    "0.2991",
+    "smooth",
+    "0.9960764731060066",
+    "0.9960764731060066",
+    "100000",
+    "1000000"
+  ],
+  "binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "case_id": "uniform_gaslo",
+  "host_start": "2026-12-26T18:59:39+0800",
+  "input_hashes": {
+    "profile_csv": "ca96e6559484fda4be0aa74a2d56d589e914c28673c15f7857b6e579e66e305b",
+    "thermal_csv": "536ee250466c156953001f7df1424a477a09aafe2e4e9e76913ec18128203bb3",
+    "thermo_csv": "d857e37b326c67258b15f71aa3b56bf0f3a1d530ae9fbf4e8e17b257d27d48cc"
+  },
+  "status": "RUNNING",
+  "timestamp": 1798282779.8786047
+}

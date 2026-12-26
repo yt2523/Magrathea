@@ -1,0 +1,37 @@
+{
+  "verdict": "PASS_BOUNDED_EXISTING_SOLVER_ORCHESTRATION_INTERFACE",
+  "source_sha256": "d6659423406ebbdeffc711bf2b95561e1208d0923e179d45b9f4d92efb961c6c",
+  "new_thermal_calls_by_reviewer": 0,
+  "new_native_calls_by_reviewer": 0,
+  "previous_failed_reviews_preserved": [
+    "runner-independent-review.json",
+    "runner-independent-review-v2.json"
+  ],
+  "resolved_findings": [
+    "NativecubicsmoothstepmatchesexistingGradientLaw; quarterpoint5/32and27/32 verified.",
+    "Everypreparedinputresolved-pathcheck nowraisesonFalse beforeanyreceipt/inputread.",
+    "FirstT/lastP andreal11columnthermodiagnosticfinitevalues/count/P-T-Z alignment verified.",
+    "Runprofile/curve/thermo/config/nativehashbindingschecked beforeoutputdirectory/launch."
+  ],
+  "regression_evidence": {
+    "tests": 13,
+    "status": "PASS_SYNTHETIC_CONTRACT",
+    "test_sha256": "740846bd6391e10d04f107264f4c162a15d64f6e4e9e524b066c7e89df108cf8",
+    "final_log_sha256": "b72b00611cd85b5d614baf653afc12b00b9d101878e515d9d790f50baa8f4a8d",
+    "specific_guard_red_test": "OldcodefailedwithreadbeforepathrejectionAssertionError; correctedifnotraise passesincludingopenmocktrap."
+  },
+  "approval_scope": "Proceedplanned9cheapthermalpreparationsincluding3existingjoinregressions,then6alternatejoinboundednativecases subjecttoresultacceptance. Thisisinterfaceapprovalnotnumerical/physicalacceptance.",
+  "verified_cli_units": [
+    "ThermalPa:join/endGPa*1e9;Plo/Phibar*1e5;WSLpathsforallthermaloutputargs.",
+    "NativeTP/OUT/normal-or-tight/M/Fe/shape/Zout/Zin/Plo/Phiorderingcorrect;envTOI_DEEP_CURVEandpathbackendset.",
+    "OuterTPcorrectspecifiedprofile-gradient.csv;TstartT-lnPinterpolatedatjoinbar=GPa*1e4.",
+    "Realthermodiagnosticpreserved; nativeOUT.csv.meta.csvused;statusexit0remainsNEEDS_INDEPENDENT_CHECK."
+  ],
+  "limitations": [
+    "Noactualthermal/nativecallsperformedbyreviewer;13testevidencereadandtargetedsourcechecked,notfresh13testreplay.",
+    "Singlewriter/frozenbinaryandknownexternalEOSlibraryassumptionsremain;thiscontrollerdoesnotprovephysicalEOSvalidity.",
+    "Actualspeciesinventory/joinphase/seam/sourceaccuracy/solverresidualsstillneedcandidate-specificindependentchecks.",
+    "Missingmetadata mustberejectedbyindependentnumericalchecker;NEEDS_INDEPENDENT_CHECKisnotPASS."
+  ],
+  "blocking_findings": []
+}

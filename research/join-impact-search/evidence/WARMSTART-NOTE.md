@@ -1,0 +1,5 @@
+# Common warm-start qualification
+
+Both arms use the same two historical endpoints. Strong1GPa curve and fresh grid_g1_b4 match all fields. Uniform replay in baseline-thermal-replay.json compares fresh curve against archived gradient/uniform-regression.csv (identical), whereas the actual A-primary native baseline used inputs/deep-A.csv. Against that actual curve, independent common-lnP interpolation yields maxrelative T difference3.431e-7 and rho difference6.345e-8; pressures are slightly different floating nodes, with same composition and1–700GPa domain. Do not describe this uniformnativeinput as byte-identical. Reviewer accepts as common approximate warmstart at declared.001REarthbenchmarkresolution; no rerun or claimedstrict radiuserror bound. Botharms getexactlysame archivedR/cost0new and sourceidentity, so no method-specific cache advantage.
+
+This note does not modify frozen domain/protocol or introduce future reference results into selection. Stage1 thermalreplay and originalnativeinput identities remain separate.

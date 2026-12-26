@@ -1,0 +1,13 @@
+{
+  "Fe": 0.2991,
+  "M": 8.04,
+  "Zin": 0.9961770186274658,
+  "Zout": 0.9931770186274658,
+  "dlnP": 0.005,
+  "eta": 0.01,
+  "id": "mild_j0p8",
+  "join_GPa": 0.8,
+  "kind": "TEST_JOIN_ASSUMPTION_SENSITIVITY_NOT_RCB_FIT",
+  "precision": "normal",
+  "target_gas_fraction": 0.003
+}

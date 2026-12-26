@@ -1,0 +1,110 @@
+[
+  {
+    "id": "mild_j0p8",
+    "counts": {
+      "BINARY_NO_GAP": 285,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1073
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "mild_j1p0",
+    "counts": {
+      "BINARY_NO_GAP": 253,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1060
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "mild_j1p25",
+    "counts": {
+      "BINARY_NO_GAP": 208,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1060
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "strong_j0p8",
+    "counts": {
+      "BINARY_NO_GAP": 291,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1067
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "strong_j1p0",
+    "counts": {
+      "BINARY_NO_GAP": 258,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1055
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "strong_j1p25",
+    "counts": {
+      "BINARY_NO_GAP": 212,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1056
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "uniform_j0p8",
+    "counts": {
+      "BINARY_NO_GAP": 284,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1074
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "uniform_j1p0",
+    "counts": {
+      "BINARY_NO_GAP": 252,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1061
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  },
+  {
+    "id": "uniform_j1p25",
+    "counts": {
+      "BINARY_NO_GAP": 208,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1060
+    },
+    "conditional_Rcap_Earth": 2.49,
+    "guaranteed_pressure_GPa": 87.59472511187211,
+    "safe_binary_conflict_witness": null,
+    "physical_equilibrium_certified": false,
+    "sample_scope": "finite computed deep-curve nodes; not continuous or ternary certificate"
+  }
+]

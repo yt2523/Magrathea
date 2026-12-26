@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "wsl.exe",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "env",
+    "TMPDIR=/mnt/d/Codex/tmp",
+    "TOI_DEEP_CURVE=/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/strong_j1p25_fine/thermal.csv",
+    "TOI_DENSITY_BACKEND=path",
+    "timeout",
+    "900",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/initializer/gradient_planet_cap32",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/strong_j1p25_fine/profile.csv",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/results/strong_j1p25_fine/OUT.csv",
+    "normal",
+    "8.04",
+    "0.2991",
+    "smooth",
+    "0.9745300370474953",
+    "0.9995300370474953",
+    "100000",
+    "1000000"
+  ],
+  "binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "case_id": "strong_j1p25_fine",
+  "exit_code": 0,
+  "host_end": "2026-12-26T19:10:16+0800",
+  "host_start": "2026-12-26T19:04:03+0800",
+  "input_hashes": {
+    "profile_csv": "49d15c1984098689c72c1cb15899a68d3e2042427a7591d8864870914c0fc702",
+    "thermal_csv": "e58f974f5d8f57654b507bc07e6e2bac958a91893e8b8697807fa21d8b74b046",
+    "thermo_csv": "f7255b257e37602a8f973e11ae2343218ed69f371fa0339f7de949dc2e29fe2e"
+  },
+  "meta_sha256": "df8730e5d0ca0d44a7008bdfada270f3623494b2ee80575df023b17c27bba230",
+  "output_csv_sha256": "f982af0714c6f18fbe556d30b393ef081d0dd1168c2c681614a9be23e1aee012",
+  "status": "NEEDS_INDEPENDENT_CHECK",
+  "stderr_sha256": "bf759287ab8d05f18a8e48df1d8a40264c106ac5c51bb9963ab57b07a1837edf",
+  "stdout_sha256": "f8ca9c5f7e0c3480f3efa2feecb09113b2db4ba8b329fca7f4e3ada3740d9f26",
+  "timed_out": false,
+  "timestamp": 1798283416.3964784,
+  "wall_time_seconds": 373.1525800228119
+}

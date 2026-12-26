@@ -1,0 +1,82 @@
+{
+  "verdict": "PASS_CONTROLLED_INVENTORY_RECENTER_FUNCTION_AND_FIVE_ACTUAL_CONFIGURATIONS",
+  "blocking_findings": [],
+  "identity": {
+    "inventory_correction.py": "e0946a5fb60b10b06b98c00fd285f1d9d1f7194ccb2ceeb78158d821a37f2437",
+    "test_inventory_contract.py": "7e52b41e6b3497ee245213c8b60395f17089ad638e5ca13f0cad5473fe9b3d70",
+    "inventory-contract.stderr": "b13d1bfebef67e103116b6c8598120d6607c6412e23b6b2ec5c5906492eaf8a9",
+    "round00_execution": "a4e9973fbef9d27fe0aad1e0f0025cb5badc41645dbbbc8b835fb74c412e1df5",
+    "round00_corrections": "31631a0261859f4ec22d7713cee795d2771971bcf6fbdab278dffeae03f3ef06"
+  },
+  "principle": {
+    "inventory": "f_gas = integral_envelope (1-Z) dm / M_total; envelope mass fraction is 1-Fe.",
+    "frozen_weight_response": "For a uniform shift Z -> Z+deltaZ at fixed mass-coordinate weights, new f_gas = old f_gas - (1-Fe)*deltaZ. Thus deltaZ=(actual-target)/(1-Fe).",
+    "nonlinear_limit": "Native rerun changes structure and the m(P) weights of the prescribed Z(P) shape. This is a correction predictor, not a proof of the next actual inventory. New thermal and structure results must pass the unchanged 1e-5 absolute-fraction budget criterion."
+  },
+  "verified": [
+    "Five independent synthetic tests rerun with python -B, all PASS: frozen shell budget cancellation, direction, shape retention, nonmutation/nonclamping, invalid ranges/generation, zero correction.",
+    "Five generated configs exactly equal direct helper output from each original config and its actual checker-measured gas fraction; file hashes match correction record.",
+    "Only both Z endpoints, new ID and provenance inventory_correction fields change; deltaZ preserves Zin-Zout, gradient amplitude, M, Fe, eta, join, thermal step and native precision. No radius or observed radius is an input.",
+    "All five shifted endpoints remain ordered within[0,1]. They are precisely the five round00 cases with absolute actual gas error>1e-5; no below-threshold original case is covertly corrected.",
+    "Nine original case raw CSV hashes match native receipt and checker, native exit0. Four close inventory numerically; five remain unresolved in inventory, distinct from numerical solver failure or physical exclusion."
+  ],
+  "configurations": [
+    {
+      "parent_id": "grid_g0_b4",
+      "child_id": "grid_g0_b4_budget1",
+      "parent_check_sha256": "ee383af002c454259f9173b33420c9647a88f82d1c9d0c227b9809adb9196878",
+      "new_config_sha256": "6009585255079022edca5e6b4a9bed8dbf67347e0a37cdb921e33531212e1ae4",
+      "gas_error": -1.1753737323951874e-05,
+      "delta_Z": -1.67694925438035e-05
+    },
+    {
+      "parent_id": "grid_g2_b2",
+      "child_id": "grid_g2_b2_budget1",
+      "parent_check_sha256": "3d74636e4c2349a6aa87a968458f3eebc2e4f328539349c2f72afa80ae03eaf1",
+      "new_config_sha256": "6b22f639293e471ca5199a949e72383063faf9288cacca3140b8945efc3a5c65",
+      "gas_error": 1.373284871710942e-05,
+      "delta_Z": 1.9593164099171663e-05
+    },
+    {
+      "parent_id": "grid_g2_b4",
+      "child_id": "grid_g2_b4_budget1",
+      "parent_check_sha256": "06e70f74a2fe669009b0bf1b73f733a89133e6235f7b16dc2ee0b446814af845",
+      "new_config_sha256": "30e7d748ec9d743a9f01d4f5a2d609ae83e579bf4e57dddef49fe488d81fa243",
+      "gas_error": 3.0082176738651344e-05,
+      "delta_Z": 4.291935616871357e-05
+    },
+    {
+      "parent_id": "grid_g4_b2",
+      "child_id": "grid_g4_b2_budget1",
+      "parent_check_sha256": "961d75498846e2eb06cf4bae3ac99bb1ec0660d9561260c69c455a22fafe4f50",
+      "new_config_sha256": "653faa361f90bc9eec025ff7a1ea6e45a696b601d071a3a6dfc77b6d95b17a6e",
+      "gas_error": 3.88464476440073e-05,
+      "delta_Z": 5.542366620631658e-05
+    },
+    {
+      "parent_id": "grid_g4_b4",
+      "child_id": "grid_g4_b4_budget1",
+      "parent_check_sha256": "863c794ac3953687065d087def394556b4449972dfe1c5310af6a269f28215e6",
+      "new_config_sha256": "c9b33a267b92023abe7e67c36a8476897078b8df21b25f833c40bc39cc8d5572",
+      "gas_error": 8.05641234091917e-05,
+      "delta_Z": 0.00011494381995889812
+    }
+  ],
+  "cost_and_state_gate": [
+    "Keep all nine original attempts plus all new budget correction attempts, thermal preparation, checks and any retries in actual shared-pool cost. Do not present recenter as free.",
+    "Both benchmark arms must use the same deterministic budget policy; ordinary-reference reconstruction must count original and recenter attempts too.",
+    "Use new case IDs/output directories and preserve originals. Feed original unresolved-inventory grid nodes to selector as UNKNOWN/no accepted R until a validated child establishes the intended target coordinate; retain original diagnostic R in evidence.",
+    "Generation cap permits only1 or2, so failed or out-of-bounds recenter stays UNKNOWN rather than clamp/relax tolerance. Generation chaining/attempt cap remains orchestration responsibility.",
+    "No acceptance of the next five real reruns is implied by accepting this predictor."
+  ],
+  "nonblocking_validation_limits": [
+    "Numeric validation does not explicitly reject bool values for Fe/Z/target/actual; these five actual configurations use proper finite numbers. The helper should not be advertised as a comprehensive public untrusted-input validator.",
+    "ID validation uses regex match and may raise TypeError for a nonstring id; actual reviewed IDs satisfy the runner ID grammar. Runner validation and no-overwrite checks remain required."
+  ],
+  "reviewer_actions": {
+    "native_calls": 0,
+    "thermal_calls": 0,
+    "production_changes": 0,
+    "zotero_writes": 0
+  }
+}

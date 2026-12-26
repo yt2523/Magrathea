@@ -1,0 +1,22 @@
+{
+  "verdict": "FAILED_SINGLE_EARLY_GUARD_BOOL_IGNORED",
+  "source_sha256": "65632e9f835f55fc005de453770beb27f6ad237e622f988dcd777452759b40ba",
+  "new_native_calls": 0,
+  "new_thermal_calls": 0,
+  "resolved": [
+    "Native cubic smoothstep now matches5/32and27/32atquarterpoints.",
+    "Prepare nowchecks finalP/startT andreal11column diagnosticfinitevalues/rowcounts/P-T-Z alignment.",
+    "Run nowhashchecksrealthermodiagnostic alongsidecurve/profile/config/native."
+  ],
+  "blocking_findings": [
+    {
+      "location": "run_native earlysymlink/path loop before receipt read",
+      "finding": "ensure_within_root(p) returnsFalse, doesnotraise; loop ignoresbool. Later explicitifnotguards prevent launch but do notfulfill before-readguard.",
+      "minimal_required_fix": "if not ensure_within_root(p): raise ValueError(...)",
+      "test": "Mockensure_within_rootFalse,assert nobuiltinsopen/subprocessinvocation; or real D-root prepared symlink escape fixture."
+    }
+  ],
+  "test_record": "12syntheticcontracttests recordedPASS; no symlink/read-before-guard case, so doesnotcoverthisfinding.",
+  "otherwise_interface_status": "Nootherblockingissuesfoundforboundedexistingbinaryprepare/runorchestration; successremainsNEEDS_INDEPENDENT_CHECK,notphysicsPASS.",
+  "next_step": "OneDeepSeekliteralguardrepair andtargetedregression,thenfreshsourcehashapproval beforephysicalcalls."
+}

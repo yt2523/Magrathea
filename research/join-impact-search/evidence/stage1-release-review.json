@@ -1,0 +1,51 @@
+{
+  "verdict": "PASS_STAGE1_PUBLIC_CHECKPOINT_FOCUSED_RELEASE_REVIEW",
+  "blocking_findings": [],
+  "scope": "Stage1 accepted checkpoint only. Stage2 ongoing and no efficiency result certified. No re-audit of all11 science calculations, no build/native/thermal execution.",
+  "identities": {
+    "public_manifest_sha256": "d296f6945803bcc3f0f0e94bd28767f5d9d7dc0775cef5e5ab486f01bdcd29b2",
+    "README_sha256": "30918df1afdd80a764ccc77a402dd4623a3da6e379fd2891a669761fcd0e30ef",
+    "plot_source_sha256": "82067c92e9363e3aae444309fe8c162fce210546faa6c41ae697ba97c194f153",
+    "figure_png_sha256": "df5227ae2c0b3af80a06da42ee5ee7f2c7476ccdcac31d0bc599abacc488b565",
+    "figure_pdf_sha256": "6517e43c01df6a67c58fdab59dbbc7407114d642ddf69571dd230f69d831b0d7",
+    "parent_build_sha256": "c6ae764e6a2868d325866ba13b59eaba791113f8af9181b3e30d18526cc472f8",
+    "parent_native_source_archive_sha256": "f7b2c535a2cf248cbca7895726d5d01313974dea2c701dc8cff34294615d2ac4"
+  },
+  "archive_checks": {
+    "manifest": "All172 SHA256SUMS.json entries match current files, exact set excludes manifest itself; no extra payload file.",
+    "results": "All11 public OUT.csv.gz decompress byte-exact to corresponding private Stage1 OUT.csv. Published meta/check/receipt/stdout/stderr in each case also byte-match private counterparts.",
+    "inputs": "All55 files across11 frozen input directories byte-match private prepared inputs.",
+    "modules_reports_graphics": "Every root public file having a private counterpart was compared and matches, including all small modules/tests, summaries, plot source and PNG/PDF.",
+    "excluded_payload": "Manifest contains no rejected large controller, API response directory, builder payload, official water Fortran source or private secret file. This is a scoped archive-content inspection, not a repository-wide secret audit."
+  },
+  "README_science": [
+    "Correctly separates Stage1 finished from Stage2 ongoing and excludes RCE third task.",
+    "Correctly states maxradius shift, local fixed-radius gas correction, relative8.37% effect, budget-linearized signal differences and selected refinement.",
+    "Acknowledges artificial unresolved EOS seam, local/global distinction, uniformwarm discretization difference, phase/He/transport/posterior limitations and zero current phase-prescreen savings.",
+    "Does not claim density seam repaired, true phase jump, full allowed area, measured algorithm speedup or generic autonomous application."
+  ],
+  "manual_command_review": [
+    "Reviewed parent source tar test_gradient.cpp CLI: expects10 arguments after executable; published sample supplies correct profile/output/precision/M/Fe/shape/Zout/Zin/Plo/Phi order.",
+    "Published sample uniform Z values and thermal/profile correspond to frozen uniform_j0p8; pressure CLI values are bar. Uniform Plo choice does not change constantZ.",
+    "Parent build.sh requires new canonical/mnt/d path, creates backend/tabulated and results, links required source tables and expands AQUA, then builds without running. Frozen native does not require new water Fortran invocation.",
+    "Build-command repo path captured before cd; native reads the chosen frozen curve from environment and profile by absolute path. Parent native refuses overwriting output or metadata.",
+    "No new build/run performed in this focused review. Fresh-build reproducibility of unchanged parent was independently accepted at its previous checkpoint.",
+    "prepare_search and orchestration remain fixed-environment helpers expecting private search manifest/state; the public reproducible entry demonstrated here is the frozen native single-case command, not a complete generic Stage2 automatic controller."
+  ],
+  "plot_review": {
+    "viewed_png": true,
+    "panel_a": "Uses raw R versus prescribed join; numerical values match accepted summary.",
+    "panel_b": "Divides each budget-adjusted difference-in-differences by the matching corrected1GPa gradient signal and multiplies100. mild[+.535415,0,-.934329]%, strong[+.570586,0,-.921926]%.",
+    "panel_c": "Uses100*delta_global_gas_fraction, correctly labelled percentage points of planet mass. Maximum .0251229339 percentage points corresponds to fraction.000251229339, moving nominal.30% to approximately.325%.",
+    "panel_d": "Only1GPa local sameP/T/Z query rows, exact AVL specific-volume contribution ratios. Water mild97.5046%, strong91.1274%, uniform98.4238%, HHe completes100%; not a density-percent decomposition.",
+    "limitations": "Figure footnote carries prescribed outerTP/unresolvedjoin/linearinventory/notposterior limitations. Lines connect three sampled joins; no continuous uncertainty certificate."
+  },
+  "future_gate": "Keep Stage2 claims pending its real result/state/cost and offgrid acceptance. Later archive amendments require a new manifest and focused evidence check.",
+  "reviewer_actions": {
+    "builds": 0,
+    "native_runs": 0,
+    "thermal_runs": 0,
+    "production_edits": 0,
+    "zotero_writes": 0
+  }
+}

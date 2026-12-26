@@ -1,0 +1,144 @@
+{
+  "local_response": {
+    "uniform": {
+      "dR_d_global_gas_fraction_secant": 4.697652340106301,
+      "left_secant": 4.696659966927638,
+      "right_secant": 4.698644713284939,
+      "measured_actual_gas_fraction_range": [
+        0.0027499999999072698,
+        0.003249999999908336
+      ],
+      "not_posterior_or_global_linear_law": true
+    },
+    "strong": {
+      "dR_d_global_gas_fraction_secant": 4.715549009527896,
+      "left_secant": 4.712989895057813,
+      "right_secant": 4.718108044585817,
+      "measured_actual_gas_fraction_range": [
+        0.002750896362260545,
+        0.003259221785047277
+      ],
+      "not_posterior_or_global_linear_law": true
+    }
+  },
+  "rows": [
+    {
+      "join_GPa": 0.8,
+      "scenarios": {
+        "uniform": {
+          "R": 2.282280924288284,
+          "actual_gas_fraction": 0.002999999999899794,
+          "linear_budget_adjusted_R": 2.282280924288755,
+          "budget_adjustment_R": 4.707323298747738e-13,
+          "equivalent_local_gas_shift_from_join_R": -0.0002512293390336347,
+          "gas_adjustment_to_hold_same_radius_local_linear": 0.0002512293390336347
+        },
+        "mild": {
+          "R": 2.284280007299539,
+          "actual_gas_fraction": 0.002999580171681391,
+          "linear_budget_adjusted_R": 2.2842819795070226,
+          "budget_adjustment_R": 1.972207483357477e-06,
+          "equivalent_local_gas_shift_from_join_R": -0.0002494554384000698,
+          "gas_adjustment_to_hold_same_radius_local_linear": 0.0002494554384000698
+        },
+        "strong": {
+          "R": 2.299003329588556,
+          "actual_gas_fraction": 0.0030012204088123618,
+          "linear_budget_adjusted_R": 2.2989975746909894,
+          "budget_adjustment_R": -5.754897566351304e-06,
+          "equivalent_local_gas_shift_from_join_R": -0.00023399804222183382,
+          "gas_adjustment_to_hold_same_radius_local_linear": 0.00023399804222183382
+        }
+      },
+      "corrected_mild_signal": 0.0020010552182676555,
+      "corrected_strong_signal": 0.016716650402234468,
+      "corrected_mild_signal_change": 1.0656894888327884e-05,
+      "corrected_strong_signal_change": 9.484167241247121e-05
+    },
+    {
+      "join_GPa": 1.0,
+      "scenarios": {
+        "uniform": {
+          "R": 2.283461112380699,
+          "actual_gas_fraction": 0.002999999999904655,
+          "linear_budget_adjusted_R": 2.283461112381147,
+          "budget_adjustment_R": 4.4789847378937373e-13,
+          "equivalent_local_gas_shift_from_join_R": 0.0,
+          "gas_adjustment_to_hold_same_radius_local_linear": -0.0
+        },
+        "mild": {
+          "R": 2.2854518622234914,
+          "actual_gas_fraction": 0.0030000748286461995,
+          "linear_budget_adjusted_R": 2.2854515107045263,
+          "budget_adjustment_R": -3.5151896492598226e-07,
+          "equivalent_local_gas_shift_from_join_R": 0.0,
+          "gas_adjustment_to_hold_same_radius_local_linear": -0.0
+        },
+        "strong": {
+          "R": 2.3001067588247865,
+          "actual_gas_fraction": 0.0030050551301172585,
+          "linear_budget_adjusted_R": 2.300082921110969,
+          "budget_adjustment_R": -2.3837713817472727e-05,
+          "equivalent_local_gas_shift_from_join_R": 0.0,
+          "gas_adjustment_to_hold_same_radius_local_linear": -0.0
+        }
+      },
+      "corrected_mild_signal": 0.0019903983233793276,
+      "corrected_strong_signal": 0.016621808729821996,
+      "corrected_mild_signal_change": 0.0,
+      "corrected_strong_signal_change": 0.0
+    },
+    {
+      "join_GPa": 1.25,
+      "scenarios": {
+        "uniform": {
+          "R": 2.2833538890961367,
+          "actual_gas_fraction": 0.0029999999999105096,
+          "linear_budget_adjusted_R": 2.2833538890965572,
+          "budget_adjustment_R": 4.203951674766595e-13,
+          "equivalent_local_gas_shift_from_join_R": -2.2824865869028096e-05,
+          "gas_adjustment_to_hold_same_radius_local_linear": 2.2824865869028096e-05
+        },
+        "mild": {
+          "R": 2.285326063195058,
+          "actual_gas_fraction": 0.0030000793267177662,
+          "linear_budget_adjusted_R": 2.285325690545717,
+          "budget_adjustment_R": -3.726493413472193e-07,
+          "equivalent_local_gas_shift_from_join_R": -2.677912696078785e-05,
+          "gas_adjustment_to_hold_same_radius_local_linear": 2.677912696078785e-05
+        },
+        "strong": {
+          "R": 2.2998445260437754,
+          "actual_gas_fraction": 0.003004680054993286,
+          "linear_budget_adjusted_R": 2.2998224570150874,
+          "budget_adjustment_R": -2.2069028688125546e-05,
+          "equivalent_local_gas_shift_from_join_R": -5.561023339621103e-05,
+          "gas_adjustment_to_hold_same_radius_local_linear": 5.561023339621103e-05
+        }
+      },
+      "corrected_mild_signal": 0.001971801449159649,
+      "corrected_strong_signal": 0.01646856791853013,
+      "corrected_mild_signal_change": -1.8596874219678483e-05,
+      "corrected_strong_signal_change": -0.00015324081129186595
+    }
+  ],
+  "interpretation": "linearized inventory adjustment only, not additional solved exact-matched planets or posterior; mild uses uniform slope, bracketed by strong slope",
+  "max_absolute_join_R_shift": 0.0011801880924147135,
+  "max_mild_DID": 1.8596874219678483e-05,
+  "max_strong_DID": 0.00015324081129186595,
+  "sign_convention": "dR/slope is equivalent radius-causing gas perturbation; inferred gas correction at fixed observed R is -dR/slope.",
+  "strong_selected_curve_refinement_deltaR": 1.271243276868006e-06,
+  "scope_gate": {
+    "conditional_coarse_search_benchmark": "PROCEED_PENDING_INDEPENDENT_REVIEW",
+    "complete_physical_allowed_region": "NOT_CERTIFIED",
+    "radius_comparison_halfwidth": 0.105,
+    "largest_join_R_shift_over_comparison_halfwidth": 0.011239886594425843,
+    "mild_signal_relative_join_change": 0.009343292747606638,
+    "strong_signal_relative_join_change": 0.009219262102139893,
+    "local_gas_inference_shift": 0.0002512293390336347,
+    "relative_to_nominal_gas_point003": 0.08374311301121157,
+    "planned_grid_gas_spacing": 0.0015,
+    "planned_half_cell_gas_resolution": 0.00075,
+    "limit": "join effects verified around current representative composition only; not a bound over entire next domain. benchmark fixesjoin1GPa, retains UNKNOWN, offgrid validation required."
+  }
+}

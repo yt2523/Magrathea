@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "uniform",
+    "archive_case": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\results\\A-primary",
+    "R_Earth": 2.283461112380699,
+    "derived": {
+      "water_mass_Earth": 5.611116000000766,
+      "gas_mass_Earth": 0.02411999999923342,
+      "global_water_fraction": 0.6979000000000953,
+      "global_gas_fraction": 0.002999999999904655,
+      "quadrature_delta_Earth": 8.881784197001252e-16,
+      "max_deltaZ": 0.0
+    },
+    "raw_csv_sha256": "7d5bd2768e9321786a36d163864f8e2a992994c26103e77c3aa8d4bc938d5cb8",
+    "old_native_wall_seconds": 133.6226692199707,
+    "reuse_not_new_computation": true
+  },
+  {
+    "scenario": "mild",
+    "archive_case": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\results\\gradient-coarse",
+    "R_Earth": 2.2854518622234914,
+    "derived": {
+      "water_mass_Earth": 5.611115398377684,
+      "gas_mass_Earth": 0.02412060162231544,
+      "global_water_fraction": 0.6978999251713538,
+      "global_gas_fraction": 0.0030000748286461995,
+      "quadrature_delta_Earth": 2.2723156689608004e-10,
+      "max_deltaZ": 3.200209997000769e-06
+    },
+    "raw_csv_sha256": "3c69b15555962794158b76e708bab8864f0a4b2345a1e67f89c452a7137beaed",
+    "old_native_wall_seconds": 135.61820816993713,
+    "reuse_not_new_computation": true
+  },
+  {
+    "scenario": "strong",
+    "archive_case": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\results\\gradient-amp025-cap32",
+    "R_Earth": 2.3001067588247865,
+    "derived": {
+      "water_mass_Earth": 5.611075356753856,
+      "gas_mass_Earth": 0.024160643246142754,
+      "global_water_fraction": 0.6978949448698827,
+      "global_gas_fraction": 0.0030050551301172585,
+      "quadrature_delta_Earth": 1.8707941862317057e-09,
+      "max_deltaZ": 2.6668674652952085e-05
+    },
+    "raw_csv_sha256": "18c4fbefb30807b2be02993a194580036d8ddb3383b4c6e547f02cdc3ee459cd",
+    "old_native_wall_seconds": 140.3270308971405,
+    "reuse_not_new_computation": true
+  }
+]

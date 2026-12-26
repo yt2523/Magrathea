@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "wsl.exe",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "env",
+    "TMPDIR=/mnt/d/Codex/tmp",
+    "TOI_DEEP_CURVE=/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/uniform_gashi/thermal.csv",
+    "TOI_DENSITY_BACKEND=path",
+    "timeout",
+    "900",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/initializer/gradient_planet_cap32",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/uniform_gashi/profile.csv",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/results/uniform_gashi/OUT.csv",
+    "normal",
+    "8.04",
+    "0.2991",
+    "smooth",
+    "0.9953631045798259",
+    "0.9953631045798259",
+    "100000",
+    "1000000"
+  ],
+  "binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "case_id": "uniform_gashi",
+  "exit_code": 0,
+  "host_end": "2026-12-26T19:01:30+0800",
+  "host_start": "2026-12-26T18:59:39+0800",
+  "input_hashes": {
+    "profile_csv": "fdb7a804a61d4f803d766cc342caa97173493160bff6edc25b717f88193aec8c",
+    "thermal_csv": "1b76dcbdaa8762eae8ab6ee4186db87556bd2c8bb9b2e483edb0192cf8d91df0",
+    "thermo_csv": "3b818d5f9798bdfd443470b34f5320085193d689b3fd7cd3eed374b8c16a41c2"
+  },
+  "meta_sha256": "6fed56de83fe9ad25cdac32fe75d982e5e40f2328f4bdaf0195df47523fb49cd",
+  "output_csv_sha256": "26599bfdcc3655979f477941ef8bc680b99e3423a638fb633db717a819e01fa3",
+  "status": "NEEDS_INDEPENDENT_CHECK",
+  "stderr_sha256": "e3c45ad0d0344a0efc2a2a3b88830b37d17ce36ddc8132407e3ede96d6482a51",
+  "stdout_sha256": "f8ca9c5f7e0c3480f3efa2feecb09113b2db4ba8b329fca7f4e3ada3740d9f26",
+  "timed_out": false,
+  "timestamp": 1798282890.7498283,
+  "wall_time_seconds": 110.8652994632721
+}

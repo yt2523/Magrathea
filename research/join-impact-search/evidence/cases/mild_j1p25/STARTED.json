@@ -1,0 +1,35 @@
+{
+  "argv": [
+    "wsl.exe",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "env",
+    "TMPDIR=/mnt/d/Codex/tmp",
+    "TOI_DEEP_CURVE=/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/mild_j1p25/thermal.csv",
+    "TOI_DENSITY_BACKEND=path",
+    "timeout",
+    "900",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/initializer/gradient_planet_cap32",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/mild_j1p25/profile.csv",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/results/mild_j1p25/OUT.csv",
+    "normal",
+    "8.04",
+    "0.2991",
+    "smooth",
+    "0.9931770186274658",
+    "0.9961770186274658",
+    "100000",
+    "1000000"
+  ],
+  "binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "case_id": "mild_j1p25",
+  "host_start": "2026-12-26T18:53:12+0800",
+  "input_hashes": {
+    "profile_csv": "e2699a95dc81fae63d7ebcd8803f429847ddd0f8c5b46b3d3123b5b5b9878b97",
+    "thermal_csv": "e96e1a6e60dc50b6d8cd71b61a51472863b0453ea1c675ba732d65bdd26d41d6",
+    "thermo_csv": "3d66ae65f3eb5f616b233da40f64f5bb00cdb8cac861f2bfa23666370a91c6bc"
+  },
+  "status": "RUNNING",
+  "timestamp": 1798282392.8065362
+}

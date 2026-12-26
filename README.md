@@ -1,3 +1,5 @@
+Current branch research/join-impact-search: Stage1 independently accepted; Stage2 bounded conditional search in progress. [Results, principles, manual example](research/join-impact-search/README.md).
+
 Current branch research/native-thermal-coupling: forward native models with same-source deep thermal/density curves, smooth composition gradients and bounded initialization32. See [principles, checked results and manual commands](research/native-thermal-coupling/README.md). Personal progress is local-only; no Zotero/shared-handoff updates.
 
 Current branch research/composition-thermal-path: composition-coupled thermal ODE now computes to700GPa; local/deep independent checks pass. See [principles, data and manual run](research/composition-thermal-path/README.md). Whole-planet coupling is next.

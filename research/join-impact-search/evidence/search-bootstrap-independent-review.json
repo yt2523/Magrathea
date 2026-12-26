@@ -1,0 +1,51 @@
+{
+  "verdict": "PASS_ACTUAL_BOOTSTRAP_AND_ROUND00_CONNECTION_CONDITIONAL_BENCHMARK",
+  "blocking_findings": [],
+  "scope": "Reviewed current prepare_search.py, actual immutable 25 prepared inputs/bootstrap evidence, common warm records, round00 state and selector connection. No generic automatic controller certification.",
+  "identity": {
+    "prepare_search.py": "a1e8f6ebbebf2c79db119b680cbcd5eb246158b2a1936d5435fd8b8662aa6979",
+    "feedback_select.py": "b9b92a7e6136e7256aeee3cce2bd61b223f6d546527e3c42e6831d25bb7f3350",
+    "study_runner.py": "d6659423406ebbdeffc711bf2b95561e1208d0923e179d45b9f4d92efb961c6c",
+    "search\\manifest.json": "580cb8c51b9903527be1bcf36c4f1e0b7ee2c6415711ca90e5af878c8fc7cea1",
+    "search\\prepared-grid.json": "9afca6b0dea01c13ef21cea717eeb703a902023a940a68dbe07c7cdab106ed8f",
+    "search\\decisions\\round_00.json": "2e76940f33fedd6115c4a9941a4ad8fba122983ac32deb1f268ebefcdc4a8fd8",
+    "search\\PROTOCOL.md": "fbba6307977ca71151ea6a428e94232fb310d57627a3f32f797d2ec6a1efc919",
+    "builder\\UNACCEPTED-controller-preflight.json": "2145f05ada9e1c19af16b8003d409b23db3a623d0c0fe425d85139bb5806b1bb"
+  },
+  "checks": [
+    "Read current repaired source: real hashes.config, full sorted-config semantics, required actual thermal/profile/thermo hashes and prepared case semantics are verified. Missing expected hashes no longer silently bypass checks; T_K column is correct.",
+    "Independently re-executed read-only _verify_config, _verify_prepared_reuse, _verify_warmstart and finite-table phase classification for all25 current nodes. No runner.prepare/main/thermal/native/controller executed.",
+    "Manifest/protocol/bootstrap source hashes match actual files; 25 config numeric Z-law constructions and original prepared-file identities were also independently checked in preceding review.",
+    "All25 current finite deep-thermal screens reproduce NO_WITNESS, null negative witness, exact report counts and pressure bound87.59472511187211GPa; no PRESCREEN_REJECT is inserted.",
+    "Round00 state_before contains exactly the two shared measured warm observations; selectorsuggest reproduces exact decision requesting nine even-index coarse seeds. Both warm endpoints sit at i1 and therefore do not overlap the nine coarse nodes.",
+    "All status/R rules are valid; no unknown observation is filled and all physical-certification flags remain false.",
+    "UNACCEPTED-controller-preflight.json explicitly excludes the rejected large controller; audited path is runner CLI plus pure selector with recorded deterministic orchestration/data acceptance."
+  ],
+  "warm_identity": {
+    "strong": "Historical raw SHA verified; newly prepared curve is byte/numeric identical to historical feedback-pilot/amp025.csv.",
+    "uniform": "Historical raw SHA verified. New grid_g1_b0 curve is bound by manifest expected SHA, but original A-primary inputs/deep-A.csv has slightly shifted pressure discretization. Both1->700GPa and same uniformZ; same-lnP interpolation maximum relative T3.4310364616096933e-7 and rho6.344525727008943e-8. Do not call these original/new input bytes identical. Shared use of this already accepted historical warm is acceptable for this conditional coarse numerical benchmark; no new native cost assigned.",
+    "cost": "Historical native cost kept separate for both arms; zero new warm native calls."
+  },
+  "cost_evidence": {
+    "original_25_thermal_wall_sum_seconds": 132.92938804626465,
+    "bootstrap_elapsed_seconds": 0.3306751251220703,
+    "bootstrap_recomputed_thermal": false,
+    "prescreen_negative_count": 0,
+    "phase_prescreen_native_savings": 0,
+    "interpretation": "Original thermal wall sum is a cost sum with concurrent jobs, not campaign elapsed. Bootstrap elapsed is verified-input reuse and finite-screen overhead, not a new thermal solve or native speedup."
+  },
+  "limitations_and_followups": [
+    "NO_WITNESS covers sampled candidate-own deep thermal nodes within the proven bound, not every depth, shallow region, continuous path, ternary mixture or full physical viability.",
+    "The present prepare helper uses a fixed trusted task manifest. Its unpacked native/thermal/provider hashes are not all compared against current files in reuse helper, and path handling is not a general hardened service. Actual file/source identities have been directly reviewed here; runner run must continue binding current executable/input identities.",
+    "The type annotation for _receipt_hashes still says four strings although it returns five; runtime behavior is correct, a nonblocking typing/documentation issue.",
+    "Existing prepared-grid repeat-run shortcut keys only on manifest and runs late; do not use it to claim a newly updated source/report when old report remains. Current report source hash matches current source, so this actual bootstrap is valid.",
+    "Each real next batch still requires source-bound receipts, independent profile/budget checks, honest UNKNOWN mapping and a frozen state_before/decision before execution. This review does not validate future result conversion or cost tables in advance.",
+    "No candidate rejected in this slice: any eventual lower native count belongs to adaptive selection, with shared-pool work accounting distinguished from independently measured end-to-end wall acceleration."
+  ],
+  "reviewer_actions": {
+    "native_calls": 0,
+    "thermal_calls": 0,
+    "production_edits": 0,
+    "zotero_writes": 0
+  }
+}

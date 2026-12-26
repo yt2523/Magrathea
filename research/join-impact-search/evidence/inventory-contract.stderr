@@ -1,0 +1,10 @@
+test_frozen_shell_inventory (__main__.InventoryContract.test_frozen_shell_inventory) ... ok
+test_invalid (__main__.InventoryContract.test_invalid) ... ok
+test_no_mutation_or_clamping (__main__.InventoryContract.test_no_mutation_or_clamping) ... ok
+test_sign_and_shape (__main__.InventoryContract.test_sign_and_shape) ... ok
+test_zero_change (__main__.InventoryContract.test_zero_change) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

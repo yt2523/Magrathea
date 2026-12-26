@@ -1,0 +1,40 @@
+{
+  "verdict": "PASS_PURE_SELECTOR_CONDITIONAL_FINITE_GRID_PROTOCOL",
+  "reviewer": "Independent Codex read-only review; no implementation changes and no thermal/native calls",
+  "blocking_findings": [],
+  "identity": {
+    "feedback_select.py": "b9b92a7e6136e7256aeee3cce2bd61b223f6d546527e3c42e6831d25bb7f3350",
+    "test_selector_contract.py": "1723ee5f40df5cfbd2ca80b893845c1aa1e5b4f5abc818f6f37dc3773a20a6f4",
+    "selector-contract.stderr": "7e574dcbd5cbe101b2c1612cfd0795f60cc311460996a7dcc3264074644c62af",
+    "search\\PROTOCOL.md": "fbba6307977ca71151ea6a428e94232fb310d57627a3f32f797d2ec6a1efc919",
+    "builder\\feedback_select.py": "5e8a0337a8e91eb2b9ed50940ea15350b983c51dbb8d41c9a320233778faac85",
+    "builder\\selector-fix.json": "e9af0853bc04bc007f0879443463197f2e77096da034b38e27852c3e5e0979fa",
+    "builder\\selector-predictfix.json": "310d63d6fedf54c4768b1f79a96b1fa086544b5cc4f49944848a1e1cab77916a",
+    "builder/selector-fix-normalized.json": "1b6717d7847be1f138a78fab95e1cffb3f92cf752ec278ebe9a07e05690eef23"
+  },
+  "verified_protocol": [
+    "Exactly 25 distinct declared index coordinates and IDs, observations are an arbitrary validated subset; deterministic sorted selection independent of node input order.",
+    "Always requests missing 3x3 even-index global seeds first, then all four odd-index coarse-cell centers irrespective of same-sign corner radii.",
+    "Each coarse cell uses four corners plus its measured center. UNKNOWN, status transitions, either inclusive radius threshold crossing, or center bilinear discrepancy above radius_resolution marks the cell.",
+    "Refinement requests all remaining predeclared fine-grid nodes in marked cells; never creates new coordinates or invokes computation.",
+    "Observed NUMERICAL_OK radius is returned as measured; observed UNKNOWN or PRESCREEN_REJECT is never overwritten by a prediction. Unobserved nodes get PREDICTED_ONLY only with four numerical enclosing corners, otherwise UNKNOWN.",
+    "All returned measured or predicted states retain physical_equilibrium_certified=false; selection retains continuous_region_certified=false and explicit observed_unknown_count. DONE means finite algorithm stopped, not absence of unknowns or complete continuous coverage.",
+    "R threshold inclusivity matches comparison interval; center interpolation uses correct corner orientation and midpoint mean. No slope or same-sign argument prunes before centers."
+  ],
+  "tests": {
+    "independent_rerun": "python -B test_selector_contract.py: 13 tests PASS, exit0",
+    "additional_independent_synthetic": "PRESCREEN_REJECT transition, curvature-only trigger, upper threshold crossing and nonnumeric-corner prediction tested directly; all PASS",
+    "physical_calls": 0
+  },
+  "patch_review": {
+    "final_source": "Final source contains the intended subset-observations, missing-corner guard, exact-threshold refinement, completed-refinement termination, unknown-count and observed-unknown preservation fixes. These are contract corrections, not scientific algorithm changes.",
+    "replay_limitation": "RESOLVED: independent normalized-text replay removes the first and last lines only when each starts with a code fence. All 10 selector-fix replacements and the one selector-predictfix replacement match exactly once; result equals final feedback_select.py normalized text exactly. Earlier reviewer attempted unconditional last-line removal and produced a spurious parse error; corrected after inspecting the actual boundary convention."
+  },
+  "controller_contract_and_limits": [
+    "Map robust candidate-specific physical prescreen conflicts to PRESCREEN_REJECT and unresolved numerical/provider/inventory states to UNKNOWN; preserve full source statuses outside this compressed selection interface. Additional physics tags on NUMERICAL_OK are not read by this module.",
+    "Warm-start identity and same-model coordinates, actual budget checks, prescreen witness validity, frozen batch records, cost accounting and offgrid validation are controller responsibilities, not certified by the pure selector.",
+    "A cell with all five sampled points PRESCREEN_REJECT may stop locally, and narrow unsampled islands remain possible; this finite heuristic is acceptable only with the frozen finite-grid reference/offgrid checks and no continuous completeness claim.",
+    "Predictions use enclosing coarse corners even after refinement, not a higher-resolution fitted surface; measured-node outputs remain measured. Offgrid prediction/validation needs its own specified interpolation outside this node-ID-only function.",
+    "No measured speedup or scientific allowed-area claim is established by these synthetic selector tests."
+  ]
+}

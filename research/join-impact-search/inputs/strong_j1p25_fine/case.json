@@ -1,0 +1,13 @@
+{
+  "Fe": 0.2991,
+  "M": 8.04,
+  "Zin": 0.9995300370474953,
+  "Zout": 0.9745300370474953,
+  "dlnP": 0.0025,
+  "eta": 0.01,
+  "id": "strong_j1p25_fine",
+  "join_GPa": 1.25,
+  "kind": "TEST_JOIN_ASSUMPTION_SENSITIVITY_NOT_RCB_FIT",
+  "precision": "normal",
+  "target_gas_fraction": 0.003
+}

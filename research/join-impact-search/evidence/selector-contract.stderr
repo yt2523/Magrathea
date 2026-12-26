@@ -1,0 +1,18 @@
+test_bad_states_rejected (__main__.SelectorContract.test_bad_states_rejected) ... ok
+test_completed_refinement_terminates (__main__.SelectorContract.test_completed_refinement_terminates) ... ok
+test_constant_model_done_prediction_not_actual (__main__.SelectorContract.test_constant_model_done_prediction_not_actual) ... ok
+test_exact_boundary_refines (__main__.SelectorContract.test_exact_boundary_refines) ... ok
+test_global_centers_even_when_corners_same (__main__.SelectorContract.test_global_centers_even_when_corners_same) ... ok
+test_initial_global_seeds (__main__.SelectorContract.test_initial_global_seeds) ... ok
+test_missing_corners_predict_unknown (__main__.SelectorContract.test_missing_corners_predict_unknown) ... ok
+test_narrow_center_branch_not_silently_discarded (__main__.SelectorContract.test_narrow_center_branch_not_silently_discarded) ... ok
+test_no_physical_or_continuous_certification (__main__.SelectorContract.test_no_physical_or_continuous_certification) ... ok
+test_observed_unknown_never_filled_with_interpolation (__main__.SelectorContract.test_observed_unknown_never_filled_with_interpolation) ... ok
+test_order_deterministic (__main__.SelectorContract.test_order_deterministic) ... ok
+test_prescreen_has_no_radius (__main__.SelectorContract.test_prescreen_has_no_radius) ... ok
+test_unknown_corner_forces_exploration (__main__.SelectorContract.test_unknown_corner_forces_exploration) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK

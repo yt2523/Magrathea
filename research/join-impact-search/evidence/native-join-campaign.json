@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "id": "uniform_j0p8",
+      "exit": 0
+    },
+    {
+      "id": "uniform_j1p25",
+      "exit": 0
+    },
+    {
+      "id": "mild_j0p8",
+      "exit": 0
+    },
+    {
+      "id": "mild_j1p25",
+      "exit": 0
+    },
+    {
+      "id": "strong_j0p8",
+      "exit": 0
+    },
+    {
+      "id": "strong_j1p25",
+      "exit": 0
+    }
+  ],
+  "wall_seconds": 374.93887853622437,
+  "new_native_starts": 6,
+  "old_grid_reruns": 0
+}

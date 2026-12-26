@@ -1,0 +1,35 @@
+{
+  "argv": [
+    "wsl.exe",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "env",
+    "TMPDIR=/mnt/d/Codex/tmp",
+    "TOI_DEEP_CURVE=/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/uniform_gashi/thermal.csv",
+    "TOI_DENSITY_BACKEND=path",
+    "timeout",
+    "900",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/initializer/gradient_planet_cap32",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/prepared/uniform_gashi/profile.csv",
+    "/mnt/d/Codex/downloads/toi732c-join-impact-search-20261226/results/uniform_gashi/OUT.csv",
+    "normal",
+    "8.04",
+    "0.2991",
+    "smooth",
+    "0.9953631045798259",
+    "0.9953631045798259",
+    "100000",
+    "1000000"
+  ],
+  "binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "case_id": "uniform_gashi",
+  "host_start": "2026-12-26T18:59:39+0800",
+  "input_hashes": {
+    "profile_csv": "fdb7a804a61d4f803d766cc342caa97173493160bff6edc25b717f88193aec8c",
+    "thermal_csv": "1b76dcbdaa8762eae8ab6ee4186db87556bd2c8bb9b2e483edb0192cf8d91df0",
+    "thermo_csv": "3b818d5f9798bdfd443470b34f5320085193d689b3fd7cd3eed374b8c16a41c2"
+  },
+  "status": "RUNNING",
+  "timestamp": 1798282779.8789794
+}
