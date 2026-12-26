@@ -1,0 +1,21 @@
+{
+  "scope": "STABLE_PARAMETERIZED_DEEP_GRADIENT_MODEL_NOT_FULL_ENERGY_FLUX",
+  "M": 8.04,
+  "Fe": 0.2991,
+  "target_global_water_fraction": 0.6979,
+  "comparison_water_budget_tolerance": 1e-05,
+  "zout": 0.9931770186274658,
+  "zin": 0.9961770186274658,
+  "amplitude": 0.003,
+  "shape": "smooth",
+  "Plo_Pa": 10000000000.0,
+  "Phi_Pa": 100000000000.0,
+  "Pstart_Pa": 1000000000.0,
+  "Tstart_K": 1258.359116298232,
+  "Pend_Pa": 700000000000.0,
+  "eta": 0.01,
+  "selection": "Offset centered using archived primary mass integral; actual new budget derived/verified, not claimed exact before solve",
+  "baseline_mass_weighted_shape": 0.8475900718168379,
+  "thermal_law": "nablaT=nabla_ad+eta*B; B=(partiallnrho/partialZ)_PT/(alpha*T)*dZ/dlnP",
+  "known_limits": "outerprescribedTP/EOSseam/Hephase/fullflux unknown; construction stableifB>=0 and0<=eta<1"
+}

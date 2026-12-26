@@ -1,0 +1,8 @@
+{
+  "actual_deep_rows": 136751,
+  "independent_exact_EOS_samples": 192,
+  "max_relative_stored_density_error": 1.708147356893619e-08,
+  "worst_pressure_GPa": 124.44982811926697,
+  "acceptance": 0.0005,
+  "provenance": "Captured stdout of completed check_native_source results/A-refined-tight/OUT.csv command; no planet rerun"
+}

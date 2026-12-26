@@ -1,0 +1,37 @@
+{
+  "uniform-regression": {
+    "rows": 1313,
+    "Tend_K": 4004.3428843975926,
+    "Zout": 0.9957197888429162,
+    "Zin": 0.9957197888429162,
+    "min_B": 0.0,
+    "max_B": 0.0,
+    "min_normalized_L": 0.0,
+    "max_normalized_L": 0.0,
+    "min_density_discriminant_D": 0.0
+  },
+  "gradient-coarse": {
+    "rows": 1313,
+    "Tend_K": 4020.0305589974787,
+    "Zout": 0.9931770186274658,
+    "Zin": 0.9961770186274658,
+    "min_B": 0.0,
+    "max_B": 0.07617924484646911,
+    "min_normalized_L": 0.0,
+    "max_normalized_L": 0.07541745239800442,
+    "min_density_discriminant_D": 0.0
+  },
+  "gradient-fine": {
+    "rows": 2624,
+    "Tend_K": 4020.030545688809,
+    "Zout": 0.9931770186274658,
+    "Zin": 0.9961770186274658,
+    "min_B": 0.0,
+    "max_B": 0.07617946212881278,
+    "min_normalized_L": 0.0,
+    "max_normalized_L": 0.07541766750752464,
+    "min_density_discriminant_D": 0.0
+  },
+  "gradient_refinement_relative_Tend": 3.310589136162889e-09,
+  "uniform_endpoint_difference_K": -1.2793484529538546e-06
+}

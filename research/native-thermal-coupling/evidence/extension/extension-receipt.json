@@ -1,0 +1,10 @@
+{
+  "reason": "Legacy-density control could not initialize within700GPa TP domain; actual extra thermal calculation, no extrapolation",
+  "original_deep_and_TP_all_nodes_prefix_preserved": true,
+  "new_thermal_nodes": 72,
+  "Tend_K": 4640.582547257457,
+  "Pend_GPa": 999.9999999999991,
+  "water_root_bracket_upper_changed_only_kg_m3": 8000,
+  "EOS_formulas_fitter_and_fit_coefficients": "UNCHANGED",
+  "source_sha256": "b8e9e07354fc862596415399f44f183c5ffde44f9e4c8ad083f154dae5c9e996"
+}

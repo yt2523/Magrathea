@@ -1,0 +1,84 @@
+{
+  "verdict": "PASS_STAGE2_NUMERICAL_REFINEMENT_AND_DIAGNOSTIC_DECOMPOSITION",
+  "new_planet_runs_by_reviewer": 0,
+  "cases": [
+    {
+      "name": "A-primary",
+      "R_Earth": 2.283461112380699,
+      "rows": 85682,
+      "fit": {
+        "R": 1.4714255437745441e-08,
+        "P": -2.7838492825690528e-08,
+        "T": -1.167782956571333e-08
+      },
+      "base_GPa": 632.3391369348691
+    },
+    {
+      "name": "A-refined-tight",
+      "R_Earth": 2.2834611545354573,
+      "rows": 153067,
+      "fit": {
+        "R": 7.196667114443949e-09,
+        "P": -8.714313978559543e-09,
+        "T": -3.966341023866716e-09
+      },
+      "base_GPa": 632.3391018256415
+    },
+    {
+      "name": "A-control-extended",
+      "R_Earth": 2.26940426964878,
+      "rows": 85734,
+      "fit": {
+        "R": -8.034315862774478e-08,
+        "P": 1.4759604429763956e-07,
+        "T": 5.5301958642295834e-08
+      },
+      "base_GPa": 634.5364086876173
+    }
+  ],
+  "effects_recomputed": {
+    "thermal_input_effect_in_legacy_density_model": -0.014421830643527311,
+    "density_provider_effect_on_same_new_T": 0.014056842731918984,
+    "net_effect": -0.00036498791160832766,
+    "refinement_abs_deltaR": 4.21547583506765e-08
+  },
+  "extension_verified": {
+    "original_profile_and_jointcurve_node_strings_preserved": true,
+    "resume_onlywaterupperrootbracket6000to8000": true,
+    "extra_tail_nodes": 72,
+    "failed_initialcontrolpreserved": true,
+    "successful_extendedcontrolactual_base_below700": true
+  },
+  "refined_source_audit_record": {
+    "actual_deep_rows": 136751,
+    "independent_exact_EOS_samples": 192,
+    "max_relative_stored_density_error": 1.708147356893619e-08,
+    "worst_pressure_GPa": 124.44982811926697,
+    "acceptance": 0.0005,
+    "provenance": "Captured stdout of completed check_native_source results/A-refined-tight/OUT.csv command; no planet rerun"
+  },
+  "control_annotation_required": {
+    "actual_density_seam_applied": false,
+    "actual_stored_join_relative_density_difference": 5.551115123125783e-15,
+    "raw_meta_join_density_change_minus4p345percent": "CounterfactualcomparisonofnewvsoldEOS,NOTapplieddensityjumpinlegacybackend.",
+    "raw_check_join_classification": "Mustreadwiththisannotation; controlactualjoinisNOT_APPLIED_DIAGNOSTIC_BACKEND. Rawcheckandmeta preserved."
+  },
+  "blocking_findings": [],
+  "limitations": [
+    "Path-dependent diagnosticthermal/densityeffects partlycancel; tiny net\u0394RdoesnotshowEOSequivalence orsmallindividualmodeluncertainty.",
+    "Refinementchangescurveandnativeprecisiontogether,not separatelyidentifiederrors.",
+    "Primary/refinedhaveartificialinwardEOSdensityinversion; controlhasNOappliednewdensityseam.",
+    "Existingbaselinearchivedinputreused,notrerun; decompositionconditional onitsmatchingbudget.",
+    "Extendedtailonlysolvesinitializationcoverage; actualsuccessfulvolatilebase634.536GPa beloworiginal700doesnotrequireusingtailinthefinalacceptedvolatilemodel.",
+    "Noobservationalposterior/fullphase/He/fluxcertification."
+  ],
+  "gradient_plan_review": {
+    "math": "NoobstructionforconditionalparameterizedstaticclosurewithpositivealphaT,chiZ*Zprime>=0,0<=eta<1.",
+    "normalized_L": "nabla_ad-nabla_T+B=(1-eta)*B",
+    "density_discriminant_D": "chi_T*(nabla_T-nabla_ad)+chi_Z*Zprime=alpha*T*(1-eta)*B",
+    "must_not_mix_L_and_D_magnitudes": true,
+    "budget": "Oldprimarymassweightcenteringisinitialguess; newactualspeciesmassintegral mustsatisfydeclared1e-5 budgetor adjustoffsetbeforelikeforlikeRcomparison.",
+    "scope": "NotconstanttotalentropyunderZgradient,norflux/doublediffusive/ternaryequilibriumcertificate."
+  },
+  "next_step": "Proceedalreadyauthorizedgradientunit/FD/domaingates,thenboundedrealgradientcasewithactualmassbudgetcheck."
+}

@@ -1,0 +1,14 @@
+{
+  "baseline_reused_R": 2.2838261002923073,
+  "new_T_legacy_density_R": 2.26940426964878,
+  "new_T_same_source_density_R": 2.283461112380699,
+  "refined_R": 2.2834611545354573,
+  "thermal_input_effect_in_legacy_density_model": -0.014421830643527311,
+  "density_provider_effect_on_same_new_T": 0.014056842731918984,
+  "net_effect": -0.00036498791160832766,
+  "refinement_abs_deltaR": 4.21547583506765e-08,
+  "interpretation": "path-dependent diagnostic decomposition, not independent Gaussian errors or proof EOS equivalent",
+  "true_native_launches": 4,
+  "accepted_results": 3,
+  "initialization_failures_preserved": 1
+}

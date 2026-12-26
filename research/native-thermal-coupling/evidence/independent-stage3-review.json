@@ -1,0 +1,69 @@
+{
+  "verdict": "PASS_STAGE3_PARAMETERIZED_GRADIENT_PRIMARY_NUMERICAL",
+  "scope": "One real fixedM/core, pressuredependentZ representative with adoptedstatic thermalclosure; coarse/nativefeedback runs pending, notgeneralphysicalarea ortransportcertification.",
+  "new_planet_runs_by_reviewer": 0,
+  "R_Earth": 2.2854516719562388,
+  "deltaR_from_uniform_primary": 0.001990559575539841,
+  "actual_global_water_fraction_recomputed": 0.6978999253064252,
+  "actual_global_gas_fraction_recomputed": 0.0030000746935750157,
+  "water_budget_error": -7.469357476974636e-08,
+  "analyticZ_allvolatile_max_abs": 1.1102230246251565e-16,
+  "actual_deep_curve_errors": {
+    "T_relative": 1.1102230246251565e-15,
+    "rho_relative": 8.881784197001252e-16,
+    "Z_abs": 2.609919946827688e-09
+  },
+  "raw_fit_normalized": {
+    "R": 3.262783330374752e-07,
+    "P": -5.683004441101128e-06,
+    "T": -1.1573544755177991e-06
+  },
+  "actual_stability_record": {
+    "actual_deep_rows": 136847,
+    "exact_EOS_actual_profile_samples": 192,
+    "max_rho_source_error": 1.9899413450374936e-08,
+    "max_abs_table_vs_target_nabla": 0.00031363744541368366,
+    "min_table_normalized_L": -0.00031042485713400625,
+    "min_target_normalized_L": 0,
+    "min_target_density_discriminant_D": 0,
+    "max_target_N2_sminus2": 1.2869829686597056e-07,
+    "resolved_stable_samples": 69,
+    "marginal_with_interpolation_resolution_samples": 123,
+    "known_unstable_target_samples": 0,
+    "full_physical_certification": false
+  },
+  "thermal_FD_record": {
+    "all_diagnostic_rows": 2624,
+    "independent_FD_samples": 192,
+    "active_gradient_FD_samples": 67,
+    "chi_relative_error": 7.723510719870319e-11,
+    "delta_relative_error": 4.699026714627408e-06,
+    "B_relative_error": 4.047370079751644e-06,
+    "min_normalized_L_FD": -5.551115123125783e-17,
+    "min_density_discriminant_D_FD": -1.2006096617049199e-17,
+    "max_midpoint_ODE_relative_residual": 2.475426018277993e-06
+  },
+  "verified": [
+    "Source/binary/jointcurve/profile identities match native receipt.",
+    "All152856savedstates finitepositiveP/T/rho andm/rordering;563core/136847deep/15446outercounts confirmed.",
+    "AllvolatileanalyticZ independentlyrecomputed smooth3t\u00b2\u22122t\u00b3 matches; speciesmassintegral recomputed andtargetwaterbudget within1e-5.",
+    "All136847deepstates compared independently toT-lnP,lnrho-lnP,andZ-lnP path;192actualsourceEOS auditinspected fromharness/record.",
+    "FixedZlimitingcase/192thermalFDsource results inspected; gradienttargetformula hascorrectchiZ/delta/B,normalizedL vsdensityD.",
+    "Heapallocationfix inspected: queryusesonlybracketingnodevalues; unusedvectorhelperdefinitions arenotonquerypath."
+  ],
+  "blocking_findings": [],
+  "annotations": [
+    "check.jsondeep_stabilitypendinglabel isstale; separate actual-stability-audit.jsonrecords completed sampled replay.",
+    "chiZ0inoriginaldiagnosticoutsidegradientis SKIPPED_PLACEHOLDER,nottruezeroEOScompositionderivative.",
+    "TargetL/Dnonnegative byadoptedconstruction; finiteactualtabulatedTprofilehas minL\u22120.0003104, so doNOTclaimtablepointwise strictstability. Classificationtoleranceexplicitlyusesmeasuredinterpolationdiscrepancy.",
+    "Resolvedstable69/marginal123 classificationsare192sampleonly; N\u00b2reportedistargetlocaldiagnostic,notproofglobalstability."
+  ],
+  "limitations": [
+    "OuterprescribedTP,artificialEOSseam,He/ternary/phaseanddouble-diffusionstillunvalidated.",
+    "nablaT=nablaad+etaB isadoptedstaticparameterization,notcompleteenergyfluxorconstantbackgroundentropy.",
+    "Noobservationalposterior/feasiblearea/searchspeedup certified; all4cheapbinaryslices had0knownconflicts so no measuredsavednativecalls.",
+    "PrimarysourceEOSfituncertaintyretained; gradientanduniformdifference includeschangeddistribution/thermalpath andseam,notisolateduniquephysicaleffect.",
+    "Coarse-andfeedbacknativecomparisonsstillpending; noadditionalplanetperformedbyreviewer."
+  ],
+  "next_step": "Usealreadyrunningcoarsecomparison andboundedstrongfeedback results; classifyandverifyactualbudgets beforefurtherstages."
+}

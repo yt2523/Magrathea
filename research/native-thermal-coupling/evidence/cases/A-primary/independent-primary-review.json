@@ -1,0 +1,56 @@
+{
+  "verdict": "PASS_PRIMARY_PARTITIONED_THERMAL_STRUCTURE_NUMERICAL",
+  "scope": "OnefixedZforwardnative representative; refinement/controlpending; notphysicalequilibriumseamcertification.",
+  "reviewer_new_planet_runs": 0,
+  "R_Earth": 2.283461112380699,
+  "rows": 85682,
+  "regions": {
+    "core": 563,
+    "deep": 69673,
+    "outer": 15446
+  },
+  "independent_outer_table_AVL_max_relative": 6.661338147750939e-16,
+  "independent_deep_T_max_relative": 9.769962616701378e-15,
+  "independent_deep_density_max_relative": 8.881784197001252e-16,
+  "fit_normalized": {
+    "R": 1.4714255437745441e-08,
+    "P": -2.7838492825690528e-08,
+    "T": -1.167782956571333e-08
+  },
+  "base_GPa": 632.3391369348691,
+  "seam_outward_state_differences": {
+    "R_earth": 0.0,
+    "M_earth": 0.0,
+    "P_GPa": -2.1760371282653068e-14,
+    "T_K": -6.59383658785373e-12
+  },
+  "join_density_change": -0.04345136554578877,
+  "source_audit_record": {
+    "actual_deep_rows": 69673,
+    "independent_exact_EOS_samples": 192,
+    "max_relative_stored_density_error": 7.188260386925549e-08,
+    "worst_pressure_GPa": 288.159994770144,
+    "acceptance": 0.0005
+  },
+  "table_identities": {
+    "D:\\Codex\\downloads\\subneptune-research-workflow\\tabulated\\ChabrierHHe0275.txt": "6ccb48b3070fd0045a4dffd410d96bdf228df356d13a12537ad38f1613ee6fcb",
+    "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\native-build\\backend\\tabulated\\AQUA.txt": "c493e0fb214bef945dacb3abf076c4f11b8c27b58aa9d174c293947236db5768"
+  },
+  "verified": [
+    "Source/binary/inputreceipt hashesmatch; schema-viewonlydropslastcolumn,allremainingstringssame.",
+    "All85682rowsfinitepositiveP/T/rho,m/rordering,storedEOSreevaluation and563Fe_hcpidentitieschecked.",
+    "All15446outerstatesindependentlyrecomputedfromactualHHe/AQUAtables usingnativefloatloadedaxes linearP/T bilinear interpolationthenAVL. HHeWSLsymlinktargetresolvedread-only.",
+    "All69673deepstates independentlycompared toT-lnP/lnrho-lnPjointcurve.",
+    "RawfitR/P/T recomputedbelowfrozen fit_eps_rel; seamP/T/m/rcontinuous.",
+    "Existingchecker fullresult and192exactdeepEOSsourceaudit inspected; nofreshplanet/sourceharnessrun."
+  ],
+  "blocking_findings": [],
+  "limitations": [
+    "Artificialinwarddensitydrop4.345% isnotrealphase transition andnotphysicalcertification, evenifRinsidecomparisoninterval.",
+    "CoreEOSindependentphysicalformulanotrederived; corestored/nativechecks only.",
+    "DeepfixedZthermalclosureconditional,outerTPprescribed/coreclosureunchanged;He/phase/wholetransportnotcertified.",
+    "Thermal-sourcefidelityuncertaintyretained; primaryalone cannotfinishrefinement/modelcontrol.",
+    "check.jsonpending-sourcefield isstale; separatesource-audit.jsonsupersedesit."
+  ],
+  "next_step": "Reviewalreadyrunningrefined/tight andlegacydiagnostic beforeboundedseamsensitivity."
+}

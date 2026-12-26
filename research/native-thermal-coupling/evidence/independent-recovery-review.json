@@ -1,0 +1,97 @@
+{
+  "verdict": "PASS_INITIALIZER_CAP32_RECOVERY_AND_STAGE3_REFINEMENT_NUMERICAL",
+  "reviewer_new_planet_runs": 0,
+  "source_changes": [
+    "src\\hydro.cpp"
+  ],
+  "exact_removed_line": "    RadiusBracket bracket = find_radius_bracket(lambda, Rp, 10);",
+  "exact_added_line": "    RadiusBracket bracket = find_radius_bracket(lambda, Rp, 32);",
+  "regression_record": {
+    "scope": "SYNTHETIC_INITIALIZER_TEST_ONLY",
+    "passed": 8,
+    "narrow_domain_trials_cap10": 10,
+    "narrow_domain_trials_cap32": 17
+  },
+  "cases": [
+    {
+      "name": "gradient-amp025-cap32",
+      "R": 2.3001067588247865,
+      "rows": 85786,
+      "fit": {
+        "R": 5.988526450925538e-07,
+        "P": -1.1620418815028013e-06,
+        "T": -4.1908827646938354e-07
+      },
+      "water_error": -5.05513011728187e-06,
+      "base_GPa": 636.5955165102881,
+      "initializer_log": []
+    },
+    {
+      "name": "A-control-cap32",
+      "R": 2.269403977467662,
+      "rows": 85730,
+      "fit": {
+        "R": 2.1587619478788838e-07,
+        "P": -4.409444539845864e-07,
+        "T": -1.512260464927887e-07
+      },
+      "water_error": 9.35918009759007e-14,
+      "base_GPa": 634.5368848725034,
+      "initializer_log": []
+    },
+    {
+      "name": "gradient-coarse",
+      "R": 2.2854518622234914,
+      "rows": 85733,
+      "fit": {
+        "R": -2.787456286614613e-07,
+        "P": -4.445881790514169e-06,
+        "T": -6.642067633376602e-07
+      },
+      "water_error": -7.48286461682568e-08,
+      "base_GPa": 632.8397069671898,
+      "initializer_log": []
+    }
+  ],
+  "gradient_coarse_minus_fine_R": 1.902672526199467e-07,
+  "comparison_R_goal": 0.001,
+  "cap32_control_minus_extendedcontrol_R": -2.9218111796680546e-07,
+  "strong_actual_source_stability_record": {
+    "actual_deep_rows": 69783,
+    "exact_EOS_actual_profile_samples": 192,
+    "max_rho_source_error": 2.4402627007980016e-07,
+    "max_abs_table_vs_target_nabla": 0.0006133666528136406,
+    "min_table_normalized_L": -0.0006133666528136406,
+    "min_target_normalized_L": 0,
+    "min_target_density_discriminant_D": 0,
+    "max_target_N2_sminus2": 9.806017848174703e-07,
+    "resolved_stable_samples": 69,
+    "marginal_with_interpolation_resolution_samples": 123,
+    "known_unstable_target_samples": 0,
+    "full_physical_certification": false
+  },
+  "campaign_accounting": {
+    "launches": 9,
+    "success": 7,
+    "failures_preserved_no_result": 2
+  },
+  "blocking_findings": [],
+  "verified": [
+    "Allothercopiednative-sourcefilebytesunchanged; onlyhydroinitializerconstant10\u219232. NoEOS,TP,radius-bracketalgorithm orsolvertolerance change.",
+    "Eightanalyticguardregressions inspectedincludingnarrowdomain10fail/17success,multirootandinvalidgaprejection.",
+    "Two700GPa-inputcasesrecoverwithboundedcap32; source/binary/inputhashbindings verified.",
+    "Threeactualresultsparsedallstates finitepositive/ordered/stored\u03c1consistent,rawfit belowfrozentolerance,budgetswithin1e-5.",
+    "Strongactual192sample source\u03c12.44e-7 andtargetstabilityrecord inspected; tableLnegative remainsresolutionlimitation.",
+    "Oldfailedinitializationspreserved noOUT orinventedR; control700recoveryagreesextended1000controlwithin2.93e-7RE.",
+    "Actualcontrolmetadatajoininversion0correct; hypotheticalnew-vsoldjoinvalue mustremaincounterfactualnotactualseam."
+  ],
+  "limitations": [
+    "Finitebracketfindingnotglobalexistence/uniquenessproof; raisingcap improvesinitializedomain search butnotphysics.",
+    "Strongwaterbudgeterror\u22125.055e-6withinapproved1e-5butnotexactbudgetidentity; comparisonsretainthisdifference.",
+    "Strongcasecoarse/table .005 hasnotyetindependentRrefinement; mildgradientcoarsefineRdifference1.90e-7 passescurrent.001goal.",
+    "StrongtargetstaticL/Dstabilityonly192samples,notactualtablepointwisestrictstability; minactualtableL\u2212.000613 retained.",
+    "He/ternary/outerthermal/actualEOSseam unvalidated; nofeasiblearea orposterior.",
+    "Fourcheapamplitudeprescreenshad0knownconflict,so nosavednativecallsorspeedupdemonstrated."
+  ],
+  "next_step": "Archivecaprecoveryandboundedfeedbackevidence; anynextsearchmustretainrealbudget/unknownphase/finiteinitializationstate andcurrenterrorbudget."
+}

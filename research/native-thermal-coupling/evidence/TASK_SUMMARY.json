@@ -1,0 +1,100 @@
+{
+  "scope": "PARTITIONED_EOS_CONDITIONAL_STATIC_MODELS_NOT_FULL_PHYSICAL_CERTIFICATE",
+  "native_starts": 9,
+  "native_successes": 7,
+  "native_failures_preserved": 2,
+  "new_real_native_science_outputs": 7,
+  "old_grid_reruns": 0,
+  "cases": [
+    {
+      "id": "A-control-cap32",
+      "exit_code": 0,
+      "wall_seconds": 154.66005897521973,
+      "has_native_output": true,
+      "CSV_sha256": "5a04523c0f3809d1476f4151bc9b5ec66a965a0195446677982b79abb72f41eb",
+      "R_Earth": 2.269403977467662,
+      "volatile_base_GPa": 634.5368848725034
+    },
+    {
+      "id": "A-control-extended",
+      "exit_code": 0,
+      "wall_seconds": 129.79803442955017,
+      "has_native_output": true,
+      "CSV_sha256": "5004c56cd0bf840b3e3304902fe844dd0a1c9448b161bec76aeccb16a42f55f5",
+      "R_Earth": 2.26940426964878,
+      "volatile_base_GPa": 634.5364086876173
+    },
+    {
+      "id": "A-legacy-density-control",
+      "exit_code": 1,
+      "wall_seconds": 47.97316765785217,
+      "has_native_output": false,
+      "CSV_sha256": null,
+      "R_Earth": null
+    },
+    {
+      "id": "A-primary",
+      "exit_code": 0,
+      "wall_seconds": 133.6226692199707,
+      "has_native_output": true,
+      "CSV_sha256": "7d5bd2768e9321786a36d163864f8e2a992994c26103e77c3aa8d4bc938d5cb8",
+      "R_Earth": 2.283461112380699,
+      "volatile_base_GPa": 632.3391369348691
+    },
+    {
+      "id": "A-refined-tight",
+      "exit_code": 0,
+      "wall_seconds": 499.0903923511505,
+      "has_native_output": true,
+      "CSV_sha256": "8373e9326e2ccdc9394775b99480f982648f48ec2329266b9ec9eb4cc8b7b682",
+      "R_Earth": 2.2834611545354573,
+      "volatile_base_GPa": 632.3391018256415
+    },
+    {
+      "id": "gradient-amp025",
+      "exit_code": 1,
+      "wall_seconds": 45.53959131240845,
+      "has_native_output": false,
+      "CSV_sha256": null,
+      "R_Earth": null
+    },
+    {
+      "id": "gradient-amp025-cap32",
+      "exit_code": 0,
+      "wall_seconds": 140.3270308971405,
+      "has_native_output": true,
+      "CSV_sha256": "18c4fbefb30807b2be02993a194580036d8ddb3383b4c6e547f02cdc3ee459cd",
+      "R_Earth": 2.3001067588247865,
+      "volatile_base_GPa": 636.5955165102881
+    },
+    {
+      "id": "gradient-coarse",
+      "exit_code": 0,
+      "wall_seconds": 135.61820816993713,
+      "has_native_output": true,
+      "CSV_sha256": "3c69b15555962794158b76e708bab8864f0a4b2345a1e67f89c452a7137beaed",
+      "R_Earth": 2.2854518622234914,
+      "volatile_base_GPa": 632.8397069671898
+    },
+    {
+      "id": "gradient-primary",
+      "exit_code": 0,
+      "wall_seconds": 435.23947501182556,
+      "has_native_output": true,
+      "CSV_sha256": "3f3315a9f4017c1cea9eaa9452e64878fa53c91e76e7928b48be377a9fa859d0",
+      "R_Earth": 2.2854516719562388,
+      "volatile_base_GPa": 632.840651123173
+    }
+  ],
+  "recording_policy": "PERSONAL_RESEARCH_LOG.md local only; no Zotero/sharedhandoff writes",
+  "DeepSeek_local_source_transfer": "explicitly authorized by user; no credentials transmitted",
+  "physics_limits": [
+    "artificial shallow/deep EOS seam",
+    "prescribed outerTP",
+    "binaryphase proxy andfinite sampling",
+    "He ternaryunknown",
+    "parameterized thermaltransport",
+    "neutralstability derivative interpolationerrors"
+  ],
+  "speedup_or_feasible_area_claim": false
+}

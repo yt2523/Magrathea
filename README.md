@@ -1,3 +1,5 @@
+Current branch research/native-thermal-coupling: forward native models with same-source deep thermal/density curves, smooth composition gradients and bounded initialization32. See [principles, checked results and manual commands](research/native-thermal-coupling/README.md). Personal progress is local-only; no Zotero/shared-handoff updates.
+
 Current branch research/composition-thermal-path: composition-coupled thermal ODE now computes to700GPa; local/deep independent checks pass. See [principles, data and manual run](research/composition-thermal-path/README.md). Whole-planet coupling is next.
 
 > **Current branch: `research/eos-impact`.** Completed 13 real forward sensitivity solves: quantify the radius impact of H/He density and imposed thermal-gradient perturbations. [Results, assumptions, revised acceptance and manual commands](research/eos-impact/README.md). This closes the sensitivity subtask, not the complete thermal model. Earlier milestones are preserved.

@@ -1,0 +1,66 @@
+{
+  "verdict": "PASS_FOCUSED_MODULE_RELEASE_REVIEW",
+  "scope": "Releaseofalready-reviewedconditionalnative thermal/gradient research module; no new planet calculation or physicalcertification.",
+  "new_native_calls": 0,
+  "source_archive_files_independently_verified": 35,
+  "source_archive_safe_relative_regular_members": true,
+  "raw_success_gzip_profiles_verified": 7,
+  "failed_cases_without_invented_R": 2,
+  "fresh_manual_binary_sha256_independently_verified": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "accepted_cap32_binary_identical": true,
+  "build_script_sha256": "c6ae764e6a2868d325866ba13b59eaba791113f8af9181b3e30d18526cc472f8",
+  "manual_build_record": {
+    "scope": "fresh build and archive identity, no new planet calculation",
+    "manual_build_exit_code": 0,
+    "manual_build_directory": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\manual-release-build",
+    "build_script_sha256": "c6ae764e6a2868d325866ba13b59eaba791113f8af9181b3e30d18526cc472f8",
+    "manual_binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+    "accepted_binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+    "binary_identical": true,
+    "source_archive_files_verified": 35,
+    "raw_cases_verified": 9,
+    "successful_profiles": 7,
+    "failed_cases_without_R": 2,
+    "guard_tests": [
+      {
+        "case": "missing",
+        "exit_code": 1,
+        "stdout": "Usage: /mnt/d/Codex/downloads/subneptune-research-workflow/research/native-thermal-coupling/build.sh <output_directory>"
+      },
+      {
+        "case": "outside_D",
+        "exit_code": 1,
+        "stdout": "Error: Output directory must be an absolute path under /mnt/d/"
+      },
+      {
+        "case": "existing",
+        "exit_code": 1,
+        "stdout": "Error: Output path already exists: /mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/manual-release-build"
+      }
+    ],
+    "new_native_calls": 0
+  },
+  "blocking_findings": [],
+  "verified_scientific_documentation": [
+    "README7success+2failure accountingmatchesreceipts; repeats/diagnosticcontrolsnotcalledindependentphysicscases.",
+    "FixedM/core andactualspeciesbudget noted; strongbudgetapproximation andlackstrongRrefinementexplicit.",
+    "Sequentialheatthenstructure validityandlimits,frozeninputs,eta.01andunits correctlydescribed.",
+    "ArtificialEOSseam,radius-onlycomparison,He/ternary/outerTP/fluxunknowns andtabulatedbackgroundstabilityresolutionlimits retained.",
+    "Thermal/densityeffects cancellationnotcalledEOSequivalence; noarea/posterior/speedupclaim.",
+    "SourceEOSreconstructionuncertaintydelegatedtolinkedreviewedpriornode,not silentlyremoved."
+  ],
+  "verified_manual_interface": [
+    "build.shset-euo,onearg,D-onlycanonicalizednonexistingoutput; missing/outsideD/existingguardrecordsallreject.",
+    "Archiveallregularsafe relativenames;35filebytesexactfinalinitializer.",
+    "g++/GSLcompilematchesreviewedmanualfreshbinarybytes;nativeusesfrozenjointcurves,notAIorFortranruntime.",
+    "READMEuniform/mild/strong CLIargumentsmatchcurrentheaderanddriver, pressureanddensityunitscorrect.",
+    "Directtop-leveldriver/header copiesmatcharchiveacceptedsource."
+  ],
+  "limitations": [
+    "No independentnewbuildorplanet rerunbythisreviewer; freshbuildrecord andbinarybytesverified.",
+    "Onlypublicationofconditionalrepresentative experiments; phaseequilibrium/completeenergytransport orscientificinversemodelnot certified.",
+    "SymlinkedrepositoryEOS tables are runtime dependencies; do not relocate/delete repository behind anexistingbuild without rebuilding.",
+    "NoGitcommit/remote-stateverification includedinthisreview; publicationcoordinatorhandlesit."
+  ],
+  "next_step": "Scopedcommit/publishauthorizedresearchbranchafterfinalartifactidentitycheck; keepolderuntrackedthermal-consistencyunchanged."
+}

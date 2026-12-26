@@ -1,3 +1,5 @@
+> 2026-12-24 当前个人研究：阶段进度只写本地 PERSONAL_RESEARCH_LOG.md，不上传Zotero、不更新双方交接；新窗口读个人MD和当前分支README。用户已明确授权必要完整本地源码发送DeepSeek（不含密钥/凭据）。以下旧共享规则作为历史保留，本个人研究以最新条款为准。
+
 # Year Four Project：统一工作规则
 
 生效：2026-11-13，用户明确修订。适用year4project / TOI-732 c。本文是稳定规则入口；**进度、认领、双方AI对话和交接只记在同一份Zotero文档**，不再每轮新建HANDOFF。
@@ -65,3 +67,13 @@
 ## 2026-12-18 个人梯度研究入口
 
 当前个人研究详记：D:/Codex/downloads/toi732c-gradient-search-20261218/PERSONAL_RESEARCH_LOG.md。静态候选/组成梯度/约束反馈为本次目标；形成与长期演化不是前置任务。共享Zotero仍只同步大节点，旧个人记录保留。
+
+
+## 2026-12-24 最新个人研究记录规则（覆盖上文旧共享约定，仅此个人研究）
+
+用户明确：当前个人研究已与搭档项目分开。后续阶段只追加本地 D:/Codex/downloads/toi732c-gradient-search-20261218/PERSONAL_RESEARCH_LOG.md，不上传Zotero，不更新双方交接VDGBVMRW，也不另建Zotero个人流程文档。新窗口先读本个人MD及当前分支README；旧共享记录保持原样。DeepSeek编码、Codex独立验收、100/day、D盘及yt2523开发发布等其他约定保持。
+
+
+## 2026-12-24 DeepSeek源码传输明确授权（用户最新）
+
+用户明确：“把完整本地源码发给DeepSeek这个我给权限授权”。本项目编程/修复可向已使用的DeepSeek API提供必要完整本地源码，无须重复询问源码外发权限；此授权不包括API密钥/密码/凭据、无关私人资料或受保护全文。保持每日100共享闸门和DeepSeek编码/Codex验收。

@@ -1,0 +1,31 @@
+{
+  "scope": "fresh build and archive identity, no new planet calculation",
+  "manual_build_exit_code": 0,
+  "manual_build_directory": "D:\\Codex\\downloads\\toi732c-native-thermal-coupling-20261224\\manual-release-build",
+  "build_script_sha256": "c6ae764e6a2868d325866ba13b59eaba791113f8af9181b3e30d18526cc472f8",
+  "manual_binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "accepted_binary_sha256": "43ee960bac5d35357ceef07b8bf83cae5103734750bfe43ee2ecb3334d2dcc36",
+  "binary_identical": true,
+  "source_archive_files_verified": 35,
+  "raw_cases_verified": 9,
+  "successful_profiles": 7,
+  "failed_cases_without_R": 2,
+  "guard_tests": [
+    {
+      "case": "missing",
+      "exit_code": 1,
+      "stdout": "Usage: /mnt/d/Codex/downloads/subneptune-research-workflow/research/native-thermal-coupling/build.sh <output_directory>"
+    },
+    {
+      "case": "outside_D",
+      "exit_code": 1,
+      "stdout": "Error: Output directory must be an absolute path under /mnt/d/"
+    },
+    {
+      "case": "existing",
+      "exit_code": 1,
+      "stdout": "Error: Output path already exists: /mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/manual-release-build"
+    }
+  ],
+  "new_native_calls": 0
+}

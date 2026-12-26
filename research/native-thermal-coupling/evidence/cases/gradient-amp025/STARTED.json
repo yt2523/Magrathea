@@ -1,0 +1,48 @@
+{
+  "label": "gradient-amp025",
+  "command": [
+    "wsl",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "env",
+    "TOI_DEEP_CURVE=/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/feedback-pilot/amp025.csv",
+    "TOI_DENSITY_BACKEND=path",
+    "timeout",
+    "900",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/gradient/gradient_planet",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/gradient/gradient-amp025/profile.csv",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/results/gradient-amp025/OUT.csv",
+    "normal",
+    "8.04",
+    ".2991",
+    "smooth",
+    "0.9745300370474953",
+    "0.9995300370474953",
+    "100000",
+    "1000000"
+  ],
+  "input_spec": {
+    "curve_relative": "feedback-pilot/amp025.csv",
+    "profile_relative": "gradient/gradient-amp025/profile.csv",
+    "M": 8.04,
+    "Fe": 0.2991,
+    "shape": "smooth",
+    "zout": 0.9745300370474953,
+    "zin": 0.9995300370474953,
+    "plo_bar": 100000.0,
+    "phi_bar": 1000000.0,
+    "eta": 0.01,
+    "precision": "normal",
+    "scope": "physics/observational-feedback chooses stronger legal gradient; globalbudgetderivednotassumed"
+  },
+  "source_sha256": {
+    "deep_curve.h": "27fcc9b48aa9b372f859f304a27f7d4a61b2e8b1bfaa43db031b89b638816f14",
+    "tests\\test_gradient.cpp": "4efeed3407f1cd5494ee3fd57f711d8e1f7bba2e038fb6e16dd0c2f8dd3ba241"
+  },
+  "binary_sha256": "8dd856ae062690a84e6367c80837c62dcf7b3b1f76be7407d9d35b0b4da9c65f",
+  "joint_curve_sha256": "2470f7408bf6b1a2927a947cc4b72659b2cf68b717247b8fa219b518c50b4c08",
+  "input_TP_sha256": "8995378b68c67668caa6a355c8ce00eeee667783bfcea81e19474164207ac446",
+  "time_start_epoch": 1798116070.2775056,
+  "status": "RUNNING"
+}

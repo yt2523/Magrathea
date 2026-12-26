@@ -1,0 +1,98 @@
+[
+  {
+    "candidate": {
+      "id": "amp006",
+      "amplitude": 0.006,
+      "zout": 0.9906342484120152,
+      "zin": 0.9966342484120152,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    },
+    "thermal_exit_code": 0,
+    "new_native_calls": 0,
+    "physical_equilibrium_certified": false,
+    "P_guaranteed_GPa": 87.59472511187211,
+    "binary_counts": {
+      "BINARY_NO_GAP": 253,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1060
+    },
+    "negative_witness": null,
+    "status": "NEEDS_STRUCTURE_NO_FINITE_SAMPLE_CONFLICT_PROOF",
+    "Tend_K": 4035.5871887838525
+  },
+  {
+    "candidate": {
+      "id": "amp012",
+      "amplitude": 0.012,
+      "zout": 0.9855487079811142,
+      "zin": 0.9975487079811142,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    },
+    "thermal_exit_code": 0,
+    "new_native_calls": 0,
+    "physical_equilibrium_certified": false,
+    "P_guaranteed_GPa": 87.59472511187211,
+    "binary_counts": {
+      "BINARY_NO_GAP": 255,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1058
+    },
+    "negative_witness": null,
+    "status": "NEEDS_STRUCTURE_NO_FINITE_SAMPLE_CONFLICT_PROOF",
+    "Tend_K": 4066.3168411699967
+  },
+  {
+    "candidate": {
+      "id": "amp020",
+      "amplitude": 0.02,
+      "zout": 0.9787679874065794,
+      "zin": 0.9987679874065795,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    },
+    "thermal_exit_code": 0,
+    "new_native_calls": 0,
+    "physical_equilibrium_certified": false,
+    "P_guaranteed_GPa": 87.59472511187211,
+    "binary_counts": {
+      "BINARY_NO_GAP": 257,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1056
+    },
+    "negative_witness": null,
+    "status": "NEEDS_STRUCTURE_NO_FINITE_SAMPLE_CONFLICT_PROOF",
+    "Tend_K": 4106.520270441691
+  },
+  {
+    "candidate": {
+      "id": "amp025",
+      "amplitude": 0.025,
+      "zout": 0.9745300370474953,
+      "zin": 0.9995300370474953,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    },
+    "thermal_exit_code": 0,
+    "new_native_calls": 0,
+    "physical_equilibrium_certified": false,
+    "P_guaranteed_GPa": 87.59472511187211,
+    "binary_counts": {
+      "BINARY_NO_GAP": 258,
+      "BINARY_SINGLE_PHASE_PERMITTED": 1055
+    },
+    "negative_witness": null,
+    "status": "NEEDS_STRUCTURE_NO_FINITE_SAMPLE_CONFLICT_PROOF",
+    "Tend_K": 4131.2169275039805
+  }
+]

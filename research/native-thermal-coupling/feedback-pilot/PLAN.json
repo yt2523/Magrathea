@@ -1,0 +1,53 @@
+{
+  "scope": "CHEAP_COMPUTED_THERMAL_PATH_PHASE_FEEDBACK_PILOT_NOT_GRID_OR_SPEEDUP",
+  "candidates": [
+    {
+      "id": "amp006",
+      "amplitude": 0.006,
+      "zout": 0.9906342484120152,
+      "zin": 0.9966342484120152,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    },
+    {
+      "id": "amp012",
+      "amplitude": 0.012,
+      "zout": 0.9855487079811142,
+      "zin": 0.9975487079811142,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    },
+    {
+      "id": "amp020",
+      "amplitude": 0.02,
+      "zout": 0.9787679874065794,
+      "zin": 0.9987679874065795,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    },
+    {
+      "id": "amp025",
+      "amplitude": 0.025,
+      "zout": 0.9745300370474953,
+      "zin": 0.9995300370474953,
+      "M": 8.04,
+      "Fe": 0.2991,
+      "shape": "smooth",
+      "plo_bar": 100000.0,
+      "phi_bar": 1000000.0
+    }
+  ],
+  "radius_cap_reference": ".1bar,2.49R_Earth",
+  "budgets": "initialoffsetcenteredonly; actualglobalcomposition derivedafterstructure, notclaimedmatched",
+  "known_limits": "samepartitionEOS seam andHe/fluxunknown, binaryconditionalfilteronly",
+  "max_new_native_calls_in_this_script": 0
+}

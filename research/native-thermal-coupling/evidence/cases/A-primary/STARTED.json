@@ -1,0 +1,41 @@
+{
+  "label": "A-primary",
+  "precision": "normal",
+  "thermal_curve": "A",
+  "density_backend": "path",
+  "command": [
+    "wsl",
+    "--cd",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/backend",
+    "--exec",
+    "env",
+    "TOI_DEEP_CURVE=/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/inputs/deep-A.csv",
+    "TOI_DENSITY_BACKEND=path",
+    "timeout",
+    "900",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/native-build/coupled_planet",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/inputs/profile-A.csv",
+    "/mnt/d/Codex/downloads/toi732c-native-thermal-coupling-20261224/results/A-primary/OUT.csv",
+    "normal",
+    "8.04",
+    ".2991",
+    "smooth",
+    ".9957197888429162",
+    ".9957197888429162",
+    "1000",
+    "1000000"
+  ],
+  "M_input": 8.04,
+  "Fe_input": 0.2991,
+  "Z_uniform": 0.9957197888429162,
+  "R_not_imposed": true,
+  "TP_sha256": "fb6bdcd8e3e2952f20676e963724ec27530a1566c29b7eb06e0a671a749dc956",
+  "joint_curve_sha256": "6c65187327bda9c2a3029cfdf48210b2e12e2480afc5b5affc39b54541701081",
+  "source_sha256": {
+    "deep_curve.h": "78018dca8ea33be00e7e348c155d760a56348c6a8dfa38b03c8ffbabc4873363",
+    "tests\\test_gradient.cpp": "877785da0579380d8efb194ae669d6473779c7794824c1abf035404a15110c74"
+  },
+  "binary_sha256": "f7e045e90fd741c739f2e631e7c5cf22d82a5b2fb78ed3df970f849942a7595d",
+  "status": "RUNNING",
+  "time_start_epoch": 1798111242.2330198
+}
